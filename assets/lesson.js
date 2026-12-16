@@ -3,6 +3,7 @@ import { el, setContent, showError, showLoading } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { segmentSentence } from './text.js';
 import { vocabCard } from './vocab.js';
+import { setupPlayback } from './playbar.js';
 
 const store = createStore(defaultStorage());
 const app = document.getElementById('app');
@@ -32,7 +33,8 @@ async function init() {
   setContent(app, renderHeader(article), articleEl, renderVocab(article), renderQuiz(article), renderDone());
   setupZh();
   setupSheet();
-  // Task 5 在这里接入音频
+  const player = setupPlayback({ article, id, store, articleEl });
+  if (player) playSentence = (sid) => player.playSentence(sid);
 }
 
 function renderHeader(a) {

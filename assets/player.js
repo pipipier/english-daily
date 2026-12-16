@@ -1,0 +1,94 @@
+import { findSentenceAt } from './timeline.js';
+
+// 单句模式：#stopAt 为该句结束时间，到点自动暂停；全文模式：#stopAt 为 null
+export class AudioController {
+  #audio;
+  #timeline;
+  #byId;
+  #stopAt = null;
+  #current = null;
+  #raf = 0;
+  #onSentence;
+  #onTime;
+
+  constructor(audio, timeline, { onSentence = () => {}, onTime = () => {}, onState = () => {} } = {}) {
+    this.#audio = audio;
+    this.#timeline = timeline;
+    this.#byId = new Map(timeline.map((s) => [s.id, s]));
+    this.#onSentence = onSentence;
+    this.#onTime = onTime;
+    audio.addEventListener('timeupdate', () => this.#update());
+    audio.addEventListener('loadedmetadata', () => onTime(audio.currentTime, audio.duration));
+    audio.addEventListener('play', () => { onState(true); this.#loop(); });
+    audio.addEventListener('pause', () => onState(false));
+    audio.addEventListener('ended', () => { this.#stopAt = null; onState(false); });
+  }
+
+  get paused() { return this.#audio.paused; }
+
+  playSentence(id) {
+    const s = this.#byId.get(id);
+    if (!s) return;
+    this.#stopAt = s.end;
+    this.#seekTo(s.start);
+    this.#play();
+  }
+
+  playAll() {
+    this.#stopAt = null;
+    this.#play();
+  }
+
+  pause() { this.#audio.pause(); }
+
+  toggle() {
+    if (this.#audio.paused) this.playAll();
+    else this.pause();
+  }
+
+  seek(t) {
+    this.#stopAt = null;
+    this.#seekTo(t);
+    this.#update();
+  }
+
+  setRate(r) {
+    this.#audio.playbackRate = r;
+    this.#audio.defaultPlaybackRate = r;
+  }
+
+  // play() 必须在用户点击的同步调用栈里执行（iOS 限制）
+  #play() {
+    this.#audio.play()?.catch?.((err) => console.warn('无法播放音频', err));
+  }
+
+  #seekTo(t) {
+    const a = this.#audio;
+    if (a.readyState >= 1) a.currentTime = t;
+    else a.addEventListener('loadedmetadata', () => { a.currentTime = t; }, { once: true });
+  }
+
+  #update() {
+    const t = this.#audio.currentTime;
+    if (this.#stopAt !== null && t >= this.#stopAt) {
+      this.#stopAt = null;
+      this.#audio.pause();
+    }
+    const id = findSentenceAt(this.#timeline, t);
+    if (id !== this.#current) {
+      this.#current = id;
+      this.#onSentence(id);
+    }
+    this.#onTime(t, this.#audio.duration);
+  }
+
+  // timeupdate 约每 250ms 一次，播放期间用 rAF 补充检查，让单句停得更准
+  #loop() {
+    cancelAnimationFrame(this.#raf);
+    const tick = () => {
+      this.#update();
+      if (!this.#audio.paused) this.#raf = requestAnimationFrame(tick);
+    };
+    this.#raf = requestAnimationFrame(tick);
+  }
+}

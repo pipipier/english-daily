@@ -1,0 +1,78 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { AudioController } from '../assets/player.js';
+
+globalThis.requestAnimationFrame ??= () => 0;
+globalThis.cancelAnimationFrame ??= () => {};
+
+class FakeAudio extends EventTarget {
+  constructor(readyState = 1) {
+    super();
+    this.readyState = readyState;
+    this.currentTime = 0;
+    this.duration = 30;
+    this.paused = true;
+    this.playbackRate = 1;
+    this.defaultPlaybackRate = 1;
+  }
+  play() { this.paused = false; this.dispatchEvent(new Event('play')); return Promise.resolve(); }
+  pause() { this.paused = true; this.dispatchEvent(new Event('pause')); }
+  tick(t) { this.currentTime = t; this.dispatchEvent(new Event('timeupdate')); }
+}
+
+const timeline = [{ id: 'a', start: 6, end: 8 }, { id: 'b', start: 8.5, end: 10 }];
+
+test('playSentence 跳到句首播放，到句尾暂停，并报告当前句', () => {
+  const audio = new FakeAudio();
+  const seen = [];
+  const player = new AudioController(audio, timeline, { onSentence: (id) => seen.push(id) });
+  player.playSentence('b');
+  assert.equal(audio.currentTime, 8.5);
+  assert.equal(audio.paused, false);
+  audio.tick(9);
+  assert.equal(audio.paused, false);
+  audio.tick(10.05);
+  assert.equal(audio.paused, true);
+  assert.deepEqual(seen, ['b']);
+});
+
+test('playAll 不在句尾停', () => {
+  const audio = new FakeAudio();
+  const player = new AudioController(audio, timeline);
+  player.playSentence('a');
+  player.pause();
+  player.playAll();
+  audio.tick(8.2);
+  assert.equal(audio.paused, false);
+});
+
+test('seek 取消单句模式', () => {
+  const audio = new FakeAudio();
+  const player = new AudioController(audio, timeline);
+  player.playSentence('a');
+  player.seek(7);
+  audio.tick(9);
+  assert.equal(audio.paused, false);
+});
+
+test('元数据未加载时，加载后再跳转', () => {
+  const audio = new FakeAudio(0);
+  const player = new AudioController(audio, timeline);
+  player.playSentence('b');
+  assert.equal(audio.currentTime, 0);
+  audio.readyState = 1;
+  audio.dispatchEvent(new Event('loadedmetadata'));
+  assert.equal(audio.currentTime, 8.5);
+});
+
+test('setRate 同时设置 playbackRate 和 defaultPlaybackRate；onState 反映播放状态', () => {
+  const audio = new FakeAudio();
+  const states = [];
+  const player = new AudioController(audio, timeline, { onState: (p) => states.push(p) });
+  player.setRate(1.25);
+  assert.equal(audio.playbackRate, 1.25);
+  assert.equal(audio.defaultPlaybackRate, 1.25);
+  player.toggle();
+  player.toggle();
+  assert.deepEqual(states, [true, false]);
+});
