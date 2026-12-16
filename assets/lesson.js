@@ -47,9 +47,14 @@ async function init() {
 }
 
 function renderHeader(a) {
-  return el('header', {},
+  return el('header', { class: 'lesson-head' },
     el('h1', {}, a.title.en),
-    el('p', { class: 'meta' }, `${a.date} · ${a.topic} · ${a.level} · ${a.word_count} 词 · 约 ${a.reading_minutes} 分钟`),
+    el('div', { class: 'meta' },
+      el('span', { class: 'level' }, a.level),
+      el('span', {}, a.topic),
+      el('span', {}, `${a.word_count} 词`),
+      el('span', {}, `约 ${a.reading_minutes} 分钟`),
+      el('span', {}, a.date)),
     a.ai_notice ? el('p', { class: 'ai-notice' }, a.ai_notice) : null);
 }
 

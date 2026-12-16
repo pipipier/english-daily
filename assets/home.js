@@ -12,20 +12,28 @@ function badge(rec) {
   return el('span', { class: 'badge' }, rec.total ? `✓ ${rec.score}/${rec.total}` : '✓');
 }
 
-const meta = (l) => `${l.date} · ${l.topic} · ${l.level} · ${formatTime(l.duration)}`;
+function metaRow(l, rec) {
+  return el('div', { class: 'meta' },
+    el('span', { class: 'level' }, l.level),
+    el('span', {}, l.topic),
+    el('span', {}, formatTime(l.duration)),
+    badge(rec));
+}
 
 function latestCard(l, rec) {
-  return el('a', { class: 'today', href: lessonUrl(l.id) },
-    el('div', { class: 'label' }, l.date === localToday() ? '今天' : '最新'),
-    el('div', { class: 'en' }, l.title.en),
-    l.summary_en ? el('p', { class: 'muted small' }, l.summary_en) : null,
-    el('div', { class: 'meta' }, meta(l), ' ', badge(rec)));
+  const cta = rec?.done ? '再学一遍' : l.date === localToday() ? '开始今天的课程' : '开始最新一课';
+  return el('a', { class: 'hero', href: lessonUrl(l.id) },
+    el('h1', {}, l.title.en),
+    l.summary_en ? el('p', { class: 'hero-summary' }, l.summary_en) : null,
+    metaRow(l, rec),
+    el('span', { class: 'cta' }, cta));
 }
 
 function listItem(l, rec) {
+  const [, m, d] = l.date.split('-');
   return el('li', {}, el('a', { href: lessonUrl(l.id) },
-    el('div', { class: 'en' }, l.title.en),
-    el('div', { class: 'meta' }, meta(l), ' ', badge(rec))));
+    el('time', { class: 'date', datetime: l.date }, `${Number(m)}月${Number(d)}日`),
+    el('div', {}, el('div', { class: 'title' }, l.title.en), metaRow(l, rec))));
 }
 
 async function render() {
