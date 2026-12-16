@@ -209,6 +209,9 @@ body.blind .sent.current:not(.revealed)::before { background: var(--marker); }
   .sheet, .sheet-backdrop { animation: none; }
 }
 
+/* 中英对照 PDF 的版式，只在打印时出现 */
+#print-doc { display: none; }
+
 /* 导出 PDF / 打印：白纸黑字，只留文章 */
 @media print {
   @page { size: A4; margin: 18mm 18mm 20mm; }
@@ -232,4 +235,20 @@ body.blind .sent.current:not(.revealed)::before { background: var(--marker); }
   .zh-phrases { gap: 0 4mm; font-size: 9pt; }
   .zh-phrase { padding: 0; background: none; color: #444; }
   .zh-phrase b { color: #000; }
+
+  /* 中英对照：只打印 #print-doc */
+  body.print-zh main { display: none !important; }
+  body.print-zh #print-doc { display: block; font-family: var(--sans); font-size: 10.5pt; line-height: 1.65; color: #111; }
+  #print-doc .pd-kicker { margin: 0 0 2mm; font-size: 9.5pt; color: #666; }
+  #print-doc h1 { font-family: var(--sans); font-size: 20pt; margin: 0 0 5mm; letter-spacing: 0; }
+  #print-doc > p { margin: 0 0 3.5mm; font-size: 11pt; line-height: 1.75; }
+  #print-doc hr { border: 0; border-top: 1px solid #ccc; margin: 8mm 0 6mm; }
+  #print-doc h2 { font-family: var(--sans); font-size: 15pt; margin: 0 0 4mm; letter-spacing: 0; break-after: avoid; }
+  #print-doc h3 { font-size: 12pt; margin: 6mm 0 3mm; break-after: avoid; }
+  #print-doc .pd-sent { margin: 0 0 4mm; }
+  #print-doc .pd-en { margin: 0; font-weight: 700; break-after: avoid; }
+  #print-doc .pd-zh { margin: 0 0 1.5mm; break-after: avoid; }
+  #print-doc ul { margin: 0; padding-left: 5mm; }
+  #print-doc li { margin: .6mm 0; break-inside: avoid; }
+  #print-doc .pd-notice { margin-top: 8mm; font-size: 8.5pt; color: #777; }
 }

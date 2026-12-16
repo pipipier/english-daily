@@ -3,11 +3,13 @@ import { el, setContent, showError, showLoading } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { segmentSentence } from './text.js';
 import { createPlayback } from './playbar.js';
+import { buildPrintDoc } from './printdoc.js';
 
 const store = createStore(defaultStorage());
 const app = document.getElementById('app');
 let id = new URLSearchParams(location.search).get('id');
 let hasAudio = false;
+let currentArticle = null;
 const playback = createPlayback({ store, onEnded: playNextInList });
 
 function notFound() {
@@ -33,6 +35,7 @@ async function show(nextId, { autoplay = false } = {}) {
     document.title = `${article.title.en} · English Daily`;
     const articleEl = renderArticle(article);
     setContent(app, renderHeader(article), renderPracticeBar(), articleEl);
+    currentArticle = article;
     hasAudio = playback.load(article, id, articleEl);
     applyPractice();
     if (autoplay && hasAudio) playback.player.playAll();
@@ -192,18 +195,24 @@ function setupExport() {
   const btn = document.getElementById('btn-export');
   const exportAs = (mode) => {
     closeSheet();
+    document.getElementById('print-doc')?.remove();
+    // 中英对照用单独排好的版式（整篇英文 + 逐句翻译与短语详解）
+    if (mode === 'zh' && currentArticle) document.body.append(buildPrintDoc(currentArticle));
     document.body.classList.add(`print-${mode}`);
     // 等底部卡片收起后再打开打印窗口
     setTimeout(() => window.print(), 50);
   };
-  window.addEventListener('afterprint', () => document.body.classList.remove('print-en', 'print-zh'));
+  window.addEventListener('afterprint', () => {
+    document.body.classList.remove('print-en', 'print-zh');
+    document.getElementById('print-doc')?.remove();
+  });
   btn.addEventListener('click', () => {
     setContent(document.getElementById('sheet-body'),
       el('div', { class: 'term' }, '导出 PDF'),
       el('p', { class: 'muted small' }, '在打印窗口里选「存储为 PDF」。手机上：分享 → 打印 → 再分享保存。'),
       el('div', { class: 'export-options' },
         el('button', { type: 'button', class: 'btn secondary', onclick: () => exportAs('en') }, '只要英文'),
-        el('button', { type: 'button', class: 'btn', onclick: () => exportAs('zh') }, '英文 + 中文和重点词句')));
+        el('button', { type: 'button', class: 'btn', onclick: () => exportAs('zh') }, '中英对照：全文 + 逐句翻译和短语详解')));
     sheet.hidden = false;
     backdrop.hidden = false;
   });
