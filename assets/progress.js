@@ -3,7 +3,7 @@
 import { localDate, nextReview, isDue } from './study.js';
 
 const PREFIX = 'ed:';
-const DEFAULT_PREFS = { showZh: false, rate: 1, blind: false, loop: false };
+const DEFAULT_PREFS = { showZh: false, rate: 1, blind: false, loop: false, repeat: 'off' };
 
 export function defaultStorage() {
   try {

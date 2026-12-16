@@ -1,14 +1,15 @@
-import { loadLesson, isValidId, HttpError } from './data.js';
+import { loadLesson, loadIndex, isValidId, lessonUrl, HttpError } from './data.js';
 import { el, setContent, showError, showLoading } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { segmentSentence } from './text.js';
-import { setupPlayback } from './playbar.js';
+import { createPlayback } from './playbar.js';
 
 const store = createStore(defaultStorage());
 const app = document.getElementById('app');
-const id = new URLSearchParams(location.search).get('id');
-let playSentence = null; // Task 5：由播放器提供
+let id = new URLSearchParams(location.search).get('id');
 let doneBtn = null;
+let hasAudio = false;
+const playback = createPlayback({ store, onEnded: playNextInList });
 
 function notFound() {
   setContent(app,
@@ -16,7 +17,9 @@ function notFound() {
     el('p', { class: 'center' }, el('a', { href: './' }, '返回首页')));
 }
 
-async function init() {
+// 显示某一课；autoplay 用于列表循环接着放下一课
+async function show(nextId, { autoplay = false } = {}) {
+  id = nextId;
   if (!isValidId(id)) return notFound();
   showLoading(app);
   let article;
@@ -25,21 +28,34 @@ async function init() {
   } catch (err) {
     console.error(err);
     if (err instanceof HttpError && err.status === 404) return notFound();
-    return showError(app, '加载失败，点击重试', init);
+    return showError(app, '加载失败，点击重试', () => show(id, { autoplay }));
   }
   try {
     document.title = `${article.title.en} · English Daily`;
     const articleEl = renderArticle(article);
     setContent(app, renderHeader(article), renderPracticeBar(), articleEl, renderDone());
-    setupZh();
-    setupSheet();
-    const player = setupPlayback({ article, id, store, articleEl });
-    if (player) playSentence = (sid) => player.playSentence(sid);
-    setupPractice(player);
-    setupExport();
+    hasAudio = playback.load(article, id, articleEl);
+    applyPractice();
+    if (autoplay && hasAudio) playback.player.playAll();
   } catch (err) {
     console.error(err);
-    showError(app, '加载失败，点击重试', init);
+    showError(app, '加载失败，点击重试', () => show(id, { autoplay }));
+  }
+}
+
+// 列表循环：这一课放完，换成列表里的下一课（最后一课之后回到第一课）
+async function playNextInList() {
+  if (store.getPrefs().repeat !== 'list') return;
+  try {
+    const lessons = (await loadIndex()).lessons ?? [];
+    if (!lessons.length) return;
+    const i = lessons.findIndex((l) => l.id === id);
+    const next = lessons[(i + 1) % lessons.length].id;
+    history.replaceState(null, '', lessonUrl(next));
+    window.scrollTo(0, 0);
+    await show(next, { autoplay: true });
+  } catch (err) {
+    console.error(err);
   }
 }
 
@@ -55,33 +71,54 @@ function renderHeader(a) {
     a.ai_notice ? el('p', { class: 'ai-notice' }, a.ai_notice) : null);
 }
 
-// 练听力：盲听（藏起英文）、单句循环（跟读）
+// 练听力：盲听（藏起英文）、单句循环（跟读）、播放方式（播完停止 / 单篇循环 / 列表循环）
+const REPEAT_MODES = ['off', 'one', 'list'];
+const REPEAT_LABELS = { off: '播完停止', one: '单篇循环', list: '列表循环' };
+
 function renderPracticeBar() {
   return el('div', { class: 'practice' },
     el('button', { type: 'button', class: 'chip', id: 'btn-blind', 'aria-pressed': 'false' }, '盲听'),
     el('button', { type: 'button', class: 'chip', id: 'btn-loop', 'aria-pressed': 'false' }, '单句循环'),
+    el('button', { type: 'button', class: 'chip', id: 'btn-repeat', 'aria-pressed': 'false' }, '播完停止'),
     el('span', { class: 'hint', id: 'practice-hint' }, '点句子播放这一句'));
 }
 
-function setupPractice(player) {
+function applyPractice() {
+  const { blind, loop, repeat } = store.getPrefs();
+  const mode = REPEAT_MODES.includes(repeat) ? repeat : 'off';
+  document.body.classList.toggle('blind', blind);
+  if (!blind) document.querySelectorAll('.sent.revealed').forEach((n) => n.classList.remove('revealed'));
   const blindBtn = document.getElementById('btn-blind');
   const loopBtn = document.getElementById('btn-loop');
-  const hint = document.getElementById('practice-hint');
-  const apply = () => {
-    const { blind, loop } = store.getPrefs();
-    document.body.classList.toggle('blind', blind);
-    if (!blind) document.querySelectorAll('.sent.revealed').forEach((n) => n.classList.remove('revealed'));
-    blindBtn.setAttribute('aria-pressed', String(blind));
-    loopBtn.setAttribute('aria-pressed', String(loop));
-    player?.setLoop(loop);
-    hint.textContent = blind ? '先听，长按句子看原文'
-      : loop ? '点一句会一直重复，暂停即停' : '点句子播放这一句';
-  };
-  blindBtn.addEventListener('click', () => { store.setPrefs({ blind: !store.getPrefs().blind }); apply(); });
-  if (player) loopBtn.addEventListener('click', () => { store.setPrefs({ loop: !store.getPrefs().loop }); apply(); });
-  else loopBtn.hidden = true;
-  apply();
+  const repeatBtn = document.getElementById('btn-repeat');
+  if (!blindBtn) return;
+  blindBtn.setAttribute('aria-pressed', String(blind));
+  loopBtn.setAttribute('aria-pressed', String(loop));
+  repeatBtn.setAttribute('aria-pressed', String(mode !== 'off'));
+  repeatBtn.textContent = REPEAT_LABELS[mode];
+  loopBtn.hidden = !hasAudio;
+  repeatBtn.hidden = !hasAudio;
+  playback.player.setLoop(loop);
+  playback.player.setRepeatOne(mode === 'one');
+  document.getElementById('practice-hint').textContent = blind ? '先听，长按句子看原文'
+    : loop ? '点一句会一直重复，暂停即停'
+      : mode === 'list' ? '放完自动接着放下一课'
+        : mode === 'one' ? '这一课放完从头再放' : '点句子播放这一句';
 }
+
+// 练习按钮每次换课都会重建，所以在 #app 上统一监听
+app.addEventListener('click', (e) => {
+  const btn = e.target.closest('#btn-blind, #btn-loop, #btn-repeat');
+  if (!btn) return;
+  const prefs = store.getPrefs();
+  if (btn.id === 'btn-blind') store.setPrefs({ blind: !prefs.blind });
+  else if (btn.id === 'btn-loop') store.setPrefs({ loop: !prefs.loop });
+  else {
+    const i = REPEAT_MODES.indexOf(prefs.repeat);
+    store.setPrefs({ repeat: REPEAT_MODES[(i + 1) % REPEAT_MODES.length] });
+  }
+  applyPractice();
+});
 
 function renderSentence(s) {
   const en = el('span', { class: 'en' }, segmentSentence(s.en, s.phrases).map((seg) =>
@@ -136,7 +173,7 @@ function renderArticle(a) {
       openSheet(s?.phrases?.[Number(phraseEl.dataset.phrase)], s);
       return;
     }
-    if (!sentEl.classList.contains('no-audio')) playSentence?.(sentEl.dataset.id);
+    if (hasAudio && !sentEl.classList.contains('no-audio')) playback.player.playSentence(sentEl.dataset.id);
   });
   return wrap;
 }
@@ -149,7 +186,6 @@ function setupZh() {
   };
   apply(store.getPrefs().showZh);
   btn.addEventListener('click', () => apply(store.setPrefs({ showZh: !store.getPrefs().showZh }).showZh));
-  document.getElementById('playbar').hidden = false;
 }
 
 // 导出 PDF：用浏览器的打印功能，选「存储为 PDF」；打印样式见 style.css 的 @media print
@@ -226,4 +262,9 @@ function refreshDone() {
   doneBtn.classList.toggle('secondary', done);
 }
 
-init();
+// 只绑定一次的控件
+setupZh();
+setupSheet();
+setupExport();
+document.getElementById('playbar').hidden = false;
+show(id);

@@ -51,7 +51,7 @@ test('损坏或类型不对的数据返回默认值', () => {
   }));
   assert.deepEqual(store.allProgress(), {});
   assert.deepEqual(store.getWords(), []);
-  assert.deepEqual(store.getPrefs(), { showZh: false, rate: 1, blind: false, loop: false });
+  assert.deepEqual(store.getPrefs(), { showZh: false, rate: 1, blind: false, loop: false, repeat: 'off' });
 });
 
 test('storage 为 null 时仅在本次会话内存中保存', () => {
@@ -108,6 +108,6 @@ test('收藏生词按 word + lessonId 去重，可取消', () => {
 
 test('偏好与默认值合并', () => {
   const store = createStore(memoryStorage());
-  assert.deepEqual(store.setPrefs({ showZh: true }), { showZh: true, rate: 1, blind: false, loop: false });
-  assert.deepEqual(store.getPrefs(), { showZh: true, rate: 1, blind: false, loop: false });
+  assert.deepEqual(store.setPrefs({ showZh: true }), { showZh: true, rate: 1, blind: false, loop: false, repeat: 'off' });
+  assert.deepEqual(store.getPrefs(), { showZh: true, rate: 1, blind: false, loop: false, repeat: 'off' });
 });

@@ -5,20 +5,16 @@ import { audioUrl } from './data.js';
 const RATES = [0.75, 1, 1.25];
 const AUTO_SCROLL_PAUSE_MS = 3000;
 
-export function setupPlayback({ article, id, store, articleEl }) {
+// 播放条只建一次；换课时调用 load()，同一个 <audio> 接着用（列表循环在手机上才能不中断）
+export function createPlayback({ store, onEnded }) {
   const audio = document.getElementById('audio');
   const playBtn = document.getElementById('btn-play');
   const seek = document.getElementById('seek');
   const timeEl = document.getElementById('time');
   const rateBtn = document.getElementById('btn-rate');
 
-  if (!article.audio?.file) {
-    for (const n of [playBtn, seek, timeEl, rateBtn]) n.hidden = true;
-    return null;
-  }
-
-  audio.src = audioUrl(id, article.audio.file);
-  const sentEls = new Map([...articleEl.querySelectorAll('.sent')].map((n) => [n.dataset.id, n]));
+  let article = null;
+  let sentEls = new Map();
   let currentEl = null;
   let lastUserScroll = 0;
   for (const ev of ['touchmove', 'wheel']) {
@@ -26,13 +22,13 @@ export function setupPlayback({ article, id, store, articleEl }) {
   }
 
   const showTime = (t, duration) => {
-    const d = Number.isFinite(duration) && duration > 0 ? duration : article.audio.duration ?? 0;
+    const d = Number.isFinite(duration) && duration > 0 ? duration : article?.audio?.duration ?? 0;
     seek.max = String(d);
     seek.value = String(t);
     timeEl.textContent = `${formatTime(t)} / ${formatTime(d)}`;
   };
 
-  const player = new AudioController(audio, buildTimeline(article), {
+  const player = new AudioController(audio, [], {
     onSentence(sid) {
       currentEl?.classList.remove('current');
       currentEl = (sid && sentEls.get(sid)) || null;
@@ -47,9 +43,9 @@ export function setupPlayback({ article, id, store, articleEl }) {
       playBtn.textContent = playing ? '⏸' : '▶';
       playBtn.setAttribute('aria-label', playing ? '暂停' : '播放');
     },
+    onEnded,
   });
 
-  showTime(0, article.audio.duration);
   playBtn.addEventListener('click', () => player.toggle());
   seek.addEventListener('input', () => player.seek(Number(seek.value)));
 
@@ -65,5 +61,26 @@ export function setupPlayback({ article, id, store, articleEl }) {
     applyRate(next);
   });
 
-  return player;
+  return {
+    player,
+    // 返回这课有没有音频
+    load(nextArticle, id, articleEl) {
+      article = nextArticle;
+      const hasAudio = Boolean(article.audio?.file);
+      for (const n of [playBtn, seek, timeEl, rateBtn]) n.hidden = !hasAudio;
+      sentEls = new Map([...articleEl.querySelectorAll('.sent')].map((n) => [n.dataset.id, n]));
+      currentEl = null;
+      if (!hasAudio) {
+        audio.pause();
+        audio.removeAttribute('src');
+        return false;
+      }
+      audio.src = audioUrl(id, article.audio.file);
+      player.load(buildTimeline(article));
+      const r = store.getPrefs().rate;
+      applyRate(RATES.includes(r) ? r : 1);
+      showTime(0, article.audio.duration);
+      return true;
+    },
+  };
 }

@@ -13,17 +13,29 @@ export class AudioController {
   #onSentence;
   #onTime;
 
-  constructor(audio, timeline, { onSentence = () => {}, onTime = () => {}, onState = () => {} } = {}) {
+  constructor(audio, timeline, { onSentence = () => {}, onTime = () => {}, onState = () => {}, onEnded = () => {} } = {}) {
     this.#audio = audio;
-    this.#timeline = timeline;
-    this.#byId = new Map(timeline.map((s) => [s.id, s]));
+    this.#setTimeline(timeline);
     this.#onSentence = onSentence;
     this.#onTime = onTime;
     audio.addEventListener('timeupdate', () => this.#update());
     audio.addEventListener('loadedmetadata', () => onTime(audio.currentTime, audio.duration));
     audio.addEventListener('play', () => { onState(true); this.#tickLoop(); });
     audio.addEventListener('pause', () => onState(false));
-    audio.addEventListener('ended', () => { this.#stopAt = null; onState(false); });
+    audio.addEventListener('ended', () => { this.#stopAt = null; onState(false); onEnded(); });
+  }
+
+  // 换一课：只换时间轴，<audio> 的 src 由调用方设置
+  load(timeline) {
+    this.#setTimeline(timeline);
+    this.#stopAt = null;
+    this.#current = null;
+    this.#onSentence(null);
+  }
+
+  #setTimeline(timeline) {
+    this.#timeline = timeline;
+    this.#byId = new Map(timeline.map((s) => [s.id, s]));
   }
 
   get paused() { return this.#audio.paused; }
@@ -57,6 +69,9 @@ export class AudioController {
 
   // 单句循环：开着时，点一句会一直重复，直到暂停或点别处
   setLoop(on) { this.#loop = Boolean(on); }
+
+  // 单篇循环：交给 <audio loop>，锁屏后台也能一直放
+  setRepeatOne(on) { this.#audio.loop = Boolean(on); }
 
   setRate(r) {
     this.#audio.playbackRate = r;

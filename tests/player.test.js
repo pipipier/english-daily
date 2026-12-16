@@ -91,3 +91,27 @@ test('单句循环：到句尾回到句首继续播放，暂停后停止循环',
   audio.tick(8.05);
   assert.equal(audio.paused, true);
 });
+
+test('单篇循环：audio.loop 打开；关掉后恢复', () => {
+  const audio = new FakeAudio();
+  audio.loop = false;
+  const player = new AudioController(audio, timeline);
+  player.setRepeatOne(true);
+  assert.equal(audio.loop, true);
+  player.setRepeatOne(false);
+  assert.equal(audio.loop, false);
+});
+
+test('播完触发 onEnded；load 换成新课的时间轴', () => {
+  const audio = new FakeAudio();
+  let ended = 0;
+  const seen = [];
+  const player = new AudioController(audio, timeline, { onEnded: () => { ended += 1; }, onSentence: (id) => seen.push(id) });
+  audio.dispatchEvent(new Event('ended'));
+  assert.equal(ended, 1);
+  player.load([{ id: 'x', start: 1, end: 2 }]);
+  player.playSentence('x');
+  assert.equal(audio.currentTime, 1);
+  audio.tick(1.5);
+  assert.deepEqual(seen, [null, 'x']);
+});
