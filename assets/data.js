@@ -13,7 +13,8 @@ export async function fetchJSON(url) {
   return res.json();
 }
 
-export const isValidId = (id) => typeof id === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(id);
+// 课程编号 = content/ 下的文件名：日期，同一天多课时加后缀，如 2026-12-16-b1
+export const isValidId = (id) => typeof id === 'string' && /^\d{4}-\d{2}-\d{2}(-[A-Za-z0-9_-]+)?$/.test(id) && !id.endsWith('-');
 export const loadIndex = () => fetchJSON('output/index.json');
 export const loadLesson = (id) => fetchJSON(`output/${id}/article.json`);
 export const audioUrl = (id, file) => `output/${id}/${file}`;
