@@ -6,6 +6,8 @@ export class AudioController {
   #timeline;
   #byId;
   #stopAt = null;
+  #loop = false;
+  #loopStart = 0;
   #current = null;
   #raf = 0;
   #onSentence;
@@ -19,7 +21,7 @@ export class AudioController {
     this.#onTime = onTime;
     audio.addEventListener('timeupdate', () => this.#update());
     audio.addEventListener('loadedmetadata', () => onTime(audio.currentTime, audio.duration));
-    audio.addEventListener('play', () => { onState(true); this.#loop(); });
+    audio.addEventListener('play', () => { onState(true); this.#tickLoop(); });
     audio.addEventListener('pause', () => onState(false));
     audio.addEventListener('ended', () => { this.#stopAt = null; onState(false); });
   }
@@ -30,6 +32,7 @@ export class AudioController {
     const s = this.#byId.get(id);
     if (!s) return;
     this.#stopAt = s.end;
+    this.#loopStart = s.start;
     this.#seekTo(s.start);
     this.#play();
   }
@@ -52,6 +55,9 @@ export class AudioController {
     this.#update();
   }
 
+  // 单句循环：开着时，点一句会一直重复，直到暂停或点别处
+  setLoop(on) { this.#loop = Boolean(on); }
+
   setRate(r) {
     this.#audio.playbackRate = r;
     this.#audio.defaultPlaybackRate = r;
@@ -71,6 +77,10 @@ export class AudioController {
   #update() {
     const t = this.#audio.currentTime;
     if (this.#stopAt !== null && t >= this.#stopAt) {
+      if (this.#loop && !this.#audio.paused) {
+        this.#audio.currentTime = this.#loopStart;
+        return;
+      }
       this.#stopAt = null;
       this.#audio.pause();
     }
@@ -83,7 +93,7 @@ export class AudioController {
   }
 
   // timeupdate 约每 250ms 一次，播放期间用 rAF 补充检查，让单句停得更准
-  #loop() {
+  #tickLoop() {
     cancelAnimationFrame(this.#raf);
     const tick = () => {
       this.#update();

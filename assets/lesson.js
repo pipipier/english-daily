@@ -32,7 +32,7 @@ async function init() {
     document.title = `${article.title.en} · English Daily`;
     const articleEl = renderArticle(article);
     setContent(app, renderHeader(article), renderTabs([
-      { label: '文章', content: [articleEl, renderDone()] },
+      { label: '文章', content: [renderPracticeBar(), articleEl, renderDone()] },
       { label: `词汇 ${article.vocabulary?.length ?? 0}`, content: renderVocab(article) },
       { label: `测验 ${article.quiz?.length ?? 0}`, content: renderQuiz(article) },
     ]));
@@ -40,6 +40,7 @@ async function init() {
     setupSheet();
     const player = setupPlayback({ article, id, store, articleEl });
     if (player) playSentence = (sid) => player.playSentence(sid);
+    setupPractice(player);
   } catch (err) {
     console.error(err);
     showError(app, '加载失败，点击重试', init);
@@ -74,6 +75,34 @@ function renderTabs(tabs) {
   return [nav, ...panels];
 }
 
+// 练听力：盲听（藏起英文）、单句循环（跟读）
+function renderPracticeBar() {
+  return el('div', { class: 'practice' },
+    el('button', { type: 'button', class: 'chip', id: 'btn-blind', 'aria-pressed': 'false' }, '盲听'),
+    el('button', { type: 'button', class: 'chip', id: 'btn-loop', 'aria-pressed': 'false' }, '单句循环'),
+    el('span', { class: 'hint', id: 'practice-hint' }, '点句子播放这一句'));
+}
+
+function setupPractice(player) {
+  const blindBtn = document.getElementById('btn-blind');
+  const loopBtn = document.getElementById('btn-loop');
+  const hint = document.getElementById('practice-hint');
+  const apply = () => {
+    const { blind, loop } = store.getPrefs();
+    document.body.classList.toggle('blind', blind);
+    if (!blind) document.querySelectorAll('.sent.revealed').forEach((n) => n.classList.remove('revealed'));
+    blindBtn.setAttribute('aria-pressed', String(blind));
+    loopBtn.setAttribute('aria-pressed', String(loop));
+    player?.setLoop(loop);
+    hint.textContent = blind ? '先听，长按句子看原文'
+      : loop ? '点一句会一直重复，暂停即停' : '点句子播放这一句';
+  };
+  blindBtn.addEventListener('click', () => { store.setPrefs({ blind: !store.getPrefs().blind }); apply(); });
+  if (player) loopBtn.addEventListener('click', () => { store.setPrefs({ loop: !store.getPrefs().loop }); apply(); });
+  else loopBtn.hidden = true;
+  apply();
+}
+
 function renderSentence(s) {
   const en = el('span', { class: 'en' }, segmentSentence(s.en, s.phrases).map((seg) =>
     seg.phrase === null ? seg.text : el('span', { class: 'phrase', 'data-phrase': seg.phrase }, seg.text)));
@@ -106,7 +135,8 @@ function renderArticle(a) {
     timer = setTimeout(() => {
       timer = null;
       suppressClick = true;
-      sentEl.classList.toggle('zh-one');
+      if (document.body.classList.contains('blind') && !sentEl.classList.contains('revealed')) sentEl.classList.add('revealed');
+      else sentEl.classList.toggle('zh-one');
     }, 500);
   });
   wrap.addEventListener('pointermove', (e) => {
@@ -122,7 +152,8 @@ function renderArticle(a) {
     if (!sentEl) return;
     const phraseEl = e.target.closest('.phrase, .zh-phrase');
     if (phraseEl) {
-      openSheet(byId.get(sentEl.dataset.id)?.phrases?.[Number(phraseEl.dataset.phrase)]);
+      const s = byId.get(sentEl.dataset.id);
+      openSheet(s?.phrases?.[Number(phraseEl.dataset.phrase)], s);
       return;
     }
     if (!sentEl.classList.contains('no-audio')) playSentence?.(sentEl.dataset.id);
@@ -144,12 +175,22 @@ function setupZh() {
 const sheet = document.getElementById('sheet');
 const backdrop = document.getElementById('sheet-backdrop');
 
-function openSheet(p) {
+function openSheet(p, sentence) {
   if (!p) return;
+  // 短语也能收进生词本，例句用它所在的这句
+  const entry = { word: p.text, pos: p.pos, meaning: p.meaning, example: sentence?.en };
+  const save = el('button', { type: 'button', class: 'save' });
+  const paint = (saved) => {
+    save.textContent = saved ? '★ 已收进生词本' : '☆ 收进生词本';
+    save.setAttribute('aria-pressed', String(saved));
+  };
+  paint(store.isSaved(entry.word, id));
+  save.addEventListener('click', () => paint(store.toggleWord(entry, id)));
   setContent(document.getElementById('sheet-body'),
     el('div', { class: 'term' }, p.text, ' ', el('span', { class: 'muted small' }, p.pos ?? '')),
     p.meaning ? el('p', {}, p.meaning) : null,
-    p.note ? el('p', { class: 'muted small' }, p.note) : null);
+    p.note ? el('p', { class: 'muted small' }, p.note) : null,
+    save);
   sheet.hidden = false;
   backdrop.hidden = false;
 }
@@ -197,6 +238,7 @@ function renderQuiz(a) {
     };
     opts.forEach((b, oi) => b.addEventListener('click', () => {
       const rec = store.saveAnswer(id, qi, oi, key);
+      if (oi !== q.answer && rec.answers[qi] === oi) store.addMistake(id, qi, q, oi);
       paint(rec.answers[qi]);
       showScore(rec);
     }));

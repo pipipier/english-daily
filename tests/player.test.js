@@ -76,3 +76,18 @@ test('setRate 同时设置 playbackRate 和 defaultPlaybackRate；onState 反映
   player.toggle();
   assert.deepEqual(states, [true, false]);
 });
+
+test('单句循环：到句尾回到句首继续播放，暂停后停止循环', () => {
+  const audio = new FakeAudio();
+  const player = new AudioController(audio, timeline);
+  player.setLoop(true);
+  player.playSentence('a');
+  audio.tick(8.05);
+  assert.equal(audio.paused, false);
+  assert.equal(audio.currentTime, 6);
+  player.pause();
+  player.setLoop(false);
+  player.playSentence('a');
+  audio.tick(8.05);
+  assert.equal(audio.paused, true);
+});

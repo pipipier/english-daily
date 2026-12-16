@@ -51,7 +51,7 @@ test('损坏或类型不对的数据返回默认值', () => {
   }));
   assert.deepEqual(store.allProgress(), {});
   assert.deepEqual(store.getWords(), []);
-  assert.deepEqual(store.getPrefs(), { showZh: false, rate: 1 });
+  assert.deepEqual(store.getPrefs(), { showZh: false, rate: 1, blind: false, loop: false });
 });
 
 test('storage 为 null 时仅在本次会话内存中保存', () => {
@@ -95,12 +95,12 @@ test('setItem 抛错时静默忽略', () => {
 });
 
 test('收藏生词按 word + lessonId 去重，可取消', () => {
-  const store = createStore(memoryStorage(), { now: fixedNow });
+  const store = createStore(memoryStorage(), { now: fixedNow, today: () => '2026-12-16' });
   const entry = { word: 'purchase', meaning: '购买' };
   assert.equal(store.toggleWord(entry, 'd1'), true);
   assert.equal(store.toggleWord(entry, 'd2'), true);
   assert.equal(store.isSaved('purchase', 'd1'), true);
-  assert.deepEqual(store.getWords()[0], { word: 'purchase', lessonId: 'd1', savedAt: fixedNow(), entry });
+  assert.deepEqual(store.getWords()[0], { word: 'purchase', lessonId: 'd1', savedAt: fixedNow(), entry, box: 0, due: '2026-12-16' });
   assert.equal(store.toggleWord(entry, 'd1'), false);
   assert.equal(store.isSaved('purchase', 'd1'), false);
   assert.equal(store.getWords().length, 1);
@@ -108,6 +108,6 @@ test('收藏生词按 word + lessonId 去重，可取消', () => {
 
 test('偏好与默认值合并', () => {
   const store = createStore(memoryStorage());
-  assert.deepEqual(store.setPrefs({ showZh: true }), { showZh: true, rate: 1 });
-  assert.deepEqual(store.getPrefs(), { showZh: true, rate: 1 });
+  assert.deepEqual(store.setPrefs({ showZh: true }), { showZh: true, rate: 1, blind: false, loop: false });
+  assert.deepEqual(store.getPrefs(), { showZh: true, rate: 1, blind: false, loop: false });
 });
