@@ -28,14 +28,20 @@ english-daily/              ← git 仓库根目录 = 网站根目录
 ├── index.html              ← 首页：今日 + 往期列表 + 生词本入口
 ├── lesson.html             ← 课程页：lesson.html?id=YYYY-MM-DD
 ├── wordbook.html           ← 我的生词本
+├── package.json            ← 只为声明 ES module 和 npm test，无依赖
 ├── assets/
 │   ├── style.css           ← 手机优先样式
-│   ├── data.js             ← 读取 index.json / article.json（含重试、no-cache）
-│   ├── progress.js         ← 学习记录读写（localStorage 封装）
-│   ├── player.js           ← 音频控制：单句播放、全文播放、当前句查找
-│   ├── home.js             ← 首页渲染
-│   ├── lesson.js           ← 课程页渲染与交互
-│   └── wordbook.js         ← 生词本渲染
+│   ├── data.js             ← 读取 index.json / article.json（no-cache）、id 校验
+│   ├── dom.js              ← el() 建节点、加载中/出错提示
+│   ├── progress.js         ← 学习记录读写（localStorage 封装，纯逻辑）
+│   ├── timeline.js         ← 句子时间轴、当前句查找、时间格式化（纯逻辑）
+│   ├── text.js             ← 句中短语切分（纯逻辑）
+│   ├── player.js           ← AudioController：单句播放、全文播放
+│   ├── playbar.js          ← 播放条 UI、高亮、自动滚动
+│   ├── vocab.js            ← 生词卡片（课程页与生词本共用）
+│   ├── home.js             ← 首页
+│   ├── lesson.js           ← 课程页
+│   └── wordbook.js         ← 生词本
 ├── tests/                  ← node --test 单元测试
 ├── output/                 ← 已有，原样发布
 ├── content/  prompts/  pipeline.py   ← 已有，不改
@@ -45,7 +51,7 @@ english-daily/              ← git 仓库根目录 = 网站根目录
 
 网站文件放在仓库根目录，GitHub Pages 可直接访问 `output/`，不复制数据。所有路径用相对路径，以便部署在 `https://<用户名>.github.io/<仓库名>/` 子路径下。
 
-`progress.js` 和 `player.js` 中的纯逻辑（当前句查找、记录读写）写成不依赖 DOM 的函数，以 ES module 导出，供浏览器和 `node --test` 共用。
+`progress.js`、`timeline.js`、`text.js` 是不依赖 DOM 的纯逻辑，`player.js` 只依赖一个 audio 元素，以 ES module 导出，供浏览器和 `node --test` 共用。
 
 ## 页面
 
@@ -77,7 +83,7 @@ english-daily/              ← git 仓库根目录 = 网站根目录
 
 ### 音频
 
-- **点句**：`currentTime = sentence.audio.start` 并播放，到 `sentence.audio.end` 自动暂停（单句模式）。点同一句重播。单句模式下用 `requestAnimationFrame` 检查时间，保证停得准。
+- **点句**：`currentTime = sentence.audio.start` 并播放，到 `sentence.audio.end` 自动暂停（单句模式）。点同一句重播。播放期间用 `requestAnimationFrame` 检查时间，保证停得准。音频元数据还没加载时，等 `loadedmetadata` 后再跳转。
 - **播放条 ▶**：从当前位置连续播放到结尾（全文模式），不在句尾停。
 - 单句模式中点 ▶ 切换为全文模式继续播放。
 - 没有 `audio` 字段的句子：正常显示，不可点播（无指针样式）。
@@ -90,7 +96,7 @@ english-daily/              ← git 仓库根目录 = 网站根目录
 ### 中文显隐
 
 - 默认隐藏中文；播放条"中文"开关控制全部句子中文的显示，偏好存 `localStorage`。
-- 中文隐藏时，长按（≥500ms）或双击某句，只切换该句中文的显示。长按/双击不触发播放。
+- 中文隐藏时，长按（≥500ms）某句，只切换该句中文的显示。长按不触发播放。（不用双击：双击会先触发两次单击，导致句子被播放。）
 
 ### 短语释义
 
@@ -138,7 +144,7 @@ english-daily/              ← git 仓库根目录 = 网站根目录
 
 ### 一次性准备
 
-1. 在 `english-daily/` 中 `git init`，添加 `.gitignore`。
+1. 在 `english-daily/` 中 `git init`，添加 `.gitignore`（含 `models/`、`.venv/`）。
 2. 用户在 GitHub 新建公开仓库并提供地址；添加 remote 后首次推送（推送前征得用户同意）。
 3. 用户在仓库 Settings → Pages 选择 "Deploy from branch: main / (root)"。
 4. 加一个空的 `.nojekyll` 文件，让 GitHub Pages 原样发布所有文件。
@@ -148,11 +154,12 @@ english-daily/              ← git 仓库根目录 = 网站根目录
 ```bash
 ./publish.sh                 # 生成今天的课 → 合成音频 → 本地预览 → 确认 → commit + push
 ./publish.sh --no-generate   # 跳过生成，只对已有的 content/ 重新 build（今天的）再发布
-./publish.sh --level B1 --voice uk   # 其余参数透传给 pipeline.py
+./publish.sh --level B1 --voice uk   # --level/--topic/--model 传给 generate，--voice/--speed/--no-audio-notice 传给 build
 ```
 
 流程：
 
+0. 检查已设置 git 远程仓库 `origin`，没有就退出。Python 优先用 `.venv/bin/python`。
 1. 若 `content/<今天>.json` 不存在且未加 `--no-generate`：`python pipeline.py generate …`
 2. `python pipeline.py build content/<今天>.json …`
 3. 在本机起 `python3 -m http.server 8000`，打印 `http://localhost:8000/lesson.html?id=<今天>`，等待用户回车确认（输入 n 取消，取消时停止预览服务器、不提交）
