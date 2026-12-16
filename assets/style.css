@@ -146,17 +146,8 @@ body.zh-on .sent .zh, .sent.zh-one .zh { display: block; }
 @keyframes rise { from { transform: translateY(100%); } }
 @keyframes fade { from { opacity: 0; } }
 
-/* 首页：打卡 + 今天的待办 */
-.strip { padding: 18px 0 4px; }
-.streak { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.streak-n { font-family: var(--serif); font-weight: 700; font-size: 1.15rem; white-space: nowrap; }
-.week { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; flex-shrink: 0; }
-.week li {
-  width: 23px; height: 23px; display: grid; place-items: center; border-radius: 50%;
-  font-size: .7rem; color: var(--pencil); border: 1px solid var(--rule);
-}
-.week li.on { background: var(--marker); border-color: var(--marker); color: var(--ink); font-weight: 600; }
-.todo { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+/* 首页：复习提醒 */
+.todo { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .todo-item {
   display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 20px;
   background: var(--pen-soft); color: var(--pen); font-weight: 600; font-size: .9rem; text-decoration: none;

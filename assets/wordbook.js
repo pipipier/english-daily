@@ -55,7 +55,7 @@ function startReview() {
   const finish = () => {
     setContent(app, el('div', { class: 'review-done' },
       el('h1', {}, '复习完了'),
-      el('p', { class: 'muted' }, `这一轮复习了 ${total} 个词，连续学习 ${store.getStreak()} 天。`),
+      el('p', { class: 'muted' }, `这一轮复习了 ${total} 个词。`),
       el('a', { class: 'cta', href: '#' }, '回到生词本')));
   };
 

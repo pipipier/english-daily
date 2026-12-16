@@ -1,4 +1,4 @@
-// 复习间隔与连续学习天数（纯函数，日期都是本地 YYYY-MM-DD）
+// 复习间隔（纯函数，日期都是本地 YYYY-MM-DD）
 
 // 第 n 格答对后，隔多少天再复习
 export const INTERVALS = [0, 1, 2, 4, 7, 15, 30];
@@ -18,14 +18,3 @@ export function nextReview(word, known, today) {
 }
 
 export const isDue = (word, today) => (word.due ?? today) <= today;
-
-export function streak(days, today) {
-  const set = new Set(days);
-  let day = set.has(today) ? today : addDays(today, -1);
-  let n = 0;
-  while (set.has(day)) {
-    n += 1;
-    day = addDays(day, -1);
-  }
-  return n;
-}

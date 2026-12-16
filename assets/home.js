@@ -2,7 +2,6 @@ import { loadIndex, lessonUrl } from './data.js';
 import { el, setContent, showError, showLoading } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { formatTime } from './timeline.js';
-import { addDays } from './study.js';
 
 const store = createStore(defaultStorage());
 const app = document.getElementById('app');
@@ -37,22 +36,11 @@ function listItem(l, rec) {
     el('div', {}, el('div', { class: 'title' }, l.title.en), metaRow(l, rec))));
 }
 
-// 学习打卡：连续天数 + 最近 7 天，以及今天要复习的词
-function studyStrip() {
-  const days = new Set(store.studyDays());
-  const today = localToday();
-  const n = store.getStreak();
-  const week = Array.from({ length: 7 }, (_, i) => addDays(today, i - 6));
+// 今天有到期的生词时，提醒去复习
+function reviewLink() {
   const due = store.dueWords().length;
-  return el('section', { class: 'strip' },
-    el('div', { class: 'streak' },
-      el('div', {},
-        el('div', { class: 'streak-n' }, n ? `连续学习 ${n} 天` : '今天开始打卡'),
-        el('div', { class: 'small muted' }, days.has(today) ? '今天已经学过了' : '学完一课（点「标记完成」）或复习生词就算打卡')),
-      el('ol', { class: 'week', 'aria-label': '最近 7 天' }, week.map((d) =>
-        el('li', { class: days.has(d) ? 'on' : null, title: d }, ['日', '一', '二', '三', '四', '五', '六'][new Date(`${d}T12:00:00`).getDay()])))),
-    due ? el('div', { class: 'todo' },
-      el('a', { class: 'todo-item', href: 'wordbook.html#review' }, `复习 ${due} 个生词`)) : null);
+  return due ? el('div', { class: 'todo' },
+    el('a', { class: 'todo-item', href: 'wordbook.html#review' }, `复习 ${due} 个生词`)) : null;
 }
 
 async function render() {
@@ -74,7 +62,7 @@ async function render() {
   const [latest, ...rest] = lessons;
   setContent(app,
     latestCard(latest, progress[latest.id]),
-    studyStrip(),
+    reviewLink(),
     rest.length ? el('h2', {}, '往期') : null,
     rest.length ? el('ul', { class: 'lesson-list' }, rest.map((l) => listItem(l, progress[l.id]))) : null);
 }

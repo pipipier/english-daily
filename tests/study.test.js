@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { addDays, nextReview, isDue, streak, INTERVALS } from '../assets/study.js';
+import { addDays, nextReview, isDue, INTERVALS } from '../assets/study.js';
 import { createStore } from '../assets/progress.js';
 
 function memoryStorage() {
@@ -27,29 +27,13 @@ test('没有 due 的旧生词算作今天到期', () => {
   assert.equal(isDue({ due: '2026-12-17' }, '2026-12-16'), false);
 });
 
-test('连续天数：从今天往回数；今天还没学就从昨天数', () => {
-  assert.equal(streak([], '2026-12-16'), 0);
-  assert.equal(streak(['2026-12-14', '2026-12-15', '2026-12-16'], '2026-12-16'), 3);
-  assert.equal(streak(['2026-12-14', '2026-12-15'], '2026-12-16'), 2);
-  assert.equal(streak(['2026-12-13', '2026-12-15', '2026-12-16'], '2026-12-16'), 2);
-  assert.equal(streak(['2026-12-14'], '2026-12-16'), 0);
-});
-
 const opts = { now: () => '2026-12-16T09:00:00.000Z', today: () => '2026-12-16' };
 
-test('收藏的新词今天到期；复习后更新并记录学习日', () => {
+test('收藏的新词今天到期；复习后推迟', () => {
   const store = createStore(memoryStorage(), opts);
   store.toggleWord({ word: 'notice' }, 'd1');
   assert.equal(store.dueWords().length, 1);
   store.reviewWord('notice', 'd1', true);
   assert.equal(store.dueWords().length, 0);
   assert.equal(store.getWords()[0].box, 1);
-  assert.deepEqual(store.studyDays(), ['2026-12-16']);
-});
-
-test('完成测验记录学习日', () => {
-  const store = createStore(memoryStorage(), opts);
-  store.saveAnswer('d1', 0, 0, [0]);
-  assert.deepEqual(store.studyDays(), ['2026-12-16']);
-  assert.equal(store.getStreak(), 1);
 });

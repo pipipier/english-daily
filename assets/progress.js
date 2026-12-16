@@ -1,6 +1,6 @@
 // 学习记录：全部存在浏览器 localStorage，键名前缀 ed:
 // 存储不可用或数据损坏时返回默认值，写入失败静默忽略。
-import { localDate, nextReview, isDue, streak } from './study.js';
+import { localDate, nextReview, isDue } from './study.js';
 
 const PREFIX = 'ed:';
 const DEFAULT_PREFS = { showZh: false, rate: 1, blind: false, loop: false };
@@ -47,13 +47,6 @@ export function createStore(storage, { now = () => new Date().toISOString(), tod
   const readProgress = () => read('progress', isPlainObject, {});
   const readWords = () => read('words', Array.isArray, []);
   const getPrefs = () => ({ ...DEFAULT_PREFS, ...read('prefs', isPlainObject, {}) });
-  const readDays = () => read('days', Array.isArray, []);
-
-  function markStudied() {
-    const days = readDays();
-    const d = today();
-    if (!days.includes(d)) write('days', [...days, d].slice(-400));
-  }
 
   function updateLesson(id, fn) {
     const all = readProgress();
@@ -78,23 +71,15 @@ export function createStore(storage, { now = () => new Date().toISOString(), tod
           next.total = answerKey.length;
           next.done = true;
           next.doneAt = now();
-          markStudied();
         }
         return next;
       });
     },
 
     setDone(id, done) {
-      if (done) markStudied();
       return updateLesson(id, (rec) => ({ ...rec, done, doneAt: done ? now() : null }));
     },
 
-    // 学习日：本地记录 + 旧版完成记录里的日期
-    studyDays() {
-      const fromLessons = Object.values(readProgress()).filter((r) => r?.done && r.doneAt).map((r) => localDate(r.doneAt));
-      return [...new Set([...readDays(), ...fromLessons])].sort();
-    },
-    getStreak() { return streak(this.studyDays(), today()); },
 
 
     getPrefs,
@@ -125,7 +110,6 @@ export function createStore(storage, { now = () => new Date().toISOString(), tod
       if (!w) return null;
       Object.assign(w, nextReview(w, known, today()));
       write('words', words);
-      markStudied();
       return w;
     },
   };
