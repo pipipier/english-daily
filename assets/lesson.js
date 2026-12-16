@@ -36,6 +36,7 @@ async function init() {
     const player = setupPlayback({ article, id, store, articleEl });
     if (player) playSentence = (sid) => player.playSentence(sid);
     setupPractice(player);
+    setupExport();
   } catch (err) {
     console.error(err);
     showError(app, '加载失败，点击重试', init);
@@ -149,6 +150,29 @@ function setupZh() {
   apply(store.getPrefs().showZh);
   btn.addEventListener('click', () => apply(store.setPrefs({ showZh: !store.getPrefs().showZh }).showZh));
   document.getElementById('playbar').hidden = false;
+}
+
+// 导出 PDF：用浏览器的打印功能，选「存储为 PDF」；打印样式见 style.css 的 @media print
+function setupExport() {
+  const btn = document.getElementById('btn-export');
+  const exportAs = (mode) => {
+    closeSheet();
+    document.body.classList.add(`print-${mode}`);
+    // 等底部卡片收起后再打开打印窗口
+    setTimeout(() => window.print(), 50);
+  };
+  window.addEventListener('afterprint', () => document.body.classList.remove('print-en', 'print-zh'));
+  btn.addEventListener('click', () => {
+    setContent(document.getElementById('sheet-body'),
+      el('div', { class: 'term' }, '导出 PDF'),
+      el('p', { class: 'muted small' }, '在打印窗口里选「存储为 PDF」。手机上：分享 → 打印 → 再分享保存。'),
+      el('div', { class: 'export-options' },
+        el('button', { type: 'button', class: 'btn secondary', onclick: () => exportAs('en') }, '只要英文'),
+        el('button', { type: 'button', class: 'btn', onclick: () => exportAs('zh') }, '英文 + 中文和重点词句')));
+    sheet.hidden = false;
+    backdrop.hidden = false;
+  });
+  btn.hidden = false;
 }
 
 const sheet = document.getElementById('sheet');
