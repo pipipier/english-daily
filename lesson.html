@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>English Daily</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="lesson">
+  <main>
+    <header class="topnav">
+      <a href="./">← 返回</a>
+      <a href="wordbook.html">生词本</a>
+    </header>
+    <div id="app"></div>
+  </main>
+
+  <div class="playbar" id="playbar" hidden>
+    <button type="button" class="play" id="btn-play" aria-label="播放">▶</button>
+    <input type="range" id="seek" min="0" max="0" step="0.1" value="0" aria-label="播放进度">
+    <span class="time" id="time">0:00 / 0:00</span>
+    <button type="button" id="btn-rate" aria-label="语速">1×</button>
+    <button type="button" class="zh-toggle" id="btn-zh" aria-pressed="false">中文</button>
+  </div>
+
+  <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" hidden>
+    <button type="button" class="close" id="sheet-close" aria-label="关闭">✕</button>
+    <div id="sheet-body"></div>
+  </div>
+
+  <audio id="audio" preload="metadata"></audio>
+  <script type="module" src="assets/lesson.js"></script>
+</body>
+</html>
