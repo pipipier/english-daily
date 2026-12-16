@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-16T09:16:06",
+  "lessons": [
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "level": "B2",
+      "topic": "Money habits",
+      "title": {
+        "en": "Why Paying with Your Phone Feels Painless",
+        "zh": "为什么用手机付款让人毫无痛感"
+      },
+      "summary_zh": "现金付款时我们能真切感到“失去”，而手机支付把钱变成屏幕上的数字，又省去了犹豫的时间，所以小额消费容易不知不觉累积；不过电子支付留下的消费记录，也能帮助我们看清并改变自己的习惯。",
+      "word_count": 374,
+      "reading_minutes": 2,
+      "duration": 142.977
+    },
+    {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "level": "B2",
+      "topic": "Psychology",
+      "title": {
+        "en": "Why Boredom Might Be Good for You",
+        "zh": "为什么无聊可能对你有好处"
+      },
+      "summary_zh": "无聊不只是令人不快的感觉，它提醒我们去寻找更有意义的事，还可能激发创造力；但长期的无聊和缺乏目标需要认真对待。",
+      "word_count": 389,
+      "reading_minutes": 3,
+      "duration": 154.341
+    }
+  ]
+}

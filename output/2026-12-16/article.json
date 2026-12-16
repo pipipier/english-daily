@@ -1,0 +1,948 @@
+{
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "level": "B2",
+  "topic": "Money habits",
+  "title": {
+    "en": "Why Paying with Your Phone Feels Painless",
+    "zh": "为什么用手机付款让人毫无痛感"
+  },
+  "summary_zh": "现金付款时我们能真切感到“失去”，而手机支付把钱变成屏幕上的数字，又省去了犹豫的时间，所以小额消费容易不知不觉累积；不过电子支付留下的消费记录，也能帮助我们看清并改变自己的习惯。",
+  "word_count": 374,
+  "reading_minutes": 2,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 142.977,
+    "title": {
+      "start": 3.275,
+      "end": 5.387
+    }
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "Think about the last time you bought a coffee.",
+          "zh": "回想一下你上一次买咖啡的情景。",
+          "phrases": [
+            {
+              "text": "think about",
+              "pos": "phr.",
+              "meaning": "回想，想一想",
+              "note": "祈使句开头，直接把读者带入场景；think about 侧重“细想”，think of 侧重“想到”"
+            },
+            {
+              "text": "the last time",
+              "pos": "phr.",
+              "meaning": "上一次",
+              "note": "后面直接跟从句，不需要 when：the last time (that) you bought..."
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 6.587,
+            "end": 8.805
+          }
+        },
+        {
+          "en": "You probably tapped your phone or scanned a code, and the money left your account without a sound.",
+          "zh": "你多半是碰了一下手机或扫了个码，钱就悄无声息地离开了你的账户。",
+          "phrases": [
+            {
+              "text": "tap",
+              "pos": "v.",
+              "meaning": "轻触，轻碰",
+              "note": "这里指把手机在刷卡机上“碰一下”付款，不是“水龙头”的意思"
+            },
+            {
+              "text": "scan a code",
+              "pos": "phr.",
+              "meaning": "扫码",
+              "note": "二维码是 QR code"
+            },
+            {
+              "text": "account",
+              "pos": "n.",
+              "meaning": "（银行）账户",
+              "note": "这里不是“叙述、报告”的意思"
+            },
+            {
+              "text": "without a sound",
+              "pos": "phr.",
+              "meaning": "悄无声息地"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 9.255,
+            "end": 14.418
+          }
+        },
+        {
+          "en": "A generation ago, the same purchase would have meant opening a wallet, counting out bills and coins, and watching them disappear into someone else's hand.",
+          "zh": "放在一代人以前，同样买一杯咖啡，就得打开钱包，一张张一枚枚数出纸币和硬币，再看着它们消失在别人手里。",
+          "phrases": [
+            {
+              "text": "a generation ago",
+              "pos": "phr.",
+              "meaning": "一代人以前（约二三十年前）"
+            },
+            {
+              "text": "purchase",
+              "pos": "n.",
+              "meaning": "购买；买的东西",
+              "note": "比 buy 正式，可作名词也可作动词；重音在第一个音节 /ˈpɜːrtʃəs/"
+            },
+            {
+              "text": "would have meant",
+              "pos": "phr.",
+              "meaning": "（在当时）本来意味着",
+              "note": "would have done 表示对过去情况的设想；mean doing 表示“意味着做某事”"
+            },
+            {
+              "text": "count out",
+              "pos": "phr.",
+              "meaning": "一张一张（一个一个）地数出来"
+            },
+            {
+              "text": "bills and coins",
+              "pos": "phr.",
+              "meaning": "纸币和硬币",
+              "note": "bill 在美式英语中是“纸币”，英式英语用 note；bill 还有“账单”的意思"
+            },
+            {
+              "text": "watch them disappear",
+              "pos": "phr.",
+              "meaning": "看着它们消失",
+              "note": "watch sb./sth. do：感官动词后接不带 to 的动词原形"
+            }
+          ],
+          "id": "p1s3",
+          "audio": {
+            "start": 14.868,
+            "end": 24.191
+          }
+        },
+        {
+          "en": "The price may be similar, but the experience of paying has changed completely.",
+          "zh": "价格也许差不多，但付款的体验已经完全变了。",
+          "phrases": [
+            {
+              "text": "similar",
+              "pos": "adj.",
+              "meaning": "相似的，差不多的",
+              "note": "similar to...：与……相似"
+            },
+            {
+              "text": "the experience of paying",
+              "pos": "phr.",
+              "meaning": "付款这一体验",
+              "note": "of 后接 -ing；experience 作“一次体验”讲时可数"
+            },
+            {
+              "text": "completely",
+              "pos": "adv.",
+              "meaning": "完全地，彻底地"
+            }
+          ],
+          "id": "p1s4",
+          "audio": {
+            "start": 24.641,
+            "end": 29.249
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Psychologists sometimes talk about the \"pain of paying\", which is the small feeling of loss we experience when we give money away.",
+          "zh": "心理学家有时会谈到“付款之痛”，指的是我们把钱交出去时体会到的那一丝失落感。",
+          "phrases": [
+            {
+              "text": "psychologist",
+              "pos": "n.",
+              "meaning": "心理学家",
+              "note": "开头的 p 不发音：/saɪˈkɑːlədʒɪst/"
+            },
+            {
+              "text": "pain of paying",
+              "pos": "phr.",
+              "meaning": "付款之痛（花钱时的心疼感）"
+            },
+            {
+              "text": "which is",
+              "pos": "phr.",
+              "meaning": "也就是，指的是",
+              "note": "非限制性定语从句，对前面的术语作补充解释，which 前有逗号"
+            },
+            {
+              "text": "feeling of loss",
+              "pos": "phr.",
+              "meaning": "失落感，失去的感觉",
+              "note": "loss 是 lose 的名词形式"
+            },
+            {
+              "text": "experience",
+              "pos": "v.",
+              "meaning": "体会到，感受到",
+              "note": "这里作动词；前面省略了关系代词 that/which"
+            },
+            {
+              "text": "give away",
+              "pos": "phr.",
+              "meaning": "交出去，送出去"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 30.349,
+            "end": 38.541
+          }
+        },
+        {
+          "en": "With cash, this feeling is hard to ignore, because we can see and touch what we are losing.",
+          "zh": "用现金时，这种感觉很难忽视，因为我们看得见、摸得着自己正在失去的东西。",
+          "phrases": [
+            {
+              "text": "cash",
+              "pos": "n.",
+              "meaning": "现金",
+              "note": "不可数名词；“用现金付”是 pay in cash"
+            },
+            {
+              "text": "hard to ignore",
+              "pos": "phr.",
+              "meaning": "很难忽视",
+              "note": "be + adj. + to do 结构，主语是 ignore 的逻辑宾语"
+            },
+            {
+              "text": "what we are losing",
+              "pos": "phr.",
+              "meaning": "我们正在失去的东西",
+              "note": "what 引导宾语从句，相当于 the thing that"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 38.991,
+            "end": 44.153
+          }
+        },
+        {
+          "en": "Digital payments, on the other hand, turn money into a number on a screen.",
+          "zh": "相比之下，电子支付把钱变成了屏幕上的一个数字。",
+          "phrases": [
+            {
+              "text": "digital payment",
+              "pos": "phr.",
+              "meaning": "电子支付，数字支付"
+            },
+            {
+              "text": "on the other hand",
+              "pos": "phr.",
+              "meaning": "另一方面，相比之下",
+              "note": "用于引出对比；作插入语时前后用逗号隔开"
+            },
+            {
+              "text": "turn ... into",
+              "pos": "phr.",
+              "meaning": "把……变成"
+            }
+          ],
+          "id": "p2s3",
+          "audio": {
+            "start": 44.603,
+            "end": 49.169
+          }
+        },
+        {
+          "en": "Nothing physical changes hands, so the loss is easy to overlook.",
+          "zh": "没有任何实物易手，所以这种损失很容易被忽略。",
+          "phrases": [
+            {
+              "text": "physical",
+              "pos": "adj.",
+              "meaning": "有形的，实物的",
+              "note": "这里不是“身体的”的意思；形容词修饰 nothing 要后置：nothing physical"
+            },
+            {
+              "text": "change hands",
+              "pos": "phr.",
+              "meaning": "易手，转到别人手里",
+              "note": "习语，hands 固定用复数"
+            },
+            {
+              "text": "overlook",
+              "pos": "v.",
+              "meaning": "忽略，没注意到",
+              "note": "overlook 多指无意中没看到；ignore 是故意不理会"
+            }
+          ],
+          "id": "p2s4",
+          "audio": {
+            "start": 49.619,
+            "end": 53.715
+          }
+        },
+        {
+          "en": "Some researchers have found that people tend to spend more freely when a payment feels less real, even if they can afford exactly the same amount.",
+          "zh": "一些研究者发现，当付款的感觉不那么真实时，人们花钱往往更随意，即使他们能负担的金额完全一样。",
+          "phrases": [
+            {
+              "text": "tend to",
+              "pos": "phr.",
+              "meaning": "往往会，倾向于",
+              "note": "名词是 tendency"
+            },
+            {
+              "text": "spend freely",
+              "pos": "phr.",
+              "meaning": "花钱大方、随意",
+              "note": "freely 这里是“不受约束地”，不是“免费地”"
+            },
+            {
+              "text": "feel real",
+              "pos": "phr.",
+              "meaning": "感觉真实",
+              "note": "feel 是系动词，后接形容词"
+            },
+            {
+              "text": "even if",
+              "pos": "conj.",
+              "meaning": "即使",
+              "note": "引导让步状语从句"
+            },
+            {
+              "text": "afford",
+              "pos": "v.",
+              "meaning": "负担得起",
+              "note": "常与 can / could / be able to 连用"
+            },
+            {
+              "text": "amount",
+              "pos": "n.",
+              "meaning": "金额，数额"
+            }
+          ],
+          "id": "p2s5",
+          "audio": {
+            "start": 54.165,
+            "end": 63.103
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Convenience plays a part as well.",
+          "zh": "便利也是原因之一。",
+          "phrases": [
+            {
+              "text": "convenience",
+              "pos": "n.",
+              "meaning": "便利，方便",
+              "note": "形容词是 convenient"
+            },
+            {
+              "text": "play a part",
+              "pos": "phr.",
+              "meaning": "起作用，是因素之一",
+              "note": "也可以说 play a role"
+            },
+            {
+              "text": "as well",
+              "pos": "phr.",
+              "meaning": "也，同样",
+              "note": "放在句末，相当于 too"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 64.203,
+            "end": 66.145
+          }
+        },
+        {
+          "en": "Every extra step between wanting something and owning it gives us a moment to think twice.",
+          "zh": "从想要一样东西到拥有它，中间每多一个步骤，就让我们多一次三思的机会。",
+          "phrases": [
+            {
+              "text": "extra",
+              "pos": "adj.",
+              "meaning": "额外的，多出来的"
+            },
+            {
+              "text": "between ... and ...",
+              "pos": "prep.",
+              "meaning": "在……和……之间",
+              "note": "between 是介词，所以后面用 -ing：wanting、owning"
+            },
+            {
+              "text": "own",
+              "pos": "v.",
+              "meaning": "拥有",
+              "note": "这里作动词，不是形容词“自己的”"
+            },
+            {
+              "text": "think twice",
+              "pos": "phr.",
+              "meaning": "三思，再考虑一下",
+              "note": "习语，常用于 think twice before doing"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 66.595,
+            "end": 72.013
+          }
+        },
+        {
+          "en": "Mobile payments remove almost all of those steps, so a decision that once took a minute now takes a second.",
+          "zh": "移动支付几乎省去了所有这些步骤，于是过去要花一分钟才做的决定，现在只需一秒钟。",
+          "phrases": [
+            {
+              "text": "mobile payment",
+              "pos": "phr.",
+              "meaning": "移动支付",
+              "note": "mobile 美音 /ˈmoʊbl/，英音 /ˈməʊbaɪl/"
+            },
+            {
+              "text": "remove",
+              "pos": "v.",
+              "meaning": "去掉，省去"
+            },
+            {
+              "text": "almost all of",
+              "pos": "phr.",
+              "meaning": "几乎所有的",
+              "note": "almost 不能直接修饰名词，要借助 all / every"
+            },
+            {
+              "text": "once",
+              "pos": "adv.",
+              "meaning": "曾经，过去",
+              "note": "这里不是“一次”的意思；that once took a minute 是定语从句，修饰 decision"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 72.463,
+            "end": 79.162
+          }
+        },
+        {
+          "en": "This is wonderful when we are in a hurry, but it also means that small purchases, which rarely seem important on their own, can add up without our noticing.",
+          "zh": "赶时间的时候这当然很棒，但这也意味着，那些单独看来几乎无关紧要的小额消费，会在我们不知不觉中积少成多。",
+          "phrases": [
+            {
+              "text": "in a hurry",
+              "pos": "phr.",
+              "meaning": "匆忙，赶时间"
+            },
+            {
+              "text": "rarely",
+              "pos": "adv.",
+              "meaning": "很少，几乎不",
+              "note": "含否定意味，相当于 seldom"
+            },
+            {
+              "text": "on their own",
+              "pos": "phr.",
+              "meaning": "单独来看",
+              "note": "on one's own 也常表示“独自、靠自己”"
+            },
+            {
+              "text": "add up",
+              "pos": "phr.",
+              "meaning": "积少成多，累积起来",
+              "note": "不及物用法；add up to + 数字 表示“总计达到”"
+            },
+            {
+              "text": "without our noticing",
+              "pos": "phr.",
+              "meaning": "在我们没有察觉的情况下",
+              "note": "our 是动名词 noticing 的逻辑主语，口语中也说 without us noticing"
+            }
+          ],
+          "id": "p3s4",
+          "audio": {
+            "start": 79.612,
+            "end": 89.319
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "sentences": [
+        {
+          "en": "None of this means that cash is better or that technology is to blame.",
+          "zh": "这一切并不是说现金更好，也不是说该怪技术。",
+          "phrases": [
+            {
+              "text": "none of this means",
+              "pos": "phr.",
+              "meaning": "这一切并不意味着",
+              "note": "none of this 作主语，谓语用单数"
+            },
+            {
+              "text": "be to blame",
+              "pos": "phr.",
+              "meaning": "应受责备，是……的原因",
+              "note": "主动形式表被动意义，不说 be to be blamed"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 90.419,
+            "end": 94.813
+          }
+        },
+        {
+          "en": "Paying by phone is fast, and it leaves a clear record of where our money goes.",
+          "zh": "用手机付款很快，而且会清楚地记录下我们的钱花到了哪里。",
+          "phrases": [
+            {
+              "text": "pay by phone",
+              "pos": "phr.",
+              "meaning": "用手机付款",
+              "note": "by + 支付方式：pay by card / by phone；但现金用 in cash。句中 Paying by phone 是动名词短语作主语"
+            },
+            {
+              "text": "leave a record",
+              "pos": "phr.",
+              "meaning": "留下记录",
+              "note": "record 作名词时重音在前 /ˈrekərd/，作动词时重音在后 /rɪˈkɔːrd/"
+            },
+            {
+              "text": "where our money goes",
+              "pos": "phr.",
+              "meaning": "我们的钱花到哪里去了",
+              "note": "where 引导的从句作介词 of 的宾语，用陈述语序"
+            }
+          ],
+          "id": "p4s2",
+          "audio": {
+            "start": 95.263,
+            "end": 99.743
+          }
+        },
+        {
+          "en": "In fact, that record may be its greatest strength.",
+          "zh": "事实上，这份记录可能正是它最大的优点。",
+          "phrases": [
+            {
+              "text": "in fact",
+              "pos": "phr.",
+              "meaning": "事实上，其实",
+              "note": "用于进一步强调或补充前面的说法"
+            },
+            {
+              "text": "strength",
+              "pos": "n.",
+              "meaning": "优点，长处",
+              "note": "这里不是“力气”的意思；反义词是 weakness"
+            }
+          ],
+          "id": "p4s3",
+          "audio": {
+            "start": 100.193,
+            "end": 102.86
+          }
+        },
+        {
+          "en": "People who look through their spending history from time to time are often surprised by what they find, and surprise is frequently the first step toward changing a habit.",
+          "zh": "时不时翻看自己消费记录的人，常常会对看到的内容感到吃惊，而吃惊往往正是改变习惯的第一步。",
+          "phrases": [
+            {
+              "text": "look through",
+              "pos": "phr.",
+              "meaning": "翻看，浏览"
+            },
+            {
+              "text": "spending history",
+              "pos": "phr.",
+              "meaning": "消费记录"
+            },
+            {
+              "text": "from time to time",
+              "pos": "phr.",
+              "meaning": "时不时，偶尔"
+            },
+            {
+              "text": "be surprised by",
+              "pos": "phr.",
+              "meaning": "对……感到吃惊",
+              "note": "也可以说 be surprised at"
+            },
+            {
+              "text": "frequently",
+              "pos": "adv.",
+              "meaning": "常常，往往",
+              "note": "比 often 正式"
+            },
+            {
+              "text": "the first step toward",
+              "pos": "phr.",
+              "meaning": "迈向……的第一步",
+              "note": "toward 是介词，后接 -ing；英式英语多写作 towards"
+            }
+          ],
+          "id": "p4s4",
+          "audio": {
+            "start": 103.31,
+            "end": 113.849
+          }
+        },
+        {
+          "en": "A quick look once a week can reveal patterns that are hard to notice in the moment, such as a daily snack or a subscription that nobody uses anymore.",
+          "zh": "每周快速看一眼，就能发现那些当下很难察觉的规律，比如每天都买的零食，或者一项早已没人用的订阅服务。",
+          "phrases": [
+            {
+              "text": "once a week",
+              "pos": "phr.",
+              "meaning": "每周一次"
+            },
+            {
+              "text": "reveal",
+              "pos": "v.",
+              "meaning": "揭示，显示出",
+              "note": "比 show 正式，常指让原本看不到的东西显露出来"
+            },
+            {
+              "text": "pattern",
+              "pos": "n.",
+              "meaning": "规律，模式",
+              "note": "这里指消费中反复出现的规律，不是“图案”的意思"
+            },
+            {
+              "text": "in the moment",
+              "pos": "phr.",
+              "meaning": "在当下，在当时"
+            },
+            {
+              "text": "such as",
+              "pos": "phr.",
+              "meaning": "比如，例如",
+              "note": "后面直接接名词举例，不接完整句子"
+            },
+            {
+              "text": "subscription",
+              "pos": "n.",
+              "meaning": "订阅（服务）",
+              "note": "动词是 subscribe to"
+            },
+            {
+              "text": "not ... anymore",
+              "pos": "phr.",
+              "meaning": "不再",
+              "note": "这里否定词是 nobody：nobody uses it anymore"
+            }
+          ],
+          "id": "p4s5",
+          "audio": {
+            "start": 114.299,
+            "end": 123.877
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "sentences": [
+        {
+          "en": "In the end, money has always been partly a matter of feeling rather than pure mathematics.",
+          "zh": "说到底，钱这件事从来就不只是纯粹的数学，也有一部分关乎感受。",
+          "phrases": [
+            {
+              "text": "in the end",
+              "pos": "phr.",
+              "meaning": "说到底，归根结底",
+              "note": "注意区别：at the end of... 表示“在……的末尾”"
+            },
+            {
+              "text": "partly",
+              "pos": "adv.",
+              "meaning": "部分地，在一定程度上"
+            },
+            {
+              "text": "a matter of",
+              "pos": "phr.",
+              "meaning": "是……的问题，关乎……"
+            },
+            {
+              "text": "rather than",
+              "pos": "phr.",
+              "meaning": "而不是"
+            },
+            {
+              "text": "pure",
+              "pos": "adj.",
+              "meaning": "纯粹的"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 124.977,
+            "end": 130.396
+          }
+        },
+        {
+          "en": "The tools we use to pay shape how we think about what things cost.",
+          "zh": "我们用来付款的工具，影响着我们怎样看待东西的价格。",
+          "phrases": [
+            {
+              "text": "the tools we use to pay",
+              "pos": "phr.",
+              "meaning": "我们用来付款的工具",
+              "note": "we use to pay 是定语从句；注意这里是 use sth. to do（用……做），不是 used to（过去常常）"
+            },
+            {
+              "text": "shape",
+              "pos": "v.",
+              "meaning": "塑造，影响",
+              "note": "这里作动词，是全句的谓语；不是名词“形状”"
+            },
+            {
+              "text": "what things cost",
+              "pos": "phr.",
+              "meaning": "东西值多少钱",
+              "note": "what 引导的从句作 about 的宾语"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 130.846,
+            "end": 134.686
+          }
+        },
+        {
+          "en": "As payment becomes more and more invisible, paying attention may turn out to be the most valuable habit of all.",
+          "zh": "随着付款变得越来越“看不见”，用心留意也许反而会成为最有价值的习惯。",
+          "phrases": [
+            {
+              "text": "as",
+              "pos": "conj.",
+              "meaning": "随着",
+              "note": "as 在这里表示两件事同时变化，不是“因为”"
+            },
+            {
+              "text": "more and more",
+              "pos": "phr.",
+              "meaning": "越来越"
+            },
+            {
+              "text": "invisible",
+              "pos": "adj.",
+              "meaning": "看不见的，无形的",
+              "note": "前缀 in- 表否定；反义词是 visible"
+            },
+            {
+              "text": "pay attention",
+              "pos": "phr.",
+              "meaning": "留意，注意",
+              "note": "这里是双关：全文讲 pay（付钱），结尾用 pay attention（付出注意力）呼应"
+            },
+            {
+              "text": "turn out to be",
+              "pos": "phr.",
+              "meaning": "结果是，原来是",
+              "note": "常带有“出乎意料”的意味"
+            },
+            {
+              "text": "valuable",
+              "pos": "adj.",
+              "meaning": "有价值的，宝贵的"
+            }
+          ],
+          "id": "p5s3",
+          "audio": {
+            "start": 135.136,
+            "end": 141.877
+          }
+        }
+      ],
+      "id": "p5"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "purchase",
+      "ipa": "/ˈpɜːrtʃəs/",
+      "pos": "n./v.",
+      "meaning": "购买；购买的东西",
+      "collocation": "make a purchase",
+      "example": "She made a small purchase at the gift shop."
+    },
+    {
+      "word": "account",
+      "ipa": "/əˈkaʊnt/",
+      "pos": "n.",
+      "meaning": "账户",
+      "collocation": "open an account",
+      "example": "He opened a new account for his travel savings."
+    },
+    {
+      "word": "ignore",
+      "ipa": "/ɪɡˈnɔːr/",
+      "pos": "v.",
+      "meaning": "忽视，不理会",
+      "collocation": "hard to ignore",
+      "example": "The noise from the street was impossible to ignore."
+    },
+    {
+      "word": "overlook",
+      "ipa": "/ˌoʊvərˈlʊk/",
+      "pos": "v.",
+      "meaning": "忽略，没注意到",
+      "collocation": "easy to overlook",
+      "example": "I overlooked one spelling mistake in my essay."
+    },
+    {
+      "word": "physical",
+      "ipa": "/ˈfɪzɪkl/",
+      "pos": "adj.",
+      "meaning": "有形的，实物的；身体的",
+      "collocation": "a physical copy",
+      "example": "Many readers still prefer physical books to e-books."
+    },
+    {
+      "word": "afford",
+      "ipa": "/əˈfɔːrd/",
+      "pos": "v.",
+      "meaning": "负担得起",
+      "collocation": "can afford to do sth.",
+      "example": "We can't afford to waste any more time."
+    },
+    {
+      "word": "tend",
+      "ipa": "/tend/",
+      "pos": "v.",
+      "meaning": "往往会，倾向于",
+      "collocation": "tend to do sth.",
+      "example": "Children tend to copy what their parents do."
+    },
+    {
+      "word": "convenience",
+      "ipa": "/kənˈviːniəns/",
+      "pos": "n.",
+      "meaning": "便利，方便",
+      "collocation": "for convenience",
+      "example": "For convenience, the hotel offers breakfast in your room."
+    },
+    {
+      "word": "add up",
+      "ipa": "/ˌæd ˈʌp/",
+      "pos": "phr.",
+      "meaning": "积少成多，累积",
+      "collocation": "small things add up",
+      "example": "Ten minutes of practice a day really adds up."
+    },
+    {
+      "word": "blame",
+      "ipa": "/bleɪm/",
+      "pos": "v./n.",
+      "meaning": "责怪；责任",
+      "collocation": "be to blame for sth.",
+      "example": "Nobody was to blame for the delay."
+    },
+    {
+      "word": "strength",
+      "ipa": "/streŋθ/",
+      "pos": "n.",
+      "meaning": "优点，长处；力量",
+      "collocation": "strengths and weaknesses",
+      "example": "Patience is one of her greatest strengths."
+    },
+    {
+      "word": "invisible",
+      "ipa": "/ɪnˈvɪzəbl/",
+      "pos": "adj.",
+      "meaning": "看不见的，无形的",
+      "collocation": "almost invisible",
+      "example": "The stars are invisible during the day."
+    },
+    {
+      "word": "turn out",
+      "ipa": "/ˌtɜːrn ˈaʊt/",
+      "pos": "phr.",
+      "meaning": "结果是，原来是",
+      "collocation": "turn out to be",
+      "example": "The difficult exam turned out to be quite easy."
+    },
+    {
+      "word": "valuable",
+      "ipa": "/ˈvæljuəbl/",
+      "pos": "adj.",
+      "meaning": "有价值的，宝贵的",
+      "collocation": "a valuable lesson",
+      "example": "Losing the match taught the team a valuable lesson."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the main idea of the article?",
+      "options": [
+        "Cash is a better way to pay than a phone.",
+        "The way we pay affects how we feel about spending.",
+        "Mobile payments are too dangerous to use.",
+        "Coffee costs much more than it did a generation ago."
+      ],
+      "answer": 1,
+      "explanation": "全文围绕“付款方式影响我们对花钱的感受”展开，结尾也说 The tools we use to pay shape how we think about what things cost。A 被第四段第一句明确否定；C、D 文中没有提到。"
+    },
+    {
+      "question": "According to the article, what is the \"pain of paying\"?",
+      "options": [
+        "The physical effort of counting coins",
+        "The worry that a phone payment will fail",
+        "A small feeling of loss when we give money away",
+        "The anger we feel when prices go up"
+      ],
+      "answer": 2,
+      "explanation": "第二段第一句直接给出了定义：the small feeling of loss we experience when we give money away。"
+    },
+    {
+      "question": "Why is the feeling of loss easier to overlook with digital payments?",
+      "options": [
+        "Because nothing physical changes hands",
+        "Because digital payments are always cheaper",
+        "Because banks hide the real price",
+        "Because people only pay digitally for small things"
+      ],
+      "answer": 0,
+      "explanation": "第二段提到电子支付把钱变成屏幕上的数字，Nothing physical changes hands, so the loss is easy to overlook。"
+    },
+    {
+      "question": "What does the phrase \"add up\" mean in paragraph 3?",
+      "options": [
+        "To be calculated correctly",
+        "To become cheaper over time",
+        "To make sense",
+        "To grow into a large total little by little"
+      ],
+      "answer": 3,
+      "explanation": "add up 在这里指小额消费一点点累积成一大笔。add up 也有“说得通”（C）的意思，但不符合这句话的语境。"
+    },
+    {
+      "question": "What does the writer suggest is the greatest strength of paying by phone?",
+      "options": [
+        "It makes prices lower.",
+        "It stops people from buying coffee.",
+        "It leaves a clear record of our spending.",
+        "It makes us feel the pain of paying more strongly."
+      ],
+      "answer": 2,
+      "explanation": "第四段说手机付款 leaves a clear record of where our money goes，紧接着说 that record may be its greatest strength。"
+    }
+  ]
+}
