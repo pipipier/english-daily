@@ -215,7 +215,9 @@ def build(content_path: Path, voice_key: str, speed: float, audio_notice: bool) 
     for w in warnings:
         log(f"warning: {w}")
 
-    date = lesson.get("date") or content_path.stem
+    # id = file name, so a second lesson on the same day (content/2026-12-16-b1.json) gets its own output folder
+    lesson_id = content_path.stem
+    date = lesson.get("date") or lesson_id[:10]
     voice, lang = VOICES[voice_key]
     onnx, voices = ensure_models()
     tts = Kokoro(str(onnx), str(voices))
@@ -255,7 +257,7 @@ def build(content_path: Path, voice_key: str, speed: float, audio_notice: bool) 
             last = si == len(p["sentences"])
             pause(PARAGRAPH_GAP if last else SENTENCE_GAP)
 
-    out_dir = OUTPUT_DIR / date
+    out_dir = OUTPUT_DIR / lesson_id
     out_dir.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         wav = Path(tmp) / "a.wav"
@@ -265,12 +267,12 @@ def build(content_path: Path, voice_key: str, speed: float, audio_notice: bool) 
 
     text = lesson_text(lesson)
     article = {
-        "id": date,
+        "id": lesson_id,
         "date": date,
         "level": lesson["level"],
         "topic": lesson.get("topic", ""),
         "title": lesson["title"],
-        "summary_zh": lesson.get("summary_zh", ""),
+        "summary_en": lesson.get("summary_en", ""),
         "word_count": word_count(text),
         "reading_minutes": max(1, round(word_count(text) / 150)),
         "ai_generated": True,
@@ -289,7 +291,7 @@ def build(content_path: Path, voice_key: str, speed: float, audio_notice: bool) 
     }
     (out_dir / "article.json").write_text(json.dumps(article, ensure_ascii=False, indent=2), encoding="utf-8")
     update_index(article)
-    log(f"built output/{date}/ ({round(t)}s audio, {article['word_count']} words)")
+    log(f"built output/{lesson_id}/ ({round(t)}s audio, {article['word_count']} words)")
     return out_dir
 
 
@@ -297,7 +299,7 @@ def update_index(article: dict) -> None:
     idx_path = OUTPUT_DIR / "index.json"
     items = json.loads(idx_path.read_text(encoding="utf-8"))["lessons"] if idx_path.exists() else []
     items = [i for i in items if i["id"] != article["id"]]
-    items.append({k: article[k] for k in ("id", "date", "level", "topic", "title", "summary_zh",
+    items.append({k: article[k] for k in ("id", "date", "level", "topic", "title", "summary_en",
                                           "word_count", "reading_minutes")}
                  | {"duration": article["audio"]["duration"]})
     items.sort(key=lambda i: i["date"], reverse=True)

@@ -49,7 +49,7 @@ python pipeline.py validate content/2026-12-15.json
 {
   "id": "2026-12-15", "level": "B2", "topic": "Psychology",
   "title": {"en": "...", "zh": "..."},
-  "summary_zh": "...", "word_count": 389, "reading_minutes": 3,
+  "summary_en": "...", "word_count": 389, "reading_minutes": 3,
   "ai_generated": true, "ai_notice": "本文及音频由人工智能生成……",
   "audio": {"file": "audio.mp3", "duration": 154.3, "accent": "US",
             "title": {"start": 3.27, "end": 5.02}},

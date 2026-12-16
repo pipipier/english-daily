@@ -19,7 +19,7 @@ function latestCard(l, rec) {
     el('div', { class: 'label' }, l.date === localToday() ? '今天' : '最新'),
     el('div', { class: 'en' }, l.title.en),
     el('div', {}, l.title.zh),
-    l.summary_zh ? el('p', { class: 'muted small' }, l.summary_zh) : null,
+    l.summary_en ? el('p', { class: 'muted small' }, l.summary_en) : null,
     el('div', { class: 'meta' }, meta(l), ' ', badge(rec)));
 }
 

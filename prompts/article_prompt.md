@@ -18,7 +18,7 @@ Write ONE original English article at CEFR level **{level}** on the topic area *
   - `phrases`: 2–8 key words/phrases from that sentence that a {level} learner may not know. For each: `text` (exactly as it appears in the sentence, or its base form), `pos` (n./v./adj./adv./phr./prep./conj.), `meaning` (the meaning **in this sentence**), and an optional `note` (grammar point, collocation, pronunciation trap, or confusing word). Explain multi-meaning words by naming which sense applies here.
 - `vocabulary`: the 10–14 most useful items in the article, each with `word`, `ipa` (American), `pos`, `meaning`, `collocation`, `example` (a new short English example sentence, not from the article).
 - `quiz`: 5 multiple-choice comprehension questions in English, each with 4 `options`, `answer` (0-based index), and `explanation` in Chinese.
-- `summary_zh`: 1–2 sentence Chinese summary.
+- `summary_en`: 1–2 sentence English summary, written at {level} level (this field is in English, not Chinese).
 
 ## Output
 Return ONLY a JSON object, no markdown fences, matching exactly this shape:
@@ -27,7 +27,7 @@ Return ONLY a JSON object, no markdown fences, matching exactly this shape:
   "title": {{"en": "...", "zh": "..."}},
   "topic": "{topic}",
   "level": "{level}",
-  "summary_zh": "...",
+  "summary_en": "...",
   "paragraphs": [
     {{"sentences": [
       {{"en": "...", "zh": "...",
