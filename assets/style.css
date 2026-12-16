@@ -67,16 +67,6 @@ body.lesson main { padding-bottom: calc(var(--bar-h) + var(--safe-b) + 40px); }
 .lesson-head h1 { margin-bottom: .4em; }
 .ai-notice { font-size: .8rem; color: var(--pencil); margin: 10px 0 0; }
 
-.tabs {
-  position: sticky; top: 0; z-index: 5; display: flex; gap: 22px;
-  margin: 18px -20px 0; padding: 0 20px; background: var(--paper); border-bottom: 1px solid var(--rule);
-}
-.tabs button {
-  min-height: 46px; padding: 0 2px; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px;
-  background: none; color: var(--pencil); font-weight: 600; cursor: pointer;
-}
-.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--pen); }
-.tab-panel { padding-top: 20px; }
 
 .article { font-family: var(--serif); font-size: 1.2rem; line-height: 1.75; }
 .para { margin: 0 0 1.2em; }
@@ -115,19 +105,6 @@ body.zh-on .sent .zh, .sent.zh-one .zh { display: block; }
 }
 .star[aria-pressed="true"] { color: var(--star); }
 
-/* 测验 */
-.q { margin: 0 0 28px; }
-.q .stem { font-weight: 600; margin-bottom: 8px; }
-.opt {
-  display: block; width: 100%; min-height: 46px; text-align: left; padding: 10px 14px; margin: 8px 0;
-  border: 1px solid var(--rule); border-radius: 12px; background: var(--sheet); cursor: pointer;
-}
-.opt:not(:disabled):active { border-color: var(--pen); }
-.opt:disabled { cursor: default; color: inherit; opacity: 1; }
-.opt.correct { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 13%, var(--sheet)); }
-.opt.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 13%, var(--sheet)); }
-.explain { font-size: .9rem; color: var(--pencil); margin-top: 6px; }
-.score { font-family: var(--serif); font-size: 1.3rem; font-weight: 700; }
 .btn {
   display: block; width: 100%; min-height: 48px; margin: 28px 0 0; border: 0; border-radius: 24px;
   background: var(--pen); color: #fff; font-weight: 600; cursor: pointer;
@@ -186,7 +163,7 @@ body.zh-on .sent .zh, .sent.zh-one .zh { display: block; }
 }
 
 /* 课程页：练习开关 */
-.practice { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 16px; }
+.practice { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 18px 0; padding-bottom: 14px; border-bottom: 1px solid var(--rule); }
 .chip {
   min-height: 36px; padding: 0 14px; border: 1px solid var(--rule); border-radius: 18px;
   background: none; color: var(--pencil); font-size: .88rem; font-weight: 600; cursor: pointer;

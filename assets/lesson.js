@@ -2,7 +2,6 @@ import { loadLesson, isValidId, HttpError } from './data.js';
 import { el, setContent, showError, showLoading } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { segmentSentence } from './text.js';
-import { vocabCard } from './vocab.js';
 import { setupPlayback } from './playbar.js';
 
 const store = createStore(defaultStorage());
@@ -31,11 +30,7 @@ async function init() {
   try {
     document.title = `${article.title.en} · English Daily`;
     const articleEl = renderArticle(article);
-    setContent(app, renderHeader(article), renderTabs([
-      { label: '文章', content: [renderPracticeBar(), articleEl, renderDone()] },
-      { label: `词汇 ${article.vocabulary?.length ?? 0}`, content: renderVocab(article) },
-      { label: `测验 ${article.quiz?.length ?? 0}`, content: renderQuiz(article) },
-    ]));
+    setContent(app, renderHeader(article), renderPracticeBar(), articleEl, renderDone());
     setupZh();
     setupSheet();
     const player = setupPlayback({ article, id, store, articleEl });
@@ -57,22 +52,6 @@ function renderHeader(a) {
       el('span', {}, `约 ${a.reading_minutes} 分钟`),
       el('span', {}, a.date)),
     a.ai_notice ? el('p', { class: 'ai-notice' }, a.ai_notice) : null);
-}
-
-// 文章 / 词汇 / 测验 分页；没有内容的页不显示
-function renderTabs(tabs) {
-  const shown = tabs.filter((t) => t.content);
-  const nav = el('nav', { class: 'tabs', role: 'tablist' });
-  const panels = shown.map((t, i) => el('section', { class: 'tab-panel', role: 'tabpanel', hidden: i > 0 }, t.content));
-  const buttons = shown.map((t, i) => el('button', { type: 'button', role: 'tab', 'aria-selected': String(i === 0) }, t.label));
-  buttons.forEach((b, i) => b.addEventListener('click', () => {
-    buttons.forEach((x, j) => x.setAttribute('aria-selected', String(i === j)));
-    panels.forEach((p, j) => { p.hidden = i !== j; });
-    // 已经往下翻过时，切换后回到分页栏处
-    if (nav.getBoundingClientRect().top <= 0) nav.scrollIntoView();
-  }));
-  nav.append(...buttons);
-  return [nav, ...panels];
 }
 
 // 练听力：盲听（藏起英文）、单句循环（跟读）
@@ -204,51 +183,6 @@ function setupSheet() {
   backdrop.addEventListener('click', closeSheet);
   document.getElementById('sheet-close').addEventListener('click', closeSheet);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
-}
-
-function renderVocab(a) {
-  if (!a.vocabulary?.length) return null;
-  return el('div', { class: 'vocab' }, a.vocabulary.map((v) => vocabCard(v, {
-    saved: store.isSaved(v.word, id),
-    onToggle: () => store.toggleWord(v, id),
-  })));
-}
-
-function renderQuiz(a) {
-  const quiz = a.quiz ?? [];
-  if (!quiz.length) return null;
-  const key = quiz.map((q) => q.answer);
-  const scoreEl = el('p', { class: 'score' });
-  const showScore = (rec) => {
-    if (rec?.total) scoreEl.textContent = `得分 ${rec.score} / ${rec.total}`;
-    refreshDone();
-  };
-
-  const blocks = quiz.map((q, qi) => {
-    const opts = q.options.map((text, oi) =>
-      el('button', { type: 'button', class: 'opt' }, `${'ABCDEF'[oi] ?? oi + 1}. ${text}`));
-    const explain = el('p', { class: 'explain', hidden: true }, q.explanation ?? '');
-    const paint = (choice) => {
-      opts.forEach((b, oi) => {
-        b.disabled = true;
-        if (oi === q.answer) b.classList.add('correct');
-        else if (oi === choice) b.classList.add('wrong');
-      });
-      explain.hidden = false;
-    };
-    opts.forEach((b, oi) => b.addEventListener('click', () => {
-      const rec = store.saveAnswer(id, qi, oi, key);
-      if (oi !== q.answer && rec.answers[qi] === oi) store.addMistake(id, qi, q, oi);
-      paint(rec.answers[qi]);
-      showScore(rec);
-    }));
-    const prev = store.getLesson(id)?.answers?.[qi];
-    if (prev != null) paint(prev);
-    return el('div', { class: 'q' }, el('div', { class: 'stem' }, `${qi + 1}. ${q.question}`), opts, explain);
-  });
-
-  showScore(store.getLesson(id));
-  return [blocks, scoreEl];
 }
 
 function renderDone() {

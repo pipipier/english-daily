@@ -53,14 +53,3 @@ test('完成测验记录学习日', () => {
   assert.deepEqual(store.studyDays(), ['2026-12-16']);
   assert.equal(store.getStreak(), 1);
 });
-
-test('错题：答错记录，同一题不重复；重做答对后移除', () => {
-  const store = createStore(memoryStorage(), opts);
-  const q = { question: 'Q?', options: ['a', 'b'], answer: 1, explanation: 'e' };
-  store.addMistake('d1', 0, q, 0);
-  store.addMistake('d1', 0, q, 0);
-  assert.equal(store.getMistakes().length, 1);
-  assert.deepEqual(store.getMistakes()[0], { lessonId: 'd1', qIndex: 0, ...q, chosen: 0, at: opts.now() });
-  store.resolveMistake('d1', 0);
-  assert.equal(store.getMistakes().length, 0);
-});

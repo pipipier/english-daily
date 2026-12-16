@@ -48,7 +48,6 @@ export function createStore(storage, { now = () => new Date().toISOString(), tod
   const readWords = () => read('words', Array.isArray, []);
   const getPrefs = () => ({ ...DEFAULT_PREFS, ...read('prefs', isPlainObject, {}) });
   const readDays = () => read('days', Array.isArray, []);
-  const readMistakes = () => read('mistakes', Array.isArray, []);
 
   function markStudied() {
     const days = readDays();
@@ -97,15 +96,6 @@ export function createStore(storage, { now = () => new Date().toISOString(), tod
     },
     getStreak() { return streak(this.studyDays(), today()); },
 
-    getMistakes: readMistakes,
-    addMistake(lessonId, qIndex, q, chosen) {
-      const list = readMistakes().filter((m) => !(m.lessonId === lessonId && m.qIndex === qIndex));
-      list.push({ lessonId, qIndex, question: q.question, options: q.options, answer: q.answer, explanation: q.explanation, chosen, at: now() });
-      write('mistakes', list);
-    },
-    resolveMistake(lessonId, qIndex) {
-      write('mistakes', readMistakes().filter((m) => !(m.lessonId === lessonId && m.qIndex === qIndex)));
-    },
 
     getPrefs,
     setPrefs(patch) {
