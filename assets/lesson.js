@@ -28,13 +28,18 @@ async function init() {
     if (err instanceof HttpError && err.status === 404) return notFound();
     return showError(app, '加载失败，点击重试', init);
   }
-  document.title = `${article.title.en} · English Daily`;
-  const articleEl = renderArticle(article);
-  setContent(app, renderHeader(article), articleEl, renderVocab(article), renderQuiz(article), renderDone());
-  setupZh();
-  setupSheet();
-  const player = setupPlayback({ article, id, store, articleEl });
-  if (player) playSentence = (sid) => player.playSentence(sid);
+  try {
+    document.title = `${article.title.en} · English Daily`;
+    const articleEl = renderArticle(article);
+    setContent(app, renderHeader(article), articleEl, renderVocab(article), renderQuiz(article), renderDone());
+    setupZh();
+    setupSheet();
+    const player = setupPlayback({ article, id, store, articleEl });
+    if (player) playSentence = (sid) => player.playSentence(sid);
+  } catch (err) {
+    console.error(err);
+    showError(app, '加载失败，点击重试', init);
+  }
 }
 
 function renderHeader(a) {

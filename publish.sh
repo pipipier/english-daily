@@ -53,8 +53,12 @@ PORT=${PORT:-8000}
 URL="http://localhost:$PORT/lesson.html?id=$TODAY"
 "$PY" serve.py "$PORT" >/dev/null 2>&1 &
 SERVER=$!
-trap 'kill "$SERVER" 2>/dev/null || true' EXIT
+trap 'kill "$SERVER" 2>/dev/null || true; wait "$SERVER" 2>/dev/null || true' EXIT
 sleep 1
+if ! kill -0 "$SERVER" 2>/dev/null; then
+  echo "预览服务器启动失败（端口 $PORT 可能被占用，可用 PORT=8001 ./publish.sh）" >&2
+  exit 1
+fi
 echo "==> 本地预览：$URL"
 command -v open >/dev/null && open "$URL" || true
 
@@ -64,6 +68,12 @@ if [[ "$ANSWER" == "n" || "$ANSWER" == "N" ]]; then
   exit 0
 fi
 kill "$SERVER" 2>/dev/null || true
+wait "$SERVER" 2>/dev/null || true
+
+BRANCH=$(git branch --show-current)
+if [[ "$BRANCH" != "main" ]]; then
+  echo "注意：当前分支是 $BRANCH，GitHub Pages 只发布 main 分支"
+fi
 
 git add output content
 if git diff --cached --quiet; then

@@ -57,7 +57,8 @@ export function setupPlayback({ article, id, store, articleEl }) {
     player.setRate(r);
     rateBtn.textContent = `${r}×`;
   };
-  applyRate(store.getPrefs().rate);
+  const savedRate = store.getPrefs().rate;
+  applyRate(RATES.includes(savedRate) ? savedRate : 1);
   rateBtn.addEventListener('click', () => {
     const next = RATES[(RATES.indexOf(store.getPrefs().rate) + 1) % RATES.length];
     store.setPrefs({ rate: next });

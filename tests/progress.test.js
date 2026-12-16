@@ -54,12 +54,37 @@ test('损坏或类型不对的数据返回默认值', () => {
   assert.deepEqual(store.getPrefs(), { showZh: false, rate: 1 });
 });
 
-test('storage 为 null 时照常工作但不保存', () => {
+test('storage 为 null 时仅在本次会话内存中保存', () => {
   const store = createStore(null, { now: fixedNow });
   const rec = store.saveAnswer('d1', 0, 1, KEY);
   assert.deepEqual(rec.answers, [1, null, null]);
-  assert.equal(store.getLesson('d1'), null);
+  assert.deepEqual(store.getLesson('d1').answers, [1, null, null]);
   assert.equal(store.toggleWord({ word: 'x' }, 'd1'), true);
+});
+
+test('storage 为 null：偏好可开可关，测验能算分，收藏可取消', () => {
+  const store = createStore(null, { now: fixedNow });
+  store.setPrefs({ showZh: true });
+  store.setPrefs({ showZh: false });
+  assert.equal(store.getPrefs().showZh, false);
+  store.saveAnswer('d1', 0, 1, KEY);
+  store.saveAnswer('d1', 1, 0, KEY);
+  const rec = store.saveAnswer('d1', 2, 0, KEY);
+  assert.equal(rec.done, true);
+  assert.equal(rec.score, 2);
+  assert.equal(rec.total, 3);
+  assert.equal(store.toggleWord({ word: 'x' }, 'd1'), true);
+  assert.equal(store.toggleWord({ word: 'x' }, 'd1'), false);
+});
+
+test('setItem 始终抛错时测验仍能完成', () => {
+  const storage = { getItem: () => null, setItem: () => { throw new Error('quota'); }, removeItem() {} };
+  const store = createStore(storage, { now: fixedNow });
+  store.saveAnswer('d1', 0, 1, KEY);
+  store.saveAnswer('d1', 1, 0, KEY);
+  const rec = store.saveAnswer('d1', 2, 2, KEY);
+  assert.equal(rec.done, true);
+  assert.equal(rec.score, 3);
 });
 
 test('setItem 抛错时静默忽略', () => {

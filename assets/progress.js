@@ -17,9 +17,12 @@ export function defaultStorage() {
 const isPlainObject = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 
 export function createStore(storage, { now = () => new Date().toISOString() } = {}) {
+  // 持久化失败（无存储 / 写入抛错）的键保留在内存里，本次会话内读写仍然一致
+  const memory = new Map();
+
   function read(key, isValid, fallback) {
     try {
-      const raw = storage?.getItem(PREFIX + key);
+      const raw = memory.has(key) ? memory.get(key) : storage?.getItem(PREFIX + key);
       if (raw == null) return fallback;
       const value = JSON.parse(raw);
       return isValid(value) ? value : fallback;
@@ -29,10 +32,13 @@ export function createStore(storage, { now = () => new Date().toISOString() } = 
   }
 
   function write(key, value) {
+    const raw = JSON.stringify(value);
     try {
-      storage?.setItem(PREFIX + key, JSON.stringify(value));
+      if (!storage) throw new Error('no storage');
+      storage.setItem(PREFIX + key, raw);
+      memory.delete(key);
     } catch {
-      // 存不了就算了：页面功能不受影响
+      memory.set(key, raw); // 存不了就只记在内存里：页面功能不受影响，只是不保存记录
     }
   }
 
