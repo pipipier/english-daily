@@ -5,7 +5,7 @@
 #   ./publish.sh                          今天的原稿不存在就生成，然后合成、预览、发布
 #   ./publish.sh --no-generate            不调用 LLM：今天的原稿必须已存在（例如手动改过）
 #   ./publish.sh --level B1 --voice uk    --level/--topic/--model 传给 generate，
-#                                         --voice/--speed/--no-audio-notice 传给 build
+#                                         --voice/--speed/--audio-notice 传给 build
 #   ./publish.sh --id 2026-12-16-b1       发布 content/<编号>.json（同一天的第二课等，原稿需已存在）
 # 环境变量：PORT（预览端口，默认 8000）
 set -euo pipefail
@@ -23,7 +23,7 @@ while [[ $# -gt 0 ]]; do
     --id) ID="${2:?--id 需要一个值}"; shift 2 ;;
     --level|--topic|--model) GEN_ARGS+=("$1" "${2:?$1 需要一个值}"); shift 2 ;;
     --voice|--speed) BUILD_ARGS+=("$1" "${2:?$1 需要一个值}"); shift 2 ;;
-    --no-audio-notice) BUILD_ARGS+=("$1"); shift ;;
+    --audio-notice|--no-audio-notice) BUILD_ARGS+=("$1"); shift ;;
     -h|--help) sed -n '2,10p' "$0"; exit 0 ;;
     *) echo "未知参数：$1（--help 查看用法）" >&2; exit 2 ;;
   esac

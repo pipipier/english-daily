@@ -321,7 +321,8 @@ def main() -> None:
     def add_build(p):
         p.add_argument("--voice", default="us", choices=list(VOICES))
         p.add_argument("--speed", type=float, default=0.9)
-        p.add_argument("--no-audio-notice", action="store_true", help="skip the spoken AI notice at the start")
+        p.add_argument("--audio-notice", action=argparse.BooleanOptionalAction, default=False,
+                       help="speak an AI-generated notice at the start of the audio (off by default)")
 
     g = sub.add_parser("generate"); add_gen(g)
     b = sub.add_parser("build"); b.add_argument("content"); add_build(b)
@@ -340,10 +341,10 @@ def main() -> None:
     if a.cmd == "generate":
         generate(dt.date.fromisoformat(a.date), a.level, a.topic, a.model)
     elif a.cmd == "build":
-        build(Path(a.content), a.voice, a.speed, not a.no_audio_notice)
+        build(Path(a.content), a.voice, a.speed, a.audio_notice)
     elif a.cmd == "daily":
         path = generate(dt.date.fromisoformat(a.date), a.level, a.topic, a.model)
-        build(path, a.voice, a.speed, not a.no_audio_notice)
+        build(path, a.voice, a.speed, a.audio_notice)
 
 
 if __name__ == "__main__":
