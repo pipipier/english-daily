@@ -18,7 +18,6 @@ function latestCard(l, rec) {
   return el('a', { class: 'today', href: lessonUrl(l.id) },
     el('div', { class: 'label' }, l.date === localToday() ? '今天' : '最新'),
     el('div', { class: 'en' }, l.title.en),
-    el('div', {}, l.title.zh),
     l.summary_en ? el('p', { class: 'muted small' }, l.summary_en) : null,
     el('div', { class: 'meta' }, meta(l), ' ', badge(rec)));
 }
@@ -26,7 +25,6 @@ function latestCard(l, rec) {
 function listItem(l, rec) {
   return el('li', {}, el('a', { href: lessonUrl(l.id) },
     el('div', { class: 'en' }, l.title.en),
-    el('div', { class: 'small' }, l.title.zh),
     el('div', { class: 'meta' }, meta(l), ' ', badge(rec))));
 }
 

@@ -45,7 +45,6 @@ async function init() {
 function renderHeader(a) {
   return el('header', {},
     el('h1', {}, a.title.en),
-    el('div', {}, a.title.zh),
     el('p', { class: 'meta' }, `${a.date} · ${a.topic} · ${a.level} · ${a.word_count} 词 · 约 ${a.reading_minutes} 分钟`),
     a.ai_notice ? el('p', { class: 'ai-notice' }, a.ai_notice) : null);
 }

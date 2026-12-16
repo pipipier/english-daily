@@ -52,6 +52,7 @@ class RangeHandler(SimpleHTTPRequestHandler):
 
     def end_headers(self):
         self.send_header("Accept-Ranges", "bytes")
+        self.send_header("Cache-Control", "no-cache")  # 本地预览：改完代码刷新即生效
         super().end_headers()
 
     def copyfile(self, source, outputfile):
