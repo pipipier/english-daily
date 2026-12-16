@@ -31,7 +31,11 @@ async function init() {
   try {
     document.title = `${article.title.en} · English Daily`;
     const articleEl = renderArticle(article);
-    setContent(app, renderHeader(article), articleEl, renderVocab(article), renderQuiz(article), renderDone());
+    setContent(app, renderHeader(article), renderTabs([
+      { label: '文章', content: [articleEl, renderDone()] },
+      { label: `词汇 ${article.vocabulary?.length ?? 0}`, content: renderVocab(article) },
+      { label: `测验 ${article.quiz?.length ?? 0}`, content: renderQuiz(article) },
+    ]));
     setupZh();
     setupSheet();
     const player = setupPlayback({ article, id, store, articleEl });
@@ -49,11 +53,32 @@ function renderHeader(a) {
     a.ai_notice ? el('p', { class: 'ai-notice' }, a.ai_notice) : null);
 }
 
+// 文章 / 词汇 / 测验 分页；没有内容的页不显示
+function renderTabs(tabs) {
+  const shown = tabs.filter((t) => t.content);
+  const nav = el('nav', { class: 'tabs', role: 'tablist' });
+  const panels = shown.map((t, i) => el('section', { class: 'tab-panel', role: 'tabpanel', hidden: i > 0 }, t.content));
+  const buttons = shown.map((t, i) => el('button', { type: 'button', role: 'tab', 'aria-selected': String(i === 0) }, t.label));
+  buttons.forEach((b, i) => b.addEventListener('click', () => {
+    buttons.forEach((x, j) => x.setAttribute('aria-selected', String(i === j)));
+    panels.forEach((p, j) => { p.hidden = i !== j; });
+    // 已经往下翻过时，切换后回到分页栏处
+    if (nav.getBoundingClientRect().top <= 0) nav.scrollIntoView();
+  }));
+  nav.append(...buttons);
+  return [nav, ...panels];
+}
+
 function renderSentence(s) {
   const en = el('span', { class: 'en' }, segmentSentence(s.en, s.phrases).map((seg) =>
     seg.phrase === null ? seg.text : el('span', { class: 'phrase', 'data-phrase': seg.phrase }, seg.text)));
-  return el('div', { class: s.audio ? 'sent' : 'sent no-audio', 'data-id': s.id },
-    en, s.zh ? el('div', { class: 'zh' }, s.zh) : null);
+  // 中文和本句重点词句一起显示/隐藏
+  const phrases = s.phrases?.length
+    ? el('ul', { class: 'zh-phrases' }, s.phrases.map((p, i) => el('li', { class: 'zh-phrase', 'data-phrase': i },
+      el('b', {}, p.text), p.pos ? ` ${p.pos} ` : ' ', p.meaning ?? '')))
+    : null;
+  const zh = s.zh || phrases ? el('div', { class: 'zh' }, s.zh ? el('div', {}, s.zh) : null, phrases) : null;
+  return el('div', { class: s.audio ? 'sent' : 'sent no-audio', 'data-id': s.id }, en, zh);
 }
 
 function renderArticle(a) {
@@ -90,7 +115,7 @@ function renderArticle(a) {
     if (suppressClick) { suppressClick = false; return; }
     const sentEl = e.target.closest('.sent');
     if (!sentEl) return;
-    const phraseEl = e.target.closest('.phrase');
+    const phraseEl = e.target.closest('.phrase, .zh-phrase');
     if (phraseEl) {
       openSheet(byId.get(sentEl.dataset.id)?.phrases?.[Number(phraseEl.dataset.phrase)]);
       return;
@@ -137,12 +162,10 @@ function setupSheet() {
 
 function renderVocab(a) {
   if (!a.vocabulary?.length) return null;
-  return el('section', {},
-    el('h2', {}, `词汇（${a.vocabulary.length}）`),
-    el('div', { class: 'vocab' }, a.vocabulary.map((v) => vocabCard(v, {
-      saved: store.isSaved(v.word, id),
-      onToggle: () => store.toggleWord(v, id),
-    }))));
+  return el('div', { class: 'vocab' }, a.vocabulary.map((v) => vocabCard(v, {
+    saved: store.isSaved(v.word, id),
+    onToggle: () => store.toggleWord(v, id),
+  })));
 }
 
 function renderQuiz(a) {
@@ -178,7 +201,7 @@ function renderQuiz(a) {
   });
 
   showScore(store.getLesson(id));
-  return el('section', {}, el('h2', {}, '测验'), blocks, scoreEl);
+  return [blocks, scoreEl];
 }
 
 function renderDone() {
