@@ -76,6 +76,41 @@ python pipeline.py validate content/2026-12-15.json
 - **原创内容**：提示词要求文章必须原创，不编造具体的研究、机构或人名。上线前仍建议人工通读一遍，尤其要检查翻译和"事实性"表述。
 - **语音模型**：Kokoro 是开源模型。商用前请确认它的许可证条款。
 
+## 网站
+
+仓库根目录就是一个静态网站（`index.html` / `lesson.html` / `wordbook.html` + `assets/`），直接读取 `output/` 里的课程，用 GitHub Pages 免费托管，手机打开即可学习：点句播放、跟读高亮、中文显隐、短语释义、词汇收藏、测验。学习记录只保存在当前浏览器里。
+
+### 第一次部署
+
+1. 在 GitHub 新建一个**公开**仓库（不要勾选初始化 README）。
+2. 在本目录执行：
+   ```bash
+   git remote add origin https://github.com/<用户名>/<仓库名>.git
+   git push -u origin main
+   ```
+3. 仓库 Settings → Pages → Build and deployment：Source 选 "Deploy from a branch"，Branch 选 `main`、`/ (root)`，保存。
+4. 1–2 分钟后打开 `https://<用户名>.github.io/<仓库名>/`。
+
+`models/`（语音模型）和 `.venv/` 已在 `.gitignore` 中排除，不会上传。
+
+### 每天发布
+
+```bash
+export ANTHROPIC_API_KEY=sk-...   # 只在需要生成新原稿时用到
+./publish.sh                      # 生成 → 合成音频 → 浏览器预览 → 回车确认后提交并推送
+./publish.sh --no-generate        # 今天的原稿已手动写好/改好，只合成和发布
+./publish.sh --help
+```
+
+### 本地预览和测试
+
+```bash
+python3 serve.py              # 然后打开 http://localhost:8000/（支持音频拖动，python -m http.server 不支持）
+npm test                          # 纯逻辑单元测试（只需要 Node，不用安装依赖）
+```
+
+每课音频约 1.7 MB，GitHub 仓库建议控制在 1 GB 以内（约 1.5 年的量）。
+
 ## 每天自动运行
 
 用 cron 或任何定时任务运行 `python pipeline.py daily`，再把 `output/` 同步到微信云开发的云存储（或 CDN）即可。
