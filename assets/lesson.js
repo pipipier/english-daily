@@ -7,7 +7,6 @@ import { createPlayback } from './playbar.js';
 const store = createStore(defaultStorage());
 const app = document.getElementById('app');
 let id = new URLSearchParams(location.search).get('id');
-let doneBtn = null;
 let hasAudio = false;
 const playback = createPlayback({ store, onEnded: playNextInList });
 
@@ -33,7 +32,7 @@ async function show(nextId, { autoplay = false } = {}) {
   try {
     document.title = `${article.title.en} · English Daily`;
     const articleEl = renderArticle(article);
-    setContent(app, renderHeader(article), renderPracticeBar(), articleEl, renderDone());
+    setContent(app, renderHeader(article), renderPracticeBar(), articleEl);
     hasAudio = playback.load(article, id, articleEl);
     applyPractice();
     if (autoplay && hasAudio) playback.player.playAll();
@@ -243,23 +242,6 @@ function setupSheet() {
   backdrop.addEventListener('click', closeSheet);
   document.getElementById('sheet-close').addEventListener('click', closeSheet);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
-}
-
-function renderDone() {
-  doneBtn = el('button', { type: 'button', class: 'btn' });
-  doneBtn.addEventListener('click', () => {
-    store.setDone(id, !store.getLesson(id)?.done);
-    refreshDone();
-  });
-  refreshDone();
-  return doneBtn;
-}
-
-function refreshDone() {
-  if (!doneBtn) return;
-  const done = Boolean(store.getLesson(id)?.done);
-  doneBtn.textContent = done ? '已完成（点击撤销）' : '标记完成';
-  doneBtn.classList.toggle('secondary', done);
 }
 
 // 只绑定一次的控件

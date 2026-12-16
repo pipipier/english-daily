@@ -47,7 +47,6 @@ button { font: inherit; color: inherit; }
 /* 元信息：级别是唯一带底色的，其余是纯文字 */
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: .85rem; color: var(--pencil); }
 .level { padding: 0 7px; border-radius: 5px; background: var(--pen-soft); color: var(--pen); font-weight: 600; }
-.badge { color: var(--ok); font-weight: 600; white-space: nowrap; }
 
 /* 首页：今天这一课占满首屏顶部，像书的扉页 */
 .hero { display: block; padding: 20px 0 28px; border-bottom: 1px solid var(--rule); color: inherit; text-decoration: none; }

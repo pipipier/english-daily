@@ -31,18 +31,6 @@ test('已答的题不能改', () => {
   assert.deepEqual(rec.answers, [1, null, null]);
 });
 
-test('手动标记完成与撤销，不影响得分', () => {
-  const store = createStore(memoryStorage(), { now: fixedNow });
-  KEY.forEach((a, i) => store.saveAnswer('d1', i, a, KEY));
-  const undone = store.setDone('d1', false);
-  assert.equal(undone.done, false);
-  assert.equal(undone.doneAt, null);
-  assert.equal(undone.score, 3);
-  const redone = store.setDone('d1', true);
-  assert.equal(redone.done, true);
-  assert.equal(redone.doneAt, fixedNow());
-});
-
 test('损坏或类型不对的数据返回默认值', () => {
   const store = createStore(memoryStorage({
     'ed:progress': '{oops',

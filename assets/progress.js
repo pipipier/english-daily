@@ -76,9 +76,6 @@ export function createStore(storage, { now = () => new Date().toISOString(), tod
       });
     },
 
-    setDone(id, done) {
-      return updateLesson(id, (rec) => ({ ...rec, done, doneAt: done ? now() : null }));
-    },
 
 
 
