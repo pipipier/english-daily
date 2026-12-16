@@ -1,0 +1,130 @@
+:root {
+  --bg: #faf8f5; --fg: #1f1f1f; --muted: #6b6b6b; --card: #ffffff; --line: #e6e2dc;
+  --accent: #2f6f5e; --accent-soft: #e3f0ec; --hl: #fff1c2; --ok: #2e7d32; --bad: #c62828; --star: #e0a800;
+  --bar-h: 60px; --safe-b: env(safe-area-inset-bottom, 0px);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161615; --fg: #ecebe8; --muted: #9a9893; --card: #20201f; --line: #33322f;
+    --accent: #7cc4ae; --accent-soft: #1f332d; --hl: #3d3620; --ok: #81c784; --bad: #ef9a9a;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 8px 16px 32px; }
+a { color: var(--accent); }
+h1 { font-size: 1.5rem; line-height: 1.3; margin: .4em 0 .2em; }
+h2 { font-size: 1.15rem; margin: 2em 0 .6em; }
+button { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+.muted { color: var(--muted); }
+.center { text-align: center; }
+.small { font-size: .875rem; }
+.error {
+  display: block; width: 100%; min-height: 44px; margin: 24px 0; padding: 12px;
+  border: 1px dashed var(--bad); border-radius: 10px; background: none; color: var(--bad); cursor: pointer;
+}
+
+/* 顶栏 */
+.topnav { display: flex; justify-content: space-between; align-items: center; min-height: 48px; }
+.topnav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+.site-title { font-weight: 700; font-size: 1.2rem; }
+
+/* 首页 */
+.today {
+  display: block; padding: 18px; border-radius: 14px; background: var(--card);
+  border: 1px solid var(--line); color: inherit; text-decoration: none;
+}
+.today .label { font-size: .8rem; color: var(--accent); font-weight: 600; }
+.today .en { font-size: 1.3rem; font-weight: 700; line-height: 1.3; margin: .3em 0 .1em; }
+.meta { font-size: .85rem; color: var(--muted); }
+.lesson-list { list-style: none; margin: 0; padding: 0; }
+.lesson-list a {
+  display: block; min-height: 44px; padding: 12px 0; border-bottom: 1px solid var(--line);
+  color: inherit; text-decoration: none;
+}
+.lesson-list .en { font-weight: 600; }
+.badge { color: var(--ok); font-weight: 600; white-space: nowrap; }
+
+/* 课程页 */
+body.lesson main { padding-bottom: calc(var(--bar-h) + var(--safe-b) + 32px); }
+.ai-notice { font-size: .8rem; color: var(--muted); background: var(--accent-soft); padding: 8px 12px; border-radius: 8px; }
+.article { font-size: 18px; line-height: 1.7; margin-top: 16px; }
+.para { margin: 0 0 1.1em; }
+.sent {
+  display: block; padding: 4px 6px; margin: 0 -6px; border-radius: 6px; cursor: pointer;
+  -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+  transition: background-color .2s;
+}
+.sent.no-audio { cursor: default; }
+.sent.current { background: var(--hl); }
+.sent .zh { display: none; font-size: .9rem; color: var(--muted); line-height: 1.5; margin-top: 2px; }
+body.zh-on .sent .zh, .sent.zh-one .zh { display: block; }
+.phrase {
+  text-decoration: underline; text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px; text-underline-offset: 3px; cursor: pointer;
+}
+
+/* 生词卡片 */
+.vocab { display: grid; gap: 10px; }
+.card { position: relative; padding: 12px 52px 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+.card .word { font-weight: 700; font-size: 1.1rem; }
+.card .ipa { color: var(--muted); margin-left: .4em; }
+.card p { margin: .25em 0; }
+.star {
+  position: absolute; top: 4px; right: 4px; width: 44px; height: 44px;
+  border: 0; background: none; font-size: 1.4rem; color: var(--line); cursor: pointer;
+}
+.star[aria-pressed="true"] { color: var(--star); }
+
+/* 测验 */
+.q { margin: 0 0 20px; }
+.q .stem { font-weight: 600; margin-bottom: 8px; }
+.opt {
+  display: block; width: 100%; min-height: 44px; text-align: left; padding: 10px 12px; margin: 6px 0;
+  border: 1px solid var(--line); border-radius: 10px; background: var(--card); cursor: pointer;
+}
+.opt:disabled { cursor: default; color: inherit; opacity: 1; }
+.opt.correct { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 14%, var(--card)); }
+.opt.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 14%, var(--card)); }
+.explain { font-size: .9rem; color: var(--muted); margin-top: 6px; }
+.score { font-size: 1.1rem; font-weight: 700; }
+.btn {
+  display: block; width: 100%; min-height: 48px; margin: 24px 0; border: 0; border-radius: 12px;
+  background: var(--accent); color: #fff; font-weight: 600; cursor: pointer;
+}
+.btn.secondary { background: var(--accent-soft); color: var(--accent); }
+
+/* 播放条 */
+.playbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 12px calc(8px + var(--safe-b));
+  background: var(--card); border-top: 1px solid var(--line);
+}
+.playbar button {
+  min-width: 44px; height: 44px; padding: 0 10px; border: 0; border-radius: 22px;
+  background: var(--accent-soft); color: var(--accent); font-weight: 600; cursor: pointer;
+}
+.playbar .play { background: var(--accent); color: #fff; font-size: 1.1rem; }
+.playbar input[type="range"] { flex: 1; min-width: 0; accent-color: var(--accent); }
+.playbar .time { font-size: .75rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.playbar .zh-toggle[aria-pressed="true"] { background: var(--accent); color: #fff; }
+
+/* 短语卡片 */
+.sheet-backdrop { position: fixed; inset: 0; z-index: 20; background: rgba(0, 0, 0, .35); }
+.sheet {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 21; max-width: 680px; margin: 0 auto;
+  padding: 18px 18px calc(18px + var(--safe-b)); background: var(--card);
+  border-radius: 16px 16px 0 0; box-shadow: 0 -4px 20px rgba(0, 0, 0, .15);
+}
+.sheet .close {
+  position: absolute; top: 6px; right: 6px; width: 44px; height: 44px;
+  border: 0; background: none; font-size: 1.3rem; color: var(--muted); cursor: pointer;
+}
+.sheet .term { font-size: 1.2rem; font-weight: 700; margin-right: 2.5em; }
