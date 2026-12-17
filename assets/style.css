@@ -49,6 +49,11 @@ button { font: inherit; color: inherit; }
 .level { padding: 0 7px; border-radius: 5px; background: var(--pen-soft); color: var(--pen); font-weight: 600; }
 
 /* 首页：今天这一课占满首屏顶部，像书的扉页 */
+/* 首页分类：每日新闻 / 其它文章 */
+.cat-tabs { display: flex; gap: 22px; border-bottom: 1px solid var(--rule); margin-top: 4px; }
+.cat-tab { padding: 10px 0 9px; margin-bottom: -1px; border-bottom: 2px solid transparent; color: var(--pencil); text-decoration: none; font-size: .95rem; }
+.cat-tab[aria-current="page"] { color: var(--ink); border-bottom-color: var(--pen); font-weight: 600; }
+.empty { padding: 48px 0; }
 .hero { display: block; padding: 20px 0 28px; border-bottom: 1px solid var(--rule); color: inherit; text-decoration: none; }
 .hero h1 { font-size: 2rem; margin: 0 0 .4em; }
 .hero-summary { font-family: var(--serif); font-size: 1.05rem; line-height: 1.65; margin: 0 0 14px; }

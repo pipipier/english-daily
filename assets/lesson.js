@@ -1,4 +1,4 @@
-import { loadLesson, loadIndex, isValidId, lessonUrl, HttpError } from './data.js';
+import { loadLesson, loadIndex, isValidId, lessonUrl, HttpError, categoryOf, homeUrl } from './data.js';
 import { el, setContent, showError, showLoading } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { segmentSentence } from './text.js';
@@ -36,6 +36,7 @@ async function show(nextId, { autoplay = false } = {}) {
     const articleEl = renderArticle(article);
     setContent(app, renderHeader(article), renderPracticeBar(), articleEl, renderSources(article));
     currentArticle = article;
+    document.getElementById('back-link').href = homeUrl(categoryOf(article));
     hasAudio = playback.load(article, id, articleEl);
     applyPractice();
     if (autoplay && hasAudio) playback.player.playAll();
@@ -49,8 +50,9 @@ async function show(nextId, { autoplay = false } = {}) {
 async function playNextInList() {
   if (store.getPrefs().repeat !== 'list') return;
   try {
-    // 只在有音频的课之间接着放，跳过只有阅读的新闻
-    const lessons = (await loadIndex()).lessons?.filter((l) => l.duration) ?? [];
+    // 只在同一分类、有音频的文章之间接着放
+    const cat = categoryOf(currentArticle);
+    const lessons = (await loadIndex()).lessons?.filter((l) => l.duration && categoryOf(l) === cat) ?? [];
     if (!lessons.length) return;
     const i = lessons.findIndex((l) => l.id === id);
     const next = lessons[(i + 1) % lessons.length].id;

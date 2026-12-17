@@ -1,4 +1,4 @@
-import { loadIndex, lessonUrl } from './data.js';
+import { loadIndex, lessonUrl, CATEGORIES, categoryOf, inCategory } from './data.js';
 import { el, setContent, showError, showLoading } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { formatTime } from './timeline.js';
@@ -15,7 +15,8 @@ function metaRow(l) {
 }
 
 function latestCard(l) {
-  const cta = l.date === localToday() ? '读今天的新闻' : '读最新一篇';
+  const news = categoryOf(l) === 'news';
+  const cta = news ? (l.date === localToday() ? '读今天的新闻' : '读最新一篇') : '开始阅读';
   return el('a', { class: 'hero', href: lessonUrl(l.id) },
     el('h1', {}, l.title.en),
     l.summary_en ? el('p', { class: 'hero-summary' }, l.summary_en) : null,
@@ -47,19 +48,39 @@ async function render() {
     showError(app, '加载失败，点击重试', render);
     return;
   }
-  const lessons = index.lessons ?? [];
+  const cat = currentCat();
+  const lessons = inCategory(index.lessons ?? [], cat);
   if (!lessons.length) {
-    setContent(app, el('p', { class: 'muted center' }, '还没有新闻'), reviewLink());
+    setContent(app, catTabs(cat), el('p', { class: 'muted center empty' }, cat === 'news' ? '还没有新闻' : '还没有文章'), reviewLink());
     return;
   }
   const [latest, ...rest] = lessons;
   setContent(app,
+    catTabs(cat),
     latestCard(latest),
     reviewLink(),
-    rest.length ? el('h2', {}, '往期') : null,
+    rest.length ? el('h2', {}, cat === 'news' ? '往期' : '更多文章') : null,
     rest.length ? el('ul', { class: 'lesson-list' }, rest.map(listItem)) : null);
+}
+
+// 顶部分类：每日新闻 / 其它文章，记在网址 # 里，返回和刷新都留在同一栏
+const currentCat = () => (location.hash === '#article' ? 'article' : 'news');
+
+function catTabs(cat) {
+  return el('nav', { class: 'cat-tabs', 'aria-label': '分类' },
+    Object.entries(CATEGORIES).map(([key, label]) => el('a', {
+      href: key === 'article' ? '#article' : './',
+      class: 'cat-tab',
+      'aria-current': key === cat ? 'page' : null,
+      onclick: (e) => {
+        e.preventDefault();
+        history.replaceState(null, '', key === 'article' ? '#article' : location.pathname + location.search);
+        render();
+      },
+    }, label)));
 }
 
 // 从课程页返回时（浏览器往返缓存）刷新生词数
 window.addEventListener('pageshow', (e) => { if (e.persisted) render(); });
+window.addEventListener('hashchange', render);
 render();

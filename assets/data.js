@@ -19,3 +19,9 @@ export const loadIndex = () => fetchJSON('output/index.json');
 export const loadLesson = (id) => fetchJSON(`output/${id}/article.json`);
 export const audioUrl = (id, file) => `output/${id}/${file}`;
 export const lessonUrl = (id) => `lesson.html?id=${encodeURIComponent(id)}`;
+
+// 分类：news = 每日新闻（首页默认），article = 其它文章；没写 category 的算其它文章
+export const CATEGORIES = { news: '每日新闻', article: '其它文章' };
+export const categoryOf = (l) => (l?.category in CATEGORIES ? l.category : 'article');
+export const inCategory = (lessons, cat) => lessons.filter((l) => categoryOf(l) === cat);
+export const homeUrl = (cat) => (cat === 'article' ? './#article' : './');
