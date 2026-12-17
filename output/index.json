@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T11:02:10",
+  "updated": "2026-12-17T09:48:02",
   "lessons": [
+    {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "level": "B2",
+      "topic": "Art and design",
+      "title": {
+        "en": "The Quiet Power of Empty Space",
+        "zh": "留白的无声力量"
+      },
+      "summary_en": "In design, empty space is not wasted: it guides our eyes, makes important things stand out and can even make a product seem more valuable. The same idea appears in painting and architecture, and it reminds us that giving something room is often the best way to make it noticed.",
+      "word_count": 383,
+      "reading_minutes": 3,
+      "duration": 149.838
+    },
     {
       "id": "2026-12-16",
       "date": "2026-12-16",

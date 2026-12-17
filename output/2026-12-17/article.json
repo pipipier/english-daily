@@ -1,0 +1,1007 @@
+{
+  "id": "2026-12-17",
+  "date": "2026-12-17",
+  "level": "B2",
+  "topic": "Art and design",
+  "title": {
+    "en": "The Quiet Power of Empty Space",
+    "zh": "留白的无声力量"
+  },
+  "summary_en": "In design, empty space is not wasted: it guides our eyes, makes important things stand out and can even make a product seem more valuable. The same idea appears in painting and architecture, and it reminds us that giving something room is often the best way to make it noticed.",
+  "word_count": 383,
+  "reading_minutes": 3,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 149.838,
+    "title": {
+      "start": 0.0,
+      "end": 1.835
+    }
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "When people describe a good design, they usually talk about what they can see: the colors, the shapes, the pictures and the words.",
+          "zh": "人们描述一个好的设计时，通常谈的是自己能看到的东西：颜色、形状、图片和文字。",
+          "phrases": [
+            {
+              "text": "describe",
+              "pos": "v.",
+              "meaning": "描述，描绘",
+              "note": "describe sth. to sb.，不说 describe sb. sth."
+            },
+            {
+              "text": "design",
+              "pos": "n.",
+              "meaning": "设计（作品）",
+              "note": "这里指设计出来的成品；也可作动词“设计”"
+            },
+            {
+              "text": "what they can see",
+              "pos": "phr.",
+              "meaning": "他们能看到的东西",
+              "note": "what 引导宾语从句，相当于 the things that"
+            },
+            {
+              "text": "shape",
+              "pos": "n.",
+              "meaning": "形状",
+              "note": "冒号后面是对 what they can see 的具体列举"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 3.035,
+            "end": 10.736
+          }
+        },
+        {
+          "en": "Far less attention is paid to what is missing.",
+          "zh": "而那些缺失的部分，人们关注得要少得多。",
+          "phrases": [
+            {
+              "text": "far less",
+              "pos": "phr.",
+              "meaning": "少得多",
+              "note": "far 修饰比较级，表示程度大，类似 much less"
+            },
+            {
+              "text": "attention is paid to",
+              "pos": "phr.",
+              "meaning": "（人们）关注……",
+              "note": "pay attention to 的被动形式；attention 不可数，所以用 less 不用 fewer"
+            },
+            {
+              "text": "missing",
+              "pos": "adj.",
+              "meaning": "缺少的，不在场的"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 11.186,
+            "end": 14.087
+          }
+        },
+        {
+          "en": "Yet the empty areas of a page, a room or a screen often do as much work as anything that fills them.",
+          "zh": "然而，一个页面、一个房间或一块屏幕上的空白区域，发挥的作用往往不亚于填满它们的任何东西。",
+          "phrases": [
+            {
+              "text": "yet",
+              "pos": "conj.",
+              "meaning": "然而，可是",
+              "note": "放在句首表示转折，语气比 but 更书面"
+            },
+            {
+              "text": "empty area",
+              "pos": "phr.",
+              "meaning": "空白区域"
+            },
+            {
+              "text": "do as much work as",
+              "pos": "phr.",
+              "meaning": "起到和……一样多的作用",
+              "note": "as much + 不可数名词 + as：和……一样多"
+            },
+            {
+              "text": "fill",
+              "pos": "v.",
+              "meaning": "填满，占据"
+            }
+          ],
+          "id": "p1s3",
+          "audio": {
+            "start": 14.537,
+            "end": 20.937
+          }
+        },
+        {
+          "en": "Designers call this \"white space\" or \"negative space\", even though it does not have to be white at all.",
+          "zh": "设计师把这叫作“留白”或“负空间”，尽管它其实根本不一定是白色的。",
+          "phrases": [
+            {
+              "text": "call this",
+              "pos": "phr.",
+              "meaning": "把这个叫作",
+              "note": "call sth. + 名称：call this \"white space\""
+            },
+            {
+              "text": "white space",
+              "pos": "n.",
+              "meaning": "留白，空白"
+            },
+            {
+              "text": "negative space",
+              "pos": "n.",
+              "meaning": "负空间（主体周围的空白部分）",
+              "note": "negative 在这里不是“消极的”，而是与“正形”相对的“负形、空白”"
+            },
+            {
+              "text": "even though",
+              "pos": "conj.",
+              "meaning": "尽管，虽然",
+              "note": "引导的是事实；even if 引导的是假设"
+            },
+            {
+              "text": "not ... at all",
+              "pos": "phr.",
+              "meaning": "根本不，一点也不"
+            }
+          ],
+          "id": "p1s4",
+          "audio": {
+            "start": 21.387,
+            "end": 27.723
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Imagine opening a website where every corner is packed with buttons, images and flashing advertisements.",
+          "zh": "想象一下，你打开一个网站，每个角落都塞满了按钮、图片和闪烁的广告。",
+          "phrases": [
+            {
+              "text": "imagine doing",
+              "pos": "phr.",
+              "meaning": "想象做某事",
+              "note": "imagine 后面接 -ing，不接 to do"
+            },
+            {
+              "text": "where",
+              "pos": "adv.",
+              "meaning": "（在那里）",
+              "note": "关系副词，引导定语从句修饰 website"
+            },
+            {
+              "text": "be packed with",
+              "pos": "phr.",
+              "meaning": "塞满了……，挤满了……"
+            },
+            {
+              "text": "flashing",
+              "pos": "adj.",
+              "meaning": "闪烁的"
+            },
+            {
+              "text": "advertisement",
+              "pos": "n.",
+              "meaning": "广告",
+              "note": "口语中常缩写为 ad；美音重音在 tise：/ˌædvərˈtaɪzmənt/"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 28.823,
+            "end": 35.543
+          }
+        },
+        {
+          "en": "Your eyes jump from one thing to another, unsure where to look first, and before long you give up and close the page.",
+          "zh": "你的视线从一处跳到另一处，不知道先看哪里，没过多久你就放弃了，关掉了页面。",
+          "phrases": [
+            {
+              "text": "jump from one thing to another",
+              "pos": "phr.",
+              "meaning": "从一处跳到另一处"
+            },
+            {
+              "text": "unsure",
+              "pos": "adj.",
+              "meaning": "不确定的",
+              "note": "unsure where to look 是形容词短语作伴随状语，补充说明 your eyes 的状态"
+            },
+            {
+              "text": "where to look",
+              "pos": "phr.",
+              "meaning": "该看哪里",
+              "note": "疑问词 + to do 结构"
+            },
+            {
+              "text": "before long",
+              "pos": "phr.",
+              "meaning": "不久，很快",
+              "note": "注意和 long before（很久以前）区分"
+            },
+            {
+              "text": "give up",
+              "pos": "phr.",
+              "meaning": "放弃"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 35.993,
+            "end": 42.948
+          }
+        },
+        {
+          "en": "Now picture a page with a single headline, a short paragraph and plenty of room around them.",
+          "zh": "现在再设想一个页面：只有一个标题、一小段文字，周围留着大片空间。",
+          "phrases": [
+            {
+              "text": "picture",
+              "pos": "v.",
+              "meaning": "想象，设想",
+              "note": "这里作动词，意思同 imagine；不是名词“图片”"
+            },
+            {
+              "text": "headline",
+              "pos": "n.",
+              "meaning": "（大）标题"
+            },
+            {
+              "text": "plenty of",
+              "pos": "phr.",
+              "meaning": "大量的，充足的",
+              "note": "可接可数或不可数名词"
+            },
+            {
+              "text": "room",
+              "pos": "n.",
+              "meaning": "空间，余地",
+              "note": "这里不可数，不是“房间”的意思"
+            }
+          ],
+          "id": "p2s3",
+          "audio": {
+            "start": 43.398,
+            "end": 48.902
+          }
+        },
+        {
+          "en": "Without any effort, you know exactly where to begin.",
+          "zh": "你毫不费力就知道该从哪里看起。",
+          "phrases": [
+            {
+              "text": "without any effort",
+              "pos": "phr.",
+              "meaning": "毫不费力地",
+              "note": "也可以说 effortlessly"
+            },
+            {
+              "text": "exactly",
+              "pos": "adv.",
+              "meaning": "确切地，完全"
+            },
+            {
+              "text": "where to begin",
+              "pos": "phr.",
+              "meaning": "从哪里开始"
+            }
+          ],
+          "id": "p2s4",
+          "audio": {
+            "start": 49.352,
+            "end": 52.339
+          }
+        },
+        {
+          "en": "Empty space works like silence in a conversation: it gives the important parts a chance to be heard.",
+          "zh": "空白就像谈话中的沉默：它让重要的部分有机会被听到。",
+          "phrases": [
+            {
+              "text": "work like",
+              "pos": "phr.",
+              "meaning": "起的作用就像……"
+            },
+            {
+              "text": "silence",
+              "pos": "n.",
+              "meaning": "沉默，安静"
+            },
+            {
+              "text": "conversation",
+              "pos": "n.",
+              "meaning": "对话，谈话"
+            },
+            {
+              "text": "give sb./sth. a chance to do",
+              "pos": "phr.",
+              "meaning": "给……一个做……的机会",
+              "note": "to be heard 是不定式的被动形式"
+            }
+          ],
+          "id": "p2s5",
+          "audio": {
+            "start": 52.789,
+            "end": 59.146
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Space also affects how we judge quality.",
+          "zh": "空间还会影响我们如何判断品质。",
+          "phrases": [
+            {
+              "text": "affect",
+              "pos": "v.",
+              "meaning": "影响",
+              "note": "affect 是动词，effect 通常是名词“效果、影响”"
+            },
+            {
+              "text": "judge",
+              "pos": "v.",
+              "meaning": "判断，评价"
+            },
+            {
+              "text": "quality",
+              "pos": "n.",
+              "meaning": "品质，质量"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 60.246,
+            "end": 62.87
+          }
+        },
+        {
+          "en": "Expensive shops tend to display only a few items on each shelf, while discount stores fill every available inch.",
+          "zh": "高档商店往往每层货架只摆几件商品，而折扣店则把每一寸可用的地方都塞满。",
+          "phrases": [
+            {
+              "text": "tend to",
+              "pos": "phr.",
+              "meaning": "往往会，倾向于"
+            },
+            {
+              "text": "display",
+              "pos": "v.",
+              "meaning": "陈列，展示"
+            },
+            {
+              "text": "item",
+              "pos": "n.",
+              "meaning": "（一件）商品，物品"
+            },
+            {
+              "text": "while",
+              "pos": "conj.",
+              "meaning": "而，然而",
+              "note": "这里表示对比，不是“当……时”"
+            },
+            {
+              "text": "discount store",
+              "pos": "n.",
+              "meaning": "折扣店"
+            },
+            {
+              "text": "every available inch",
+              "pos": "phr.",
+              "meaning": "每一寸可用的空间",
+              "note": "inch（英寸）在这里比喻“极小的地方”"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 63.32,
+            "end": 70.531
+          }
+        },
+        {
+          "en": "This is also why luxury brands often choose plain packaging with just a small logo in the corner.",
+          "zh": "这也是为什么奢侈品牌常常选择朴素的包装，只在角落放一个小小的标志。",
+          "phrases": [
+            {
+              "text": "this is why",
+              "pos": "phr.",
+              "meaning": "这就是为什么",
+              "note": "前面先说原因，后面接结果"
+            },
+            {
+              "text": "luxury brand",
+              "pos": "phr.",
+              "meaning": "奢侈品牌"
+            },
+            {
+              "text": "plain",
+              "pos": "adj.",
+              "meaning": "朴素的，素净的",
+              "note": "这里不是“平原”，也不是“清楚的”"
+            },
+            {
+              "text": "packaging",
+              "pos": "n.",
+              "meaning": "包装",
+              "note": "不可数名词"
+            },
+            {
+              "text": "logo",
+              "pos": "n.",
+              "meaning": "标志，商标图案"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 70.981,
+            "end": 77.317
+          }
+        },
+        {
+          "en": "Many of us have learned, often without realizing it, to connect space with calm, confidence and value.",
+          "zh": "我们很多人已经学会了把空间与平静、自信和价值联系在一起，而且往往是在不知不觉中学会的。",
+          "phrases": [
+            {
+              "text": "learn to do",
+              "pos": "phr.",
+              "meaning": "学会做某事",
+              "note": "句中 have learned ... to connect 被插入语隔开了"
+            },
+            {
+              "text": "without realizing it",
+              "pos": "phr.",
+              "meaning": "不知不觉地",
+              "note": "插入语，前后用逗号隔开"
+            },
+            {
+              "text": "connect A with B",
+              "pos": "phr.",
+              "meaning": "把 A 和 B 联系起来"
+            },
+            {
+              "text": "confidence",
+              "pos": "n.",
+              "meaning": "自信"
+            },
+            {
+              "text": "value",
+              "pos": "n.",
+              "meaning": "价值"
+            }
+          ],
+          "id": "p3s4",
+          "audio": {
+            "start": 77.767,
+            "end": 84.273
+          }
+        },
+        {
+          "en": "A crowded design can suggest that something is cheap or rushed, whereas a spacious one hints that every element has been chosen with care.",
+          "zh": "拥挤的设计可能让人觉得东西廉价或粗制滥造，而宽敞的设计则暗示每个元素都经过精心挑选。",
+          "phrases": [
+            {
+              "text": "crowded",
+              "pos": "adj.",
+              "meaning": "拥挤的"
+            },
+            {
+              "text": "suggest that",
+              "pos": "phr.",
+              "meaning": "让人觉得，暗示",
+              "note": "suggest 表示“暗示”时，从句用陈述语气；表示“建议”时才用 (should) do"
+            },
+            {
+              "text": "rushed",
+              "pos": "adj.",
+              "meaning": "仓促完成的"
+            },
+            {
+              "text": "whereas",
+              "pos": "conj.",
+              "meaning": "而，然而",
+              "note": "表示对比，比 while 更正式"
+            },
+            {
+              "text": "spacious",
+              "pos": "adj.",
+              "meaning": "宽敞的",
+              "note": "space 的形容词；one 代替前面的 design"
+            },
+            {
+              "text": "hint",
+              "pos": "v.",
+              "meaning": "暗示",
+              "note": "hint that... 表示含蓄地表达"
+            },
+            {
+              "text": "element",
+              "pos": "n.",
+              "meaning": "元素，组成部分"
+            },
+            {
+              "text": "with care",
+              "pos": "phr.",
+              "meaning": "仔细地，用心地",
+              "note": "相当于 carefully"
+            }
+          ],
+          "id": "p3s5",
+          "audio": {
+            "start": 84.723,
+            "end": 93.342
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Interestingly, the same idea appears in very different art traditions.",
+          "zh": "有趣的是，同样的理念出现在非常不同的艺术传统中。",
+          "phrases": [
+            {
+              "text": "interestingly",
+              "pos": "adv.",
+              "meaning": "有趣的是",
+              "note": "修饰整个句子，表达作者的看法"
+            },
+            {
+              "text": "appear",
+              "pos": "v.",
+              "meaning": "出现"
+            },
+            {
+              "text": "tradition",
+              "pos": "n.",
+              "meaning": "传统"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 94.442,
+            "end": 98.901
+          }
+        },
+        {
+          "en": "In some styles of East Asian painting, large parts of the paper are deliberately left blank, inviting viewers to imagine mist, water or sky.",
+          "zh": "在东亚的一些绘画风格中，画纸的大片区域被有意留白，引导观者去想象雾气、水面或天空。",
+          "phrases": [
+            {
+              "text": "style",
+              "pos": "n.",
+              "meaning": "风格"
+            },
+            {
+              "text": "deliberately",
+              "pos": "adv.",
+              "meaning": "故意地，有意地",
+              "note": "形容词 deliberate 表示“故意的”"
+            },
+            {
+              "text": "leave sth. blank",
+              "pos": "phr.",
+              "meaning": "让某处空着，留白",
+              "note": "句中是被动形式 are left blank"
+            },
+            {
+              "text": "invite sb. to do",
+              "pos": "phr.",
+              "meaning": "引导、鼓励某人去做",
+              "note": "这里不是“邀请参加活动”，而是“引人去做”；现在分词 inviting 表示结果"
+            },
+            {
+              "text": "viewer",
+              "pos": "n.",
+              "meaning": "观看者，观众"
+            },
+            {
+              "text": "mist",
+              "pos": "n.",
+              "meaning": "薄雾"
+            }
+          ],
+          "id": "p4s2",
+          "audio": {
+            "start": 99.351,
+            "end": 108.865
+          }
+        },
+        {
+          "en": "Modern architects, too, often leave rooms simple so that light and movement can become part of the experience.",
+          "zh": "现代建筑师也常常让房间保持简洁，好让光线和人的走动成为体验的一部分。",
+          "phrases": [
+            {
+              "text": "architect",
+              "pos": "n.",
+              "meaning": "建筑师",
+              "note": "ch 读 /k/：/ˈɑːrkɪtekt/"
+            },
+            {
+              "text": "too",
+              "pos": "adv.",
+              "meaning": "也",
+              "note": "放在主语后、用逗号隔开时起强调作用"
+            },
+            {
+              "text": "leave sth. + adj.",
+              "pos": "phr.",
+              "meaning": "让某物保持某种状态",
+              "note": "leave rooms simple：形容词作宾语补足语"
+            },
+            {
+              "text": "so that",
+              "pos": "conj.",
+              "meaning": "以便，为了",
+              "note": "引导目的状语从句，从句里常用 can / could"
+            },
+            {
+              "text": "movement",
+              "pos": "n.",
+              "meaning": "移动，走动"
+            },
+            {
+              "text": "become part of",
+              "pos": "phr.",
+              "meaning": "成为……的一部分",
+              "note": "part of 前面通常不加 a"
+            }
+          ],
+          "id": "p4s3",
+          "audio": {
+            "start": 109.315,
+            "end": 116.121
+          }
+        },
+        {
+          "en": "In each case, the artist trusts the audience to fill in the gaps.",
+          "zh": "在每一种情况下，艺术家都相信观众会自己填补空白。",
+          "phrases": [
+            {
+              "text": "in each case",
+              "pos": "phr.",
+              "meaning": "在每种情况下"
+            },
+            {
+              "text": "trust sb. to do",
+              "pos": "phr.",
+              "meaning": "相信某人会（能）做某事"
+            },
+            {
+              "text": "audience",
+              "pos": "n.",
+              "meaning": "观众，受众",
+              "note": "集合名词，指一群人"
+            },
+            {
+              "text": "fill in the gaps",
+              "pos": "phr.",
+              "meaning": "填补空白",
+              "note": "也常用于“补全缺失的信息”"
+            }
+          ],
+          "id": "p4s4",
+          "audio": {
+            "start": 116.571,
+            "end": 120.133
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Leaving space, however, is harder than it looks.",
+          "zh": "然而，留白比看上去要难。",
+          "phrases": [
+            {
+              "text": "however",
+              "pos": "adv.",
+              "meaning": "然而",
+              "note": "放在句中时前后用逗号隔开；however 是副词，不能像 but 那样直接连接两个句子"
+            },
+            {
+              "text": "harder than it looks",
+              "pos": "phr.",
+              "meaning": "比看上去难"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 121.233,
+            "end": 124.007
+          }
+        },
+        {
+          "en": "Every empty area can feel like a wasted opportunity, and there is always pressure to add one more image or one more line of text.",
+          "zh": "每一块空白都可能让人觉得浪费了机会，所以总有一种压力，想再加一张图、再加一行字。",
+          "phrases": [
+            {
+              "text": "feel like",
+              "pos": "phr.",
+              "meaning": "感觉像是",
+              "note": "feel like + 名词；feel like doing 则表示“想要做某事”"
+            },
+            {
+              "text": "wasted opportunity",
+              "pos": "phr.",
+              "meaning": "被浪费的机会"
+            },
+            {
+              "text": "pressure to do",
+              "pos": "phr.",
+              "meaning": "要做某事的压力"
+            },
+            {
+              "text": "line of text",
+              "pos": "phr.",
+              "meaning": "一行文字"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 124.457,
+            "end": 132.67
+          }
+        },
+        {
+          "en": "Good designers learn to resist that pressure and ask what can be taken away rather than what can be added.",
+          "zh": "优秀的设计师学会抵挡这种压力，去问还能拿掉什么，而不是还能加上什么。",
+          "phrases": [
+            {
+              "text": "resist",
+              "pos": "v.",
+              "meaning": "抵挡，抗拒"
+            },
+            {
+              "text": "take away",
+              "pos": "phr.",
+              "meaning": "拿走，去掉",
+              "note": "句中是被动形式 can be taken away"
+            },
+            {
+              "text": "rather than",
+              "pos": "phr.",
+              "meaning": "而不是"
+            },
+            {
+              "text": "add",
+              "pos": "v.",
+              "meaning": "添加"
+            }
+          ],
+          "id": "p5s3",
+          "audio": {
+            "start": 133.12,
+            "end": 139.243
+          }
+        },
+        {
+          "en": "It is a lesson worth remembering beyond design, too: sometimes the most effective way to make something stand out is simply to give it room.",
+          "zh": "这一点在设计之外也值得记住：有时候，让某样东西脱颖而出最有效的方法，就是给它留出空间。",
+          "phrases": [
+            {
+              "text": "worth doing",
+              "pos": "phr.",
+              "meaning": "值得做",
+              "note": "worth 后接 -ing，用主动形式表达被动意义：worth remembering"
+            },
+            {
+              "text": "beyond",
+              "pos": "prep.",
+              "meaning": "在……之外，超出……的范围"
+            },
+            {
+              "text": "effective",
+              "pos": "adj.",
+              "meaning": "有效的"
+            },
+            {
+              "text": "stand out",
+              "pos": "phr.",
+              "meaning": "显眼，脱颖而出"
+            },
+            {
+              "text": "give it room",
+              "pos": "phr.",
+              "meaning": "给它留出空间",
+              "note": "room 在这里仍是“空间”，和第二段呼应"
+            }
+          ],
+          "id": "p5s4",
+          "audio": {
+            "start": 139.693,
+            "end": 148.738
+          }
+        }
+      ],
+      "id": "p5"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "missing",
+      "ipa": "/ˈmɪsɪŋ/",
+      "pos": "adj.",
+      "meaning": "缺少的，丢失的",
+      "collocation": "a missing piece",
+      "example": "One page of the report is missing."
+    },
+    {
+      "word": "packed",
+      "ipa": "/pækt/",
+      "pos": "adj.",
+      "meaning": "塞满的，挤满的",
+      "collocation": "be packed with",
+      "example": "The train was packed with tourists."
+    },
+    {
+      "word": "before long",
+      "ipa": "/bɪˌfɔːr ˈlɔːŋ/",
+      "pos": "phr.",
+      "meaning": "不久，很快",
+      "collocation": "before long, ...",
+      "example": "Before long, she was speaking French with confidence."
+    },
+    {
+      "word": "plenty of",
+      "ipa": "/ˈplenti əv/",
+      "pos": "phr.",
+      "meaning": "大量的，充足的",
+      "collocation": "plenty of time",
+      "example": "Don't hurry, we have plenty of time."
+    },
+    {
+      "word": "affect",
+      "ipa": "/əˈfekt/",
+      "pos": "v.",
+      "meaning": "影响",
+      "collocation": "affect sb.'s decision",
+      "example": "The weather can affect your mood."
+    },
+    {
+      "word": "display",
+      "ipa": "/dɪˈspleɪ/",
+      "pos": "v./n.",
+      "meaning": "陈列，展示",
+      "collocation": "on display",
+      "example": "Her paintings are on display at the library."
+    },
+    {
+      "word": "plain",
+      "ipa": "/pleɪn/",
+      "pos": "adj.",
+      "meaning": "朴素的，简单的",
+      "collocation": "a plain white shirt",
+      "example": "He prefers plain food without much sauce."
+    },
+    {
+      "word": "whereas",
+      "ipa": "/ˌwerˈæz/",
+      "pos": "conj.",
+      "meaning": "而，然而（表对比）",
+      "collocation": "A ..., whereas B ...",
+      "example": "My sister loves summer, whereas I prefer winter."
+    },
+    {
+      "word": "spacious",
+      "ipa": "/ˈspeɪʃəs/",
+      "pos": "adj.",
+      "meaning": "宽敞的",
+      "collocation": "a spacious apartment",
+      "example": "The new office is bright and spacious."
+    },
+    {
+      "word": "deliberately",
+      "ipa": "/dɪˈlɪbərətli/",
+      "pos": "adv.",
+      "meaning": "故意地，有意地",
+      "collocation": "deliberately ignore",
+      "example": "She deliberately left the door open for the cat."
+    },
+    {
+      "word": "fill in",
+      "ipa": "/ˌfɪl ˈɪn/",
+      "pos": "phr.",
+      "meaning": "填补；填写",
+      "collocation": "fill in the gaps / a form",
+      "example": "Please fill in your name at the top of the page."
+    },
+    {
+      "word": "resist",
+      "ipa": "/rɪˈzɪst/",
+      "pos": "v.",
+      "meaning": "抵挡，抗拒",
+      "collocation": "resist the temptation",
+      "example": "I couldn't resist buying another book."
+    },
+    {
+      "word": "worth",
+      "ipa": "/wɜːrθ/",
+      "pos": "adj./prep.",
+      "meaning": "值得的",
+      "collocation": "be worth doing",
+      "example": "The museum is worth visiting if you have time."
+    },
+    {
+      "word": "stand out",
+      "ipa": "/ˌstænd ˈaʊt/",
+      "pos": "phr.",
+      "meaning": "显眼，脱颖而出",
+      "collocation": "stand out from the crowd",
+      "example": "Her bright red coat made her stand out from the crowd."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the main idea of the article?",
+      "options": [
+        "Good designs should use as much white color as possible.",
+        "Empty space is an important and powerful part of design.",
+        "Websites today have too many advertisements.",
+        "Modern architecture is better than traditional painting."
+      ],
+      "answer": 1,
+      "explanation": "全文讲空白（empty space）在设计中的作用：引导视线、影响对品质的判断，并在不同艺术传统中出现。A 不对，文中说留白 does not have to be white at all。"
+    },
+    {
+      "question": "According to paragraph 2, why might someone close a crowded website?",
+      "options": [
+        "Because the page loads too slowly",
+        "Because the headline is too short",
+        "Because they are unsure where to look first",
+        "Because the advertisements are too expensive"
+      ],
+      "answer": 2,
+      "explanation": "第二段说视线在各处跳来跳去，unsure where to look first，于是 before long you give up and close the page。"
+    },
+    {
+      "question": "What does the writer compare empty space to?",
+      "options": [
+        "Silence in a conversation",
+        "A blank piece of paper",
+        "A crowded shop",
+        "A wasted opportunity"
+      ],
+      "answer": 0,
+      "explanation": "第二段最后一句：Empty space works like silence in a conversation。D 是最后一段提到人们对空白的“感觉”，不是作者的比喻。"
+    },
+    {
+      "question": "What can a spacious design suggest, according to paragraph 3?",
+      "options": [
+        "That the product is cheap",
+        "That the designer was in a hurry",
+        "That the company has no money for advertising",
+        "That every element was chosen carefully"
+      ],
+      "answer": 3,
+      "explanation": "第三段：a spacious one hints that every element has been chosen with care。A 和 B 是对拥挤设计的描述。"
+    },
+    {
+      "question": "Why does the writer say leaving space is \"harder than it looks\"?",
+      "options": [
+        "Because empty areas are difficult to print",
+        "Because there is always pressure to add more",
+        "Because viewers do not like simple designs",
+        "Because East Asian painting is hard to learn"
+      ],
+      "answer": 1,
+      "explanation": "最后一段解释：空白会让人觉得是浪费的机会，there is always pressure to add one more image or one more line of text。"
+    }
+  ]
+}
