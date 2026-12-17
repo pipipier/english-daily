@@ -7,6 +7,7 @@
 #   ./publish.sh --level B1 --voice uk    --level/--topic/--model 传给 generate，
 #                                         --voice/--speed/--audio-notice 传给 build
 #   ./publish.sh --id 2026-12-16-b1       发布 content/<编号>.json（同一天的第二课等，原稿需已存在）
+#   ./publish.sh --no-audio               只发布文字课，不合成音频
 # 环境变量：PORT（预览端口，默认 8000）
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -23,8 +24,8 @@ while [[ $# -gt 0 ]]; do
     --id) ID="${2:?--id 需要一个值}"; shift 2 ;;
     --level|--topic|--model) GEN_ARGS+=("$1" "${2:?$1 需要一个值}"); shift 2 ;;
     --voice|--speed) BUILD_ARGS+=("$1" "${2:?$1 需要一个值}"); shift 2 ;;
-    --audio-notice|--no-audio-notice) BUILD_ARGS+=("$1"); shift ;;
-    -h|--help) sed -n '2,10p' "$0"; exit 0 ;;
+    --audio-notice|--no-audio-notice|--no-audio) BUILD_ARGS+=("$1"); shift ;;
+    -h|--help) sed -n '2,11p' "$0"; exit 0 ;;
     *) echo "未知参数：$1（--help 查看用法）" >&2; exit 2 ;;
   esac
 done
@@ -58,7 +59,7 @@ else
   "$PY" pipeline.py generate --date "$ID" ${GEN_ARGS[@]+"${GEN_ARGS[@]}"}
 fi
 
-echo "==> 合成音频"
+echo "==> 生成课程文件"
 "$PY" pipeline.py build "$CONTENT" ${BUILD_ARGS[@]+"${BUILD_ARGS[@]}"}
 
 PORT=${PORT:-8000}

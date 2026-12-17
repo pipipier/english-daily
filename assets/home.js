@@ -11,11 +11,11 @@ function metaRow(l) {
   return el('div', { class: 'meta' },
     el('span', { class: 'level' }, l.level),
     el('span', {}, l.topic),
-    el('span', {}, formatTime(l.duration)));
+    el('span', {}, l.duration ? formatTime(l.duration) : `约 ${l.reading_minutes} 分钟`));
 }
 
 function latestCard(l) {
-  const cta = l.date === localToday() ? '开始今天的课程' : '开始最新一课';
+  const cta = l.date === localToday() ? '读今天的新闻' : '读最新一篇';
   return el('a', { class: 'hero', href: lessonUrl(l.id) },
     el('h1', {}, l.title.en),
     l.summary_en ? el('p', { class: 'hero-summary' }, l.summary_en) : null,
@@ -49,7 +49,7 @@ async function render() {
   }
   const lessons = index.lessons ?? [];
   if (!lessons.length) {
-    setContent(app, el('p', { class: 'muted center' }, '还没有课程'));
+    setContent(app, el('p', { class: 'muted center' }, '还没有新闻'), reviewLink());
     return;
   }
   const [latest, ...rest] = lessons;

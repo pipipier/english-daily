@@ -78,6 +78,10 @@ body.lesson main { padding-bottom: calc(var(--bar-h) + var(--safe-b) + 40px); }
   -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
 }
 .sent.no-audio { cursor: default; }
+.sources { margin-top: 2em; border-top: 1px solid var(--rule); padding-top: .4em; }
+.sources h2 { font-size: 1rem; margin: .6em 0 .4em; }
+.sources ul { margin: 0; padding-left: 1.2em; font-size: .85rem; line-height: 1.6; }
+.sources a { color: var(--pencil); word-break: break-word; }
 /* 荧光笔：正在播放的句子从左到右、逐行划过 */
 .sent .en {
   background: linear-gradient(transparent 52%, var(--marker) 52%, var(--marker) 94%, transparent 94%) no-repeat 0 0 / 0% 100%;

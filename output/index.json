@@ -1,61 +1,20 @@
 {
-  "updated": "2026-12-17T09:48:02",
+  "updated": "2026-12-17T10:33:04",
   "lessons": [
     {
-      "id": "2026-12-17",
+      "id": "2026-12-17-news",
       "date": "2026-12-17",
       "level": "B2",
-      "topic": "Art and design",
+      "topic": "News brief",
+      "category": "news",
       "title": {
-        "en": "The Quiet Power of Empty Space",
-        "zh": "留白的无声力量"
+        "en": "Higher Rates, Smarter Assistants and a Call for AI Rules",
+        "zh": "加息、更聪明的助手和对 AI 监管的呼声"
       },
-      "summary_en": "In design, empty space is not wasted: it guides our eyes, makes important things stand out and can even make a product seem more valuable. The same idea appears in painting and architecture, and it reminds us that giving something room is often the best way to make it noticed.",
-      "word_count": 383,
-      "reading_minutes": 3,
-      "duration": 149.838
-    },
-    {
-      "id": "2026-12-16",
-      "date": "2026-12-16",
-      "level": "B2",
-      "topic": "Money habits",
-      "title": {
-        "en": "Why Paying with Your Phone Feels Painless",
-        "zh": "为什么用手机付款让人毫无痛感"
-      },
-      "summary_en": "Paying with cash lets us feel a real sense of loss, while paying by phone turns money into a number on a screen and removes the moment we might stop to think, so small purchases quietly add up. Yet the record that digital payments leave can also help us see and change our spending habits.",
-      "word_count": 374,
+      "summary_en": "The US Federal Reserve raised interest rates again to fight inflation, OpenAI launched Skydive to let ChatGPT control a Mac by voice, and the company's leaders asked Washington for a new agency to oversee powerful AI.",
+      "word_count": 328,
       "reading_minutes": 2,
-      "duration": 139.703
-    },
-    {
-      "id": "2026-12-16-b1",
-      "date": "2026-12-16",
-      "level": "B1",
-      "topic": "Food",
-      "title": {
-        "en": "Why Food Tastes Better When You Share It",
-        "zh": "为什么分享的食物更好吃"
-      },
-      "summary_en": "The same meal often feels more enjoyable when we eat it with other people, because we pay more attention, feel more relaxed and create happy memories. Eating alone can be nice too, but sharing even a simple dish can make it special.",
-      "word_count": 290,
-      "reading_minutes": 2,
-      "duration": 105.994
-    },
-    {
-      "id": "2026-12-15",
-      "date": "2026-12-15",
-      "level": "B2",
-      "topic": "Psychology",
-      "title": {
-        "en": "Why Boredom Might Be Good for You",
-        "zh": "为什么无聊可能对你有好处"
-      },
-      "summary_en": "Boredom is not just an unpleasant feeling: it pushes us to look for something more meaningful and can even spark creativity. However, boredom that lasts a long time, together with a lack of purpose, deserves to be taken seriously.",
-      "word_count": 389,
-      "reading_minutes": 3,
-      "duration": 151.066
+      "duration": 143.048
     }
   ]
 }

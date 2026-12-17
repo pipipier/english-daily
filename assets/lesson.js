@@ -34,7 +34,7 @@ async function show(nextId, { autoplay = false } = {}) {
   try {
     document.title = `${article.title.en} · English Daily`;
     const articleEl = renderArticle(article);
-    setContent(app, renderHeader(article), renderPracticeBar(), articleEl);
+    setContent(app, renderHeader(article), renderPracticeBar(), articleEl, renderSources(article));
     currentArticle = article;
     hasAudio = playback.load(article, id, articleEl);
     applyPractice();
@@ -49,7 +49,8 @@ async function show(nextId, { autoplay = false } = {}) {
 async function playNextInList() {
   if (store.getPrefs().repeat !== 'list') return;
   try {
-    const lessons = (await loadIndex()).lessons ?? [];
+    // 只在有音频的课之间接着放，跳过只有阅读的新闻
+    const lessons = (await loadIndex()).lessons?.filter((l) => l.duration) ?? [];
     if (!lessons.length) return;
     const i = lessons.findIndex((l) => l.id === id);
     const next = lessons[(i + 1) % lessons.length].id;
@@ -73,6 +74,17 @@ function renderHeader(a) {
     a.ai_notice ? el('p', { class: 'ai-notice' }, a.ai_notice) : null);
 }
 
+// 新闻类课程附上原始报道链接
+function renderSources(a) {
+  const list = (a.sources ?? []).filter((s) => /^https?:\/\//.test(s.url ?? ''));
+  if (!list.length) return null;
+  return el('section', { class: 'sources' },
+    el('h2', {}, '新闻来源'),
+    el('ul', {}, list.map((s) => el('li', {},
+      el('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer' }, s.title),
+      s.date ? el('span', { class: 'muted small' }, ` · ${s.date}`) : null))));
+}
+
 // 练听力：盲听（藏起英文）、单句循环（跟读）、播放方式（播完停止 / 单篇循环 / 列表循环）
 const REPEAT_MODES = ['off', 'one', 'list'];
 const REPEAT_LABELS = { off: '播完停止', one: '单篇循环', list: '列表循环' };
@@ -86,7 +98,9 @@ function renderPracticeBar() {
 }
 
 function applyPractice() {
-  const { blind, loop, repeat } = store.getPrefs();
+  const prefs = store.getPrefs();
+  const { loop, repeat } = prefs;
+  const blind = prefs.blind && hasAudio; // 没有音频就没有盲听
   const mode = REPEAT_MODES.includes(repeat) ? repeat : 'off';
   document.body.classList.toggle('blind', blind);
   if (!blind) document.querySelectorAll('.sent.revealed').forEach((n) => n.classList.remove('revealed'));
@@ -98,11 +112,13 @@ function applyPractice() {
   loopBtn.setAttribute('aria-pressed', String(loop));
   repeatBtn.setAttribute('aria-pressed', String(mode !== 'off'));
   repeatBtn.textContent = REPEAT_LABELS[mode];
+  blindBtn.hidden = !hasAudio;
   loopBtn.hidden = !hasAudio;
   repeatBtn.hidden = !hasAudio;
   playback.player.setLoop(loop);
   playback.player.setRepeatOne(mode === 'one');
-  document.getElementById('practice-hint').textContent = blind ? '先听，长按句子看原文'
+  document.getElementById('practice-hint').textContent = !hasAudio ? '长按句子看这一句的中文，点划线词看释义'
+    : blind ? '先听，长按句子看原文'
     : loop ? '点一句会一直重复，暂停即停'
       : mode === 'list' ? '放完自动接着放下一课'
         : mode === 'one' ? '这一课放完从头再放' : '点句子播放这一句';

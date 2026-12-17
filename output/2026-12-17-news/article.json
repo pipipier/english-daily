@@ -1,0 +1,835 @@
+{
+  "id": "2026-12-17-news",
+  "date": "2026-12-17",
+  "level": "B2",
+  "topic": "News brief",
+  "category": "news",
+  "title": {
+    "en": "Higher Rates, Smarter Assistants and a Call for AI Rules",
+    "zh": "加息、更聪明的助手和对 AI 监管的呼声"
+  },
+  "summary_en": "The US Federal Reserve raised interest rates again to fight inflation, OpenAI launched Skydive to let ChatGPT control a Mac by voice, and the company's leaders asked Washington for a new agency to oversee powerful AI.",
+  "word_count": 328,
+  "reading_minutes": 2,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 143.048,
+    "title": {
+      "start": 0.0,
+      "end": 3.712
+    }
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "Three stories are worth following this week.",
+          "zh": "本周有三条新闻值得关注。",
+          "phrases": [
+            {
+              "text": "be worth doing",
+              "pos": "phr.",
+              "meaning": "值得做某事",
+              "note": "worth 后面接 -ing：be worth following / reading"
+            },
+            {
+              "text": "follow",
+              "pos": "v.",
+              "meaning": "关注（新闻、事态）",
+              "note": "这里不是“跟随”，而是持续关注事情的进展"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 4.912,
+            "end": 7.301
+          }
+        },
+        {
+          "en": "The US central bank raised interest rates again, OpenAI showed a new way to control a computer by voice, and the same company asked Washington to create a new agency to watch over powerful AI.",
+          "zh": "美国央行再次加息；OpenAI 展示了一种用语音操控电脑的新方式；这家公司还请求华盛顿成立一个新机构来监管强大的人工智能。",
+          "phrases": [
+            {
+              "text": "central bank",
+              "pos": "n.",
+              "meaning": "中央银行"
+            },
+            {
+              "text": "raise interest rates",
+              "pos": "phr.",
+              "meaning": "加息",
+              "note": "反义：cut / lower interest rates 降息"
+            },
+            {
+              "text": "by voice",
+              "pos": "phr.",
+              "meaning": "通过语音",
+              "note": "by + 方式，不加冠词：by phone, by email"
+            },
+            {
+              "text": "Washington",
+              "pos": "n.",
+              "meaning": "（代指）美国政府",
+              "note": "新闻里常用首都名代指政府，如 Beijing、London"
+            },
+            {
+              "text": "agency",
+              "pos": "n.",
+              "meaning": "（政府）机构"
+            },
+            {
+              "text": "watch over",
+              "pos": "phr.",
+              "meaning": "监管，看管"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 7.751,
+            "end": 21.703
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "sentences": [
+        {
+          "en": "On December 9, the Federal Reserve raised its key interest rate by a quarter of a percentage point, to a range of 4 to 4.25 percent.",
+          "zh": "12 月 9 日，美联储将基准利率上调 0.25 个百分点，至 4% 到 4.25% 的区间。",
+          "phrases": [
+            {
+              "text": "the Federal Reserve",
+              "pos": "n.",
+              "meaning": "美联储（美国的中央银行）",
+              "note": "常简称 the Fed"
+            },
+            {
+              "text": "key interest rate",
+              "pos": "n.",
+              "meaning": "基准利率"
+            },
+            {
+              "text": "raise … by …",
+              "pos": "phr.",
+              "meaning": "提高了……（幅度）",
+              "note": "by 表示变化的幅度，to 表示变化后的结果"
+            },
+            {
+              "text": "a quarter of a percentage point",
+              "pos": "phr.",
+              "meaning": "0.25 个百分点",
+              "note": "percentage point 是“百分点”，和 percent（百分之……）不同"
+            },
+            {
+              "text": "a range of A to B",
+              "pos": "phr.",
+              "meaning": "从 A 到 B 的区间"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 22.803,
+            "end": 32.638
+          }
+        },
+        {
+          "en": "It was the second increase this year, and all members voted for it.",
+          "zh": "这是今年第二次加息，所有成员都投了赞成票。",
+          "phrases": [
+            {
+              "text": "increase",
+              "pos": "n.",
+              "meaning": "增加；（这里指）加息"
+            },
+            {
+              "text": "vote for",
+              "pos": "phr.",
+              "meaning": "投票赞成",
+              "note": "反义：vote against 投票反对"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 33.088,
+            "end": 36.757
+          }
+        },
+        {
+          "en": "Fed Chair Kevin Warsh said inflation had been too high for too long.",
+          "zh": "美联储主席凯文·沃什说，通胀过高的时间已经太久了。",
+          "phrases": [
+            {
+              "text": "chair",
+              "pos": "n.",
+              "meaning": "主席",
+              "note": "也说 chairman / chairwoman"
+            },
+            {
+              "text": "inflation",
+              "pos": "n.",
+              "meaning": "通货膨胀"
+            },
+            {
+              "text": "had been",
+              "pos": "v.",
+              "meaning": "过去完成时",
+              "note": "said 是过去时，转述的内容往前推一个时态：has been → had been"
+            }
+          ],
+          "id": "p2s3",
+          "audio": {
+            "start": 37.207,
+            "end": 41.559
+          }
+        },
+        {
+          "en": "Prices have risen faster this year, partly because of a jump in global oil prices.",
+          "zh": "今年物价上涨得更快，部分原因是全球油价大涨。",
+          "phrases": [
+            {
+              "text": "rise",
+              "pos": "v.",
+              "meaning": "上涨",
+              "note": "rise – rose – risen，不及物动词；raise 是及物动词“提高”"
+            },
+            {
+              "text": "partly because of",
+              "pos": "phr.",
+              "meaning": "部分是因为",
+              "note": "because of 后面接名词，because 后面接句子"
+            },
+            {
+              "text": "a jump in",
+              "pos": "phr.",
+              "meaning": "……的猛增"
+            }
+          ],
+          "id": "p2s4",
+          "audio": {
+            "start": 42.009,
+            "end": 47.449
+          }
+        },
+        {
+          "en": "Higher rates make loans more expensive, which usually slows spending and, over time, price rises.",
+          "zh": "利率提高会让贷款更贵，这通常会减缓消费，并逐渐放慢物价上涨。",
+          "phrases": [
+            {
+              "text": "loan",
+              "pos": "n.",
+              "meaning": "贷款"
+            },
+            {
+              "text": ", which …",
+              "pos": "phr.",
+              "meaning": "非限制性定语从句，指代前面整件事",
+              "note": "which 指“利率提高让贷款变贵”这件事"
+            },
+            {
+              "text": "spending",
+              "pos": "n.",
+              "meaning": "消费，支出"
+            },
+            {
+              "text": "over time",
+              "pos": "phr.",
+              "meaning": "随着时间推移，逐渐"
+            }
+          ],
+          "id": "p2s5",
+          "audio": {
+            "start": 47.899,
+            "end": 54.491
+          }
+        },
+        {
+          "en": "The decision also went against President Trump, who had called for lower rates.",
+          "zh": "这一决定也违背了特朗普总统的意愿，他此前一直呼吁降息。",
+          "phrases": [
+            {
+              "text": "go against",
+              "pos": "phr.",
+              "meaning": "违背，与……相反"
+            },
+            {
+              "text": "call for",
+              "pos": "phr.",
+              "meaning": "呼吁，要求"
+            }
+          ],
+          "id": "p2s6",
+          "audio": {
+            "start": 54.941,
+            "end": 59.507
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "sentences": [
+        {
+          "en": "In technology, OpenAI launched a feature called Skydive on December 14.",
+          "zh": "科技方面，OpenAI 在 12 月 14 日推出了一项名为 Skydive 的功能。",
+          "phrases": [
+            {
+              "text": "launch",
+              "pos": "v.",
+              "meaning": "推出，发布（产品）",
+              "note": "也有“发射（火箭）”的意思"
+            },
+            {
+              "text": "feature",
+              "pos": "n.",
+              "meaning": "（产品的）功能"
+            },
+            {
+              "text": "called",
+              "pos": "adj.",
+              "meaning": "名叫……的",
+              "note": "过去分词作后置定语 = which is called"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 60.607,
+            "end": 66.089
+          }
+        },
+        {
+          "en": "It lets ChatGPT's desktop app for Mac see what is on the screen and operate the computer while the user simply talks to it.",
+          "zh": "它让 Mac 版 ChatGPT 桌面应用能看到屏幕上的内容并操作电脑，用户只需要对它说话。",
+          "phrases": [
+            {
+              "text": "let sb/sth do",
+              "pos": "phr.",
+              "meaning": "让……做",
+              "note": "let 后面的动词用原形：see、operate"
+            },
+            {
+              "text": "desktop app",
+              "pos": "n.",
+              "meaning": "桌面应用"
+            },
+            {
+              "text": "what is on the screen",
+              "pos": "phr.",
+              "meaning": "屏幕上的内容",
+              "note": "what 引导的宾语从句，作 see 的宾语"
+            },
+            {
+              "text": "operate",
+              "pos": "v.",
+              "meaning": "操作，操纵"
+            },
+            {
+              "text": "simply",
+              "pos": "adv.",
+              "meaning": "只需，仅仅"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 66.539,
+            "end": 74.411
+          }
+        },
+        {
+          "en": "OpenAI says this is much faster than its earlier tools for controlling a computer, although that claim has not been independently tested.",
+          "zh": "OpenAI 称这比它之前的电脑操控工具快得多，不过这一说法还没有经过独立测试。",
+          "phrases": [
+            {
+              "text": "much faster",
+              "pos": "phr.",
+              "meaning": "快得多",
+              "note": "much / far / a lot 可以修饰比较级，very 不行"
+            },
+            {
+              "text": "claim",
+              "pos": "n.",
+              "meaning": "说法，声称",
+              "note": "新闻里常用 claim 表示“某方的说法，尚未证实”"
+            },
+            {
+              "text": "independently",
+              "pos": "adv.",
+              "meaning": "独立地（由第三方）"
+            },
+            {
+              "text": "has not been tested",
+              "pos": "v.",
+              "meaning": "现在完成时的被动语态",
+              "note": "has been + 过去分词"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 74.861,
+            "end": 83.821
+          }
+        },
+        {
+          "en": "Users can stop it at any time, and sensitive actions, such as sending messages or deleting files, need extra approval.",
+          "zh": "用户可以随时让它停下，而发送消息、删除文件这类敏感操作需要额外确认。",
+          "phrases": [
+            {
+              "text": "at any time",
+              "pos": "phr.",
+              "meaning": "随时"
+            },
+            {
+              "text": "sensitive",
+              "pos": "adj.",
+              "meaning": "敏感的，需要谨慎对待的"
+            },
+            {
+              "text": "such as",
+              "pos": "phr.",
+              "meaning": "例如"
+            },
+            {
+              "text": "approval",
+              "pos": "n.",
+              "meaning": "批准，同意",
+              "note": "动词是 approve"
+            }
+          ],
+          "id": "p3s4",
+          "audio": {
+            "start": 84.271,
+            "end": 92.613
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "sentences": [
+        {
+          "en": "The company was also busy in Washington.",
+          "zh": "这家公司在华盛顿也很忙。",
+          "phrases": [
+            {
+              "text": "be busy",
+              "pos": "phr.",
+              "meaning": "忙碌"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 93.713,
+            "end": 96.358
+          }
+        },
+        {
+          "en": "On December 15, its leaders Sam Altman and Greg Brockman met lawmakers and officials to suggest a new federal agency for artificial intelligence.",
+          "zh": "12 月 15 日，公司负责人萨姆·奥尔特曼和格雷格·布罗克曼会见了议员和官员，提议成立一个新的联邦人工智能机构。",
+          "phrases": [
+            {
+              "text": "lawmaker",
+              "pos": "n.",
+              "meaning": "立法者，议员"
+            },
+            {
+              "text": "official",
+              "pos": "n.",
+              "meaning": "官员",
+              "note": "作形容词时意思是“官方的”"
+            },
+            {
+              "text": "suggest",
+              "pos": "v.",
+              "meaning": "提议，建议",
+              "note": "suggest 后面接名词或 doing，不接 sb to do"
+            },
+            {
+              "text": "federal",
+              "pos": "adj.",
+              "meaning": "联邦的"
+            }
+          ],
+          "id": "p4s2",
+          "audio": {
+            "start": 96.808,
+            "end": 107.283
+          }
+        },
+        {
+          "en": "According to a company memo, the agency would focus on the most powerful AI systems and could inspect how they are built.",
+          "zh": "根据公司的一份备忘录，这个机构将重点关注最强大的 AI 系统，并且可以检查这些系统是怎样开发出来的。",
+          "phrases": [
+            {
+              "text": "according to",
+              "pos": "phr.",
+              "meaning": "根据，据……所说"
+            },
+            {
+              "text": "memo",
+              "pos": "n.",
+              "meaning": "备忘录",
+              "note": "memorandum 的简称"
+            },
+            {
+              "text": "would",
+              "pos": "v.",
+              "meaning": "将会（设想中的情况）",
+              "note": "提议还没实现，所以用 would / could"
+            },
+            {
+              "text": "focus on",
+              "pos": "phr.",
+              "meaning": "专注于，重点关注"
+            },
+            {
+              "text": "inspect",
+              "pos": "v.",
+              "meaning": "检查，视察"
+            },
+            {
+              "text": "how they are built",
+              "pos": "phr.",
+              "meaning": "它们是如何被开发的",
+              "note": "how 引导宾语从句，用陈述语序"
+            }
+          ],
+          "id": "p4s3",
+          "audio": {
+            "start": 107.733,
+            "end": 115.626
+          }
+        },
+        {
+          "en": "It is only a proposal, not a law, and critics point out that companies can suggest big ideas knowing they may never happen.",
+          "zh": "这只是一项提议，不是法律；批评者指出，公司可以提出宏大的想法，同时心里清楚这些想法可能永远不会实现。",
+          "phrases": [
+            {
+              "text": "proposal",
+              "pos": "n.",
+              "meaning": "提议，建议"
+            },
+            {
+              "text": "critic",
+              "pos": "n.",
+              "meaning": "批评者"
+            },
+            {
+              "text": "point out",
+              "pos": "phr.",
+              "meaning": "指出"
+            },
+            {
+              "text": "knowing …",
+              "pos": "phr.",
+              "meaning": "现在分词短语，表示伴随情况",
+              "note": "= while they know …"
+            }
+          ],
+          "id": "p4s4",
+          "audio": {
+            "start": 116.076,
+            "end": 124.097
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "sentences": [
+        {
+          "en": "What should you watch next?",
+          "zh": "接下来该关注什么？",
+          "phrases": [
+            {
+              "text": "watch",
+              "pos": "v.",
+              "meaning": "关注，留意"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 125.197,
+            "end": 126.669
+          }
+        },
+        {
+          "en": "SpaceX hopes to launch the sixteenth test flight of its giant Starship rocket as early as December 20, if regulators allow it.",
+          "zh": "如果监管机构批准，SpaceX 希望最早在 12 月 20 日进行其巨型星舰火箭的第 16 次试飞。",
+          "phrases": [
+            {
+              "text": "test flight",
+              "pos": "n.",
+              "meaning": "试飞"
+            },
+            {
+              "text": "giant",
+              "pos": "adj.",
+              "meaning": "巨大的"
+            },
+            {
+              "text": "as early as",
+              "pos": "phr.",
+              "meaning": "最早在"
+            },
+            {
+              "text": "regulator",
+              "pos": "n.",
+              "meaning": "监管机构"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 127.119,
+            "end": 135.61
+          }
+        },
+        {
+          "en": "And at its next meeting in January, the Fed will decide whether interest rates should rise once more.",
+          "zh": "而在一月的下次会议上，美联储将决定是否再次加息。",
+          "phrases": [
+            {
+              "text": "whether",
+              "pos": "conj.",
+              "meaning": "是否",
+              "note": "引导宾语从句，常和 or not 连用"
+            },
+            {
+              "text": "once more",
+              "pos": "phr.",
+              "meaning": "再一次"
+            }
+          ],
+          "id": "p5s3",
+          "audio": {
+            "start": 136.06,
+            "end": 141.948
+          }
+        }
+      ],
+      "id": "p5"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "central bank",
+      "ipa": "/ˈsentrəl bæŋk/",
+      "pos": "n.",
+      "meaning": "中央银行",
+      "collocation": "the central bank raises rates",
+      "example": "The central bank kept rates the same this month."
+    },
+    {
+      "word": "inflation",
+      "ipa": "/ɪnˈfleɪʃn/",
+      "pos": "n.",
+      "meaning": "通货膨胀",
+      "collocation": "high inflation; bring inflation down",
+      "example": "High inflation makes food and rent more expensive."
+    },
+    {
+      "word": "interest rate",
+      "ipa": "/ˈɪntrəst reɪt/",
+      "pos": "n.",
+      "meaning": "利率",
+      "collocation": "raise / cut interest rates",
+      "example": "Lower interest rates can make it easier to buy a house."
+    },
+    {
+      "word": "loan",
+      "ipa": "/loʊn/",
+      "pos": "n.",
+      "meaning": "贷款",
+      "collocation": "take out a loan; pay back a loan",
+      "example": "She took out a loan to start her own café."
+    },
+    {
+      "word": "spending",
+      "ipa": "/ˈspendɪŋ/",
+      "pos": "n.",
+      "meaning": "消费，支出",
+      "collocation": "consumer spending; cut spending",
+      "example": "Holiday spending usually rises in December."
+    },
+    {
+      "word": "call for",
+      "ipa": "/kɔːl fɔːr/",
+      "pos": "phr.",
+      "meaning": "呼吁，要求",
+      "collocation": "call for change; call for action",
+      "example": "Parents are calling for safer roads near the school."
+    },
+    {
+      "word": "launch",
+      "ipa": "/lɔːntʃ/",
+      "pos": "v.",
+      "meaning": "推出，发布；发射",
+      "collocation": "launch a product; launch a rocket",
+      "example": "The company will launch its new phone next spring."
+    },
+    {
+      "word": "feature",
+      "ipa": "/ˈfiːtʃər/",
+      "pos": "n.",
+      "meaning": "功能，特点",
+      "collocation": "a new feature; a key feature",
+      "example": "The best feature of this app is that it works offline."
+    },
+    {
+      "word": "claim",
+      "ipa": "/kleɪm/",
+      "pos": "n.",
+      "meaning": "说法，声称",
+      "collocation": "make a claim; test a claim",
+      "example": "There is no evidence to support his claim."
+    },
+    {
+      "word": "approval",
+      "ipa": "/əˈpruːvl/",
+      "pos": "n.",
+      "meaning": "批准，同意",
+      "collocation": "need approval; get approval",
+      "example": "You need your manager's approval before you buy new equipment."
+    },
+    {
+      "word": "federal",
+      "ipa": "/ˈfedərəl/",
+      "pos": "adj.",
+      "meaning": "联邦的",
+      "collocation": "federal government; federal law",
+      "example": "Federal laws apply in every state."
+    },
+    {
+      "word": "inspect",
+      "ipa": "/ɪnˈspekt/",
+      "pos": "v.",
+      "meaning": "检查，视察",
+      "collocation": "inspect a building; inspect closely",
+      "example": "Workers inspect the bridge every year."
+    },
+    {
+      "word": "proposal",
+      "ipa": "/prəˈpoʊzl/",
+      "pos": "n.",
+      "meaning": "提议，建议",
+      "collocation": "make a proposal; reject a proposal",
+      "example": "The team liked her proposal for a shorter meeting."
+    },
+    {
+      "word": "regulator",
+      "ipa": "/ˈreɡjəleɪtər/",
+      "pos": "n.",
+      "meaning": "监管机构",
+      "collocation": "financial regulators; approval from regulators",
+      "example": "Regulators must approve the new medicine before it is sold."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did the Federal Reserve raise interest rates?",
+      "options": [
+        "To make loans cheaper.",
+        "Because inflation had been too high for too long.",
+        "Because President Trump asked for higher rates.",
+        "Because oil prices fell."
+      ],
+      "answer": 1,
+      "explanation": "沃什说通胀过高的时间太久了，加息是为了压低通胀；特朗普其实呼吁的是降息。"
+    },
+    {
+      "question": "How did the Fed members vote on the December decision?",
+      "options": [
+        "Most voted against it.",
+        "Half voted for it.",
+        "All of them voted for it.",
+        "They did not vote."
+      ],
+      "answer": 2,
+      "explanation": "文中说 all members voted for it，全票赞成。"
+    },
+    {
+      "question": "What does Skydive allow ChatGPT to do?",
+      "options": [
+        "Send messages without asking.",
+        "See the Mac screen and operate the computer by voice.",
+        "Build rockets.",
+        "Work on any phone."
+      ],
+      "answer": 1,
+      "explanation": "Skydive 让 Mac 版 ChatGPT 看到屏幕并在用户说话时操作电脑；发消息等敏感操作需要额外确认。"
+    },
+    {
+      "question": "What is true about OpenAI's idea for a new federal agency?",
+      "options": [
+        "It is already a law.",
+        "It would focus on the most powerful AI systems.",
+        "It was suggested by critics.",
+        "It would ban AI in the US."
+      ],
+      "answer": 1,
+      "explanation": "备忘录说这个机构将重点关注最强大的 AI 系统；文中强调它只是提议，不是法律。"
+    },
+    {
+      "question": "What does 'as early as December 20' suggest about the Starship flight?",
+      "options": [
+        "It will definitely happen on December 20.",
+        "It happened before December 20.",
+        "December 20 is the earliest possible date.",
+        "It was cancelled."
+      ],
+      "answer": 2,
+      "explanation": "as early as 表示“最早在”，而且还要等监管机构批准，所以日期可能推后。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OPB (NPR): The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+      "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "CBS News: Fed raises interest rates under Chair Warsh",
+      "url": "https://www.cbsnews.com/news/fed-rate-hike-warsh-trump-inflation/",
+      "date": "2026-12-09"
+    },
+    {
+      "title": "Chase: Fed raises rates 25 basis points at December meeting",
+      "url": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points",
+      "date": "2026-12"
+    },
+    {
+      "title": "TechRadar: OpenAI's Skydive is so much more than voice control for your Mac",
+      "url": "https://techradar.com/ai-platforms-assistants/openais-skydive-is-so-much-more-than-voice-control-for-your-mac-and-its-demo-nearly-brought-me-to-tears",
+      "date": "2026-12"
+    },
+    {
+      "title": "Digital Trends: OpenAI reveals Skydive, a new tool to let ChatGPT control your computer",
+      "url": "https://digitaltrends.com/computing/openai-reveals-skydive-a-new-tool-to-let-chatgpt-control-your-computer-faster-than-a-human",
+      "date": "2026-12"
+    },
+    {
+      "title": "ITV News: OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+      "url": "https://www.itv.com/news/2026-12-15/openai-leaders-push-for-new-us-agency-to-regulate-ai",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Let's Data Science: OpenAI reportedly pitches new federal and global AI agencies, per Axios",
+      "url": "https://letsdatascience.com/news/openai-reportedly-pitches-new-federal-and-global-ai-agencies-cb1e8373",
+      "date": "2026-12-15"
+    },
+    {
+      "title": "Advanced Television: Next Starship launch on Dec 20?",
+      "url": "https://www.advanced-television.com/2026/12/14/next-starship-launch-on-dec-20/",
+      "date": "2026-12-14"
+    },
+    {
+      "title": "New Space Economy: Starship Flight 16 listed for no earlier than December 16",
+      "url": "https://newspaceeconomy.ca/2026/12/09/boca-chica-launch-december-16-22-aviation-hazard-periods/",
+      "date": "2026-12-09"
+    }
+  ]
+}
