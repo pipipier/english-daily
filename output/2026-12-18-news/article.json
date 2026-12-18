@@ -1,0 +1,962 @@
+{
+  "id": "2026-12-18-news",
+  "date": "2026-12-18",
+  "level": "B2",
+  "topic": "News brief",
+  "category": "news",
+  "title": {
+    "en": "A Surprise Pause in London and New Pressure on AI Companies",
+    "zh": "英国央行意外按兵不动，AI 公司面临新压力"
+  },
+  "summary_en": "The Bank of England unexpectedly kept interest rates at 4%, while in the US Google agreed to a record $1 billion children's privacy settlement and four states sued leading AI companies to pause their most advanced models.",
+  "word_count": 384,
+  "reading_minutes": 3,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 172.69,
+    "title": {
+      "start": 0.0,
+      "end": 3.989
+    }
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "Four stories stand out this week.",
+          "zh": "本周有四条新闻格外引人注目。",
+          "phrases": [
+            {
+              "text": "stand out",
+              "pos": "phr.",
+              "meaning": "突出，引人注目",
+              "note": "stand out from the crowd 与众不同"
+            },
+            {
+              "text": "this week",
+              "pos": "phr.",
+              "meaning": "本周",
+              "note": "this/next/last week 前面不加介词 in"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 5.189,
+            "end": 7.195
+          }
+        },
+        {
+          "en": "The Bank of England surprised markets by keeping interest rates on hold, Google agreed to a record privacy settlement, several US states went to court to slow down the most powerful AI systems, and senators asked how American AI chips ended up in China.",
+          "zh": "英格兰银行出人意料地维持利率不变；谷歌同意支付创纪录的隐私和解金；美国几个州诉诸法庭，想让最强大的 AI 系统放慢脚步；参议员们则追问美国的 AI 芯片是怎么流到中国的。",
+          "phrases": [
+            {
+              "text": "keep interest rates on hold",
+              "pos": "phr.",
+              "meaning": "维持利率不变",
+              "note": "on hold 原意是“暂停、搁置”，用在利率上就是“按兵不动”"
+            },
+            {
+              "text": "record",
+              "pos": "adj.",
+              "meaning": "创纪录的",
+              "note": "作形容词时读 /ˈrekərd/，作动词“记录”时重音在后 /rɪˈkɔːrd/"
+            },
+            {
+              "text": "settlement",
+              "pos": "n.",
+              "meaning": "和解（协议）",
+              "note": "法律语境：双方庭外达成协议，一方付钱了结案件"
+            },
+            {
+              "text": "go to court",
+              "pos": "phr.",
+              "meaning": "诉诸法律，打官司",
+              "note": "court 前不加冠词"
+            },
+            {
+              "text": "slow down",
+              "pos": "phr.",
+              "meaning": "使放慢"
+            },
+            {
+              "text": "end up",
+              "pos": "phr.",
+              "meaning": "最终落到（某处），结果是",
+              "note": "end up in + 地点；end up doing 最后做了某事"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 7.645,
+            "end": 24.455
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "sentences": [
+        {
+          "en": "On Thursday, the Bank of England kept its main interest rate at 4%.",
+          "zh": "周四，英格兰银行将其主要利率维持在 4%。",
+          "phrases": [
+            {
+              "text": "Bank of England",
+              "pos": "n.",
+              "meaning": "英格兰银行（英国央行）"
+            },
+            {
+              "text": "main interest rate",
+              "pos": "n.",
+              "meaning": "基准利率",
+              "note": "英国称 Bank Rate"
+            },
+            {
+              "text": "keep ... at",
+              "pos": "phr.",
+              "meaning": "使保持在（某个水平）"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 25.555,
+            "end": 30.313
+          }
+        },
+        {
+          "en": "Most traders had expected a rise to 4.25%, because the bank raised rates in November and inflation, at 3.6%, is still well above its 2% target.",
+          "zh": "多数交易员原本预计利率会升到 4.25%，因为英国央行 11 月刚加过息，而且通胀率为 3.6%，仍远高于 2% 的目标。",
+          "phrases": [
+            {
+              "text": "trader",
+              "pos": "n.",
+              "meaning": "交易员"
+            },
+            {
+              "text": "had expected",
+              "pos": "v.",
+              "meaning": "原本预计",
+              "note": "过去完成时：表示决定公布之前的预期，暗示结果与预期不同"
+            },
+            {
+              "text": "a rise to",
+              "pos": "phr.",
+              "meaning": "上升到（某数值）",
+              "note": "rise to 到达某值；rise by 上升了多少"
+            },
+            {
+              "text": "inflation",
+              "pos": "n.",
+              "meaning": "通货膨胀（率）"
+            },
+            {
+              "text": "well above",
+              "pos": "phr.",
+              "meaning": "远高于",
+              "note": "well 在这里加强程度，相当于 far"
+            },
+            {
+              "text": "target",
+              "pos": "n.",
+              "meaning": "目标（值）"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 30.763,
+            "end": 43.435
+          }
+        },
+        {
+          "en": "The vote was very close: five members chose to wait, while four wanted another increase.",
+          "zh": "投票结果非常接近：五名委员选择观望，四名委员则希望再次加息。",
+          "phrases": [
+            {
+              "text": "close",
+              "pos": "adj.",
+              "meaning": "（比分、投票）接近的，势均力敌的",
+              "note": "这里不是“近的、关闭的”；a close race 激烈的竞争"
+            },
+            {
+              "text": "member",
+              "pos": "n.",
+              "meaning": "（委员会）成员"
+            },
+            {
+              "text": "while",
+              "pos": "conj.",
+              "meaning": "而，然而",
+              "note": "表示对比，不是“当……时候”"
+            },
+            {
+              "text": "increase",
+              "pos": "n.",
+              "meaning": "增加；这里指加息"
+            }
+          ],
+          "id": "p2s3",
+          "audio": {
+            "start": 43.885,
+            "end": 49.431
+          }
+        },
+        {
+          "en": "Governor Andrew Bailey said the evidence was not yet strong enough to raise rates twice in a row, but the bank made clear that a rise in February is still possible.",
+          "zh": "行长安德鲁·贝利表示，现有证据还不足以支持连续两次加息，但央行明确表示，2 月份仍有可能加息。",
+          "phrases": [
+            {
+              "text": "Governor",
+              "pos": "n.",
+              "meaning": "（央行）行长",
+              "note": "也可指美国的州长"
+            },
+            {
+              "text": "evidence",
+              "pos": "n.",
+              "meaning": "证据，迹象",
+              "note": "不可数名词，不说 an evidence / evidences"
+            },
+            {
+              "text": "strong enough to",
+              "pos": "phr.",
+              "meaning": "足以……",
+              "note": "enough 放在形容词后面"
+            },
+            {
+              "text": "in a row",
+              "pos": "phr.",
+              "meaning": "连续地",
+              "note": "twice in a row 连续两次"
+            },
+            {
+              "text": "make clear",
+              "pos": "phr.",
+              "meaning": "明确表示",
+              "note": "make it clear that ... 也很常见"
+            }
+          ],
+          "id": "p2s4",
+          "audio": {
+            "start": 49.881,
+            "end": 60.079
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "sentences": [
+        {
+          "en": "In the US, Google agreed to pay $1 billion to settle a case brought by the Federal Trade Commission.",
+          "zh": "在美国，谷歌同意支付 10 亿美元，与联邦贸易委员会就其提起的案件达成和解。",
+          "phrases": [
+            {
+              "text": "agree to",
+              "pos": "phr.",
+              "meaning": "同意（做某事）",
+              "note": "agree to do sth.；agree with sb. 同意某人的观点"
+            },
+            {
+              "text": "settle a case",
+              "pos": "phr.",
+              "meaning": "和解结案"
+            },
+            {
+              "text": "brought by",
+              "pos": "phr.",
+              "meaning": "由……提起的",
+              "note": "bring a case 提起诉讼；这里是过去分词作后置定语"
+            },
+            {
+              "text": "Federal Trade Commission",
+              "pos": "n.",
+              "meaning": "（美国）联邦贸易委员会，简称 FTC"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 61.179,
+            "end": 67.92
+          }
+        },
+        {
+          "en": "The regulator said the company offered its Gemini AI tool to children under 13 without their parents' permission and collected their data.",
+          "zh": "这家监管机构称，谷歌在未经家长许可的情况下向 13 岁以下儿童提供其 Gemini AI 工具，并收集了他们的数据。",
+          "phrases": [
+            {
+              "text": "regulator",
+              "pos": "n.",
+              "meaning": "监管机构"
+            },
+            {
+              "text": "offer ... to",
+              "pos": "phr.",
+              "meaning": "向……提供"
+            },
+            {
+              "text": "under 13",
+              "pos": "phr.",
+              "meaning": "13 岁以下"
+            },
+            {
+              "text": "permission",
+              "pos": "n.",
+              "meaning": "许可，同意",
+              "note": "without permission 未经许可"
+            },
+            {
+              "text": "collect",
+              "pos": "v.",
+              "meaning": "收集"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 68.37,
+            "end": 77.522
+          }
+        },
+        {
+          "en": "It is the largest penalty ever under the country's children's online privacy law.",
+          "zh": "这是美国儿童网络隐私法实施以来金额最大的一笔罚款。",
+          "phrases": [
+            {
+              "text": "penalty",
+              "pos": "n.",
+              "meaning": "罚款，处罚"
+            },
+            {
+              "text": "ever",
+              "pos": "adv.",
+              "meaning": "（与最高级连用）有史以来",
+              "note": "the largest ever 史上最大"
+            },
+            {
+              "text": "under",
+              "pos": "prep.",
+              "meaning": "根据（某法律）",
+              "note": "under the law 依据该法律"
+            },
+            {
+              "text": "privacy",
+              "pos": "n.",
+              "meaning": "隐私"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 77.972,
+            "end": 83.177
+          }
+        },
+        {
+          "en": "As part of the deal, schools and parents will be able to give students a version of Google Search with no AI features.",
+          "zh": "作为协议的一部分，学校和家长将可以让学生使用一个不含 AI 功能的谷歌搜索版本。",
+          "phrases": [
+            {
+              "text": "as part of",
+              "pos": "phr.",
+              "meaning": "作为……的一部分"
+            },
+            {
+              "text": "deal",
+              "pos": "n.",
+              "meaning": "协议，交易"
+            },
+            {
+              "text": "version",
+              "pos": "n.",
+              "meaning": "版本"
+            },
+            {
+              "text": "feature",
+              "pos": "n.",
+              "meaning": "（产品的）功能，特色"
+            }
+          ],
+          "id": "p3s4",
+          "audio": {
+            "start": 83.627,
+            "end": 90.945
+          }
+        },
+        {
+          "en": "Several big school districts, including Los Angeles and New York, had already blocked Google's AI tools.",
+          "zh": "包括洛杉矶和纽约在内的几个大学区此前已经屏蔽了谷歌的 AI 工具。",
+          "phrases": [
+            {
+              "text": "school district",
+              "pos": "n.",
+              "meaning": "学区",
+              "note": "美国按学区管理公立中小学"
+            },
+            {
+              "text": "including",
+              "pos": "prep.",
+              "meaning": "包括"
+            },
+            {
+              "text": "block",
+              "pos": "v.",
+              "meaning": "屏蔽，阻止使用"
+            },
+            {
+              "text": "had already",
+              "pos": "phr.",
+              "meaning": "（在此之前）已经",
+              "note": "过去完成时：发生在和解之前"
+            }
+          ],
+          "id": "p3s5",
+          "audio": {
+            "start": 91.395,
+            "end": 98.029
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Meanwhile, four state attorneys general, two Democrats and two Republicans, sued a group of leading AI developers in a federal court in Rhode Island.",
+          "zh": "与此同时，四位州总检察长（两位民主党人、两位共和党人）在罗得岛州的联邦法院起诉了一批主要的 AI 开发公司。",
+          "phrases": [
+            {
+              "text": "meanwhile",
+              "pos": "adv.",
+              "meaning": "与此同时"
+            },
+            {
+              "text": "attorney general",
+              "pos": "n.",
+              "meaning": "（美国州）总检察长",
+              "note": "复数是 attorneys general，复数加在 attorney 上"
+            },
+            {
+              "text": "sue",
+              "pos": "v.",
+              "meaning": "起诉",
+              "note": "sue sb. for sth. 因某事起诉某人"
+            },
+            {
+              "text": "leading",
+              "pos": "adj.",
+              "meaning": "领先的，主要的"
+            },
+            {
+              "text": "federal court",
+              "pos": "n.",
+              "meaning": "联邦法院"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 99.129,
+            "end": 109.028
+          }
+        },
+        {
+          "en": "The companies include OpenAI, Anthropic, Google and Meta, as well as Chinese firms such as Alibaba and DeepSeek.",
+          "zh": "被告公司包括 OpenAI、Anthropic、谷歌和 Meta，以及阿里巴巴、深度求索等中国企业。",
+          "phrases": [
+            {
+              "text": "include",
+              "pos": "v.",
+              "meaning": "包括"
+            },
+            {
+              "text": "as well as",
+              "pos": "phr.",
+              "meaning": "以及，还有"
+            },
+            {
+              "text": "firm",
+              "pos": "n.",
+              "meaning": "公司",
+              "note": "作形容词时意为“坚定的、结实的”"
+            },
+            {
+              "text": "such as",
+              "pos": "phr.",
+              "meaning": "例如"
+            }
+          ],
+          "id": "p4s2",
+          "audio": {
+            "start": 109.478,
+            "end": 117.713
+          }
+        },
+        {
+          "en": "The states are not asking for money.",
+          "zh": "这几个州并不要求赔偿金。",
+          "phrases": [
+            {
+              "text": "ask for",
+              "pos": "phr.",
+              "meaning": "要求，索要"
+            },
+            {
+              "text": "money",
+              "pos": "n.",
+              "meaning": "钱；这里指赔偿或罚款"
+            }
+          ],
+          "id": "p4s3",
+          "audio": {
+            "start": 118.163,
+            "end": 120.125
+          }
+        },
+        {
+          "en": "Instead, they want a judge to pause the training and release of the most advanced models until independent experts decide they are reasonably safe.",
+          "zh": "相反，它们希望法官暂停最先进模型的训练和发布，直到独立专家认定这些模型足够安全为止。",
+          "phrases": [
+            {
+              "text": "instead",
+              "pos": "adv.",
+              "meaning": "相反，而是"
+            },
+            {
+              "text": "pause",
+              "pos": "v.",
+              "meaning": "暂停"
+            },
+            {
+              "text": "release",
+              "pos": "n.",
+              "meaning": "发布，推出"
+            },
+            {
+              "text": "advanced",
+              "pos": "adj.",
+              "meaning": "先进的"
+            },
+            {
+              "text": "independent",
+              "pos": "adj.",
+              "meaning": "独立的（不受公司控制的）"
+            },
+            {
+              "text": "reasonably",
+              "pos": "adv.",
+              "meaning": "相当地，足够地",
+              "note": "这里是“达到合理程度”，不是“讲道理地”"
+            }
+          ],
+          "id": "p4s4",
+          "audio": {
+            "start": 120.575,
+            "end": 129.834
+          }
+        },
+        {
+          "en": "Anthropic said it supports strong government oversight but disagrees with the lawsuit's claims.",
+          "zh": "Anthropic 表示，它支持政府进行有力监管，但不同意诉讼中的指控。",
+          "phrases": [
+            {
+              "text": "oversight",
+              "pos": "n.",
+              "meaning": "监管，监督",
+              "note": "易混：oversight 也可指“疏忽”，这里是“监督”"
+            },
+            {
+              "text": "disagree with",
+              "pos": "phr.",
+              "meaning": "不同意"
+            },
+            {
+              "text": "lawsuit",
+              "pos": "n.",
+              "meaning": "诉讼"
+            },
+            {
+              "text": "claim",
+              "pos": "n.",
+              "meaning": "指控，说法"
+            }
+          ],
+          "id": "p4s5",
+          "audio": {
+            "start": 130.284,
+            "end": 136.001
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Also on Thursday, Commerce Secretary Howard Lutnick faced tough questions in the Senate about how advanced Nvidia chips reached China despite US export rules.",
+          "zh": "同样在周四，美国商务部长霍华德·卢特尼克在参议院接受了尖锐的质询，问题是先进的英伟达芯片为何能绕过美国出口规定流入中国。",
+          "phrases": [
+            {
+              "text": "Commerce Secretary",
+              "pos": "n.",
+              "meaning": "（美国）商务部长"
+            },
+            {
+              "text": "face tough questions",
+              "pos": "phr.",
+              "meaning": "面对尖锐的提问"
+            },
+            {
+              "text": "Senate",
+              "pos": "n.",
+              "meaning": "（美国）参议院"
+            },
+            {
+              "text": "despite",
+              "pos": "prep.",
+              "meaning": "尽管",
+              "note": "despite 后直接接名词，不加 of"
+            },
+            {
+              "text": "export rules",
+              "pos": "n.",
+              "meaning": "出口规定"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 137.101,
+            "end": 147.917
+          }
+        },
+        {
+          "en": "He argued that the decisions involved several government agencies, not him alone, while Democratic critics accused him of weakening the controls.",
+          "zh": "他辩称，这些决定涉及多个政府部门，并非他一人做出；而民主党批评者则指责他放松了管制。",
+          "phrases": [
+            {
+              "text": "argue",
+              "pos": "v.",
+              "meaning": "辩称，主张",
+              "note": "这里不是“吵架”"
+            },
+            {
+              "text": "involve",
+              "pos": "v.",
+              "meaning": "涉及，牵涉"
+            },
+            {
+              "text": "agency",
+              "pos": "n.",
+              "meaning": "（政府）机构"
+            },
+            {
+              "text": "critic",
+              "pos": "n.",
+              "meaning": "批评者"
+            },
+            {
+              "text": "accuse sb. of",
+              "pos": "phr.",
+              "meaning": "指责某人做了某事",
+              "note": "of 后接名词或 -ing"
+            },
+            {
+              "text": "control",
+              "pos": "n.",
+              "meaning": "管制措施",
+              "note": "复数 controls 常指具体的限制措施，如 export controls"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 148.367,
+            "end": 157.498
+          }
+        }
+      ],
+      "id": "p5"
+    },
+    {
+      "sentences": [
+        {
+          "en": "What to watch next: whether a judge agrees to pause new AI models, when Google's AI-free search option actually arrives in schools, and the Bank of England's next decision on February 4.",
+          "zh": "接下来值得关注的是：法官是否会同意暂停新的 AI 模型；谷歌不含 AI 的搜索选项何时真正进入学校；以及英格兰银行 2 月 4 日的下一次利率决定。",
+          "phrases": [
+            {
+              "text": "what to watch",
+              "pos": "phr.",
+              "meaning": "值得关注的事",
+              "note": "新闻常用表达"
+            },
+            {
+              "text": "whether",
+              "pos": "conj.",
+              "meaning": "是否"
+            },
+            {
+              "text": "AI-free",
+              "pos": "adj.",
+              "meaning": "不含 AI 的",
+              "note": "-free 表示“没有……的”：sugar-free 无糖"
+            },
+            {
+              "text": "option",
+              "pos": "n.",
+              "meaning": "选项"
+            },
+            {
+              "text": "actually",
+              "pos": "adv.",
+              "meaning": "真正地，实际上"
+            }
+          ],
+          "id": "p6s1",
+          "audio": {
+            "start": 158.598,
+            "end": 171.59
+          }
+        }
+      ],
+      "id": "p6"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "settlement",
+      "ipa": "/ˈsetlmənt/",
+      "pos": "n.",
+      "meaning": "和解（协议）",
+      "collocation": "reach a settlement; a record settlement",
+      "example": "The two companies reached a settlement before the trial began."
+    },
+    {
+      "word": "inflation",
+      "ipa": "/ɪnˈfleɪʃn/",
+      "pos": "n.",
+      "meaning": "通货膨胀",
+      "collocation": "high inflation; inflation target",
+      "example": "Rising inflation means your money buys less each year."
+    },
+    {
+      "word": "in a row",
+      "ipa": "/ɪn ə roʊ/",
+      "pos": "phr.",
+      "meaning": "连续地",
+      "collocation": "three days in a row; twice in a row",
+      "example": "She has won the prize two years in a row."
+    },
+    {
+      "word": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pos": "n.",
+      "meaning": "证据，迹象",
+      "collocation": "strong evidence; evidence of",
+      "example": "There is little evidence that the plan will work."
+    },
+    {
+      "word": "regulator",
+      "ipa": "/ˈreɡjəleɪtər/",
+      "pos": "n.",
+      "meaning": "监管机构",
+      "collocation": "financial regulator; data regulator",
+      "example": "The regulator fined the bank for breaking the rules."
+    },
+    {
+      "word": "penalty",
+      "ipa": "/ˈpenəlti/",
+      "pos": "n.",
+      "meaning": "罚款，处罚",
+      "collocation": "pay a penalty; a heavy penalty",
+      "example": "Late payment carries a small penalty."
+    },
+    {
+      "word": "permission",
+      "ipa": "/pərˈmɪʃn/",
+      "pos": "n.",
+      "meaning": "许可",
+      "collocation": "ask for permission; without permission",
+      "example": "You need permission to use these photos."
+    },
+    {
+      "word": "sue",
+      "ipa": "/suː/",
+      "pos": "v.",
+      "meaning": "起诉",
+      "collocation": "sue sb. for sth.",
+      "example": "The singer sued the magazine for printing false stories."
+    },
+    {
+      "word": "lawsuit",
+      "ipa": "/ˈlɔːsuːt/",
+      "pos": "n.",
+      "meaning": "诉讼",
+      "collocation": "file a lawsuit; drop a lawsuit",
+      "example": "The lawsuit could take years to settle."
+    },
+    {
+      "word": "oversight",
+      "ipa": "/ˈoʊvərsaɪt/",
+      "pos": "n.",
+      "meaning": "监管，监督",
+      "collocation": "government oversight; strong oversight",
+      "example": "The new office will provide oversight of public spending."
+    },
+    {
+      "word": "independent",
+      "ipa": "/ˌɪndɪˈpendənt/",
+      "pos": "adj.",
+      "meaning": "独立的",
+      "collocation": "independent expert; independent review",
+      "example": "An independent team checked the results."
+    },
+    {
+      "word": "despite",
+      "ipa": "/dɪˈspaɪt/",
+      "pos": "prep.",
+      "meaning": "尽管",
+      "collocation": "despite the rain; despite the fact that",
+      "example": "Despite the cold, they went for a walk."
+    },
+    {
+      "word": "accuse",
+      "ipa": "/əˈkjuːz/",
+      "pos": "v.",
+      "meaning": "指责，控告",
+      "collocation": "accuse sb. of doing sth.",
+      "example": "He was accused of breaking the window."
+    },
+    {
+      "word": "end up",
+      "ipa": "/end ʌp/",
+      "pos": "phr.",
+      "meaning": "最终（落到某处或某种结果）",
+      "collocation": "end up in; end up doing",
+      "example": "We got lost and ended up in the next town."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did most traders expect the Bank of England to do?",
+      "options": [
+        "Cut rates to 3.75%.",
+        "Keep rates at 4%.",
+        "Raise rates to 4.25%.",
+        "Raise rates to 5%."
+      ],
+      "answer": 2,
+      "explanation": "文中说多数交易员原本预计利率会升到 4.25%，结果央行维持在 4%。"
+    },
+    {
+      "question": "Why did Governor Andrew Bailey vote to wait?",
+      "options": [
+        "Inflation had already reached the 2% target.",
+        "The evidence was not strong enough for a second rise in a row.",
+        "The government asked the bank to cut rates.",
+        "The bank had cut rates in November."
+      ],
+      "answer": 1,
+      "explanation": "贝利表示证据还不足以支持连续两次加息；11 月央行是加息而不是降息。"
+    },
+    {
+      "question": "What will schools and parents be able to do after Google's settlement?",
+      "options": [
+        "Get money back from Google.",
+        "Give students Google Search without AI features.",
+        "Stop students from using the internet.",
+        "Use Gemini for free."
+      ],
+      "answer": 1,
+      "explanation": "和解协议让学校和家长可以给学生使用不含 AI 功能的谷歌搜索版本。"
+    },
+    {
+      "question": "What are the four states asking the court for?",
+      "options": [
+        "A large amount of money from AI companies.",
+        "A ban on all chatbots.",
+        "A pause on the most advanced models until experts find them reasonably safe.",
+        "The closure of Chinese AI firms."
+      ],
+      "answer": 2,
+      "explanation": "文中说各州不要钱，而是希望暂停最先进模型的训练和发布，直到独立专家认定其足够安全。"
+    },
+    {
+      "question": "What did Howard Lutnick argue in the Senate?",
+      "options": [
+        "Nvidia chips never reached China.",
+        "Several government agencies, not only he, made the decisions.",
+        "Export rules should be removed.",
+        "Democrats had weakened the controls."
+      ],
+      "answer": 1,
+      "explanation": "卢特尼克辩称这些决定涉及多个政府部门，不是他一个人；指责放松管制的是民主党批评者。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bank of England: Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Stock Analysis: Bank of England holds rates at 4% as four members vote for an increase",
+      "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Yahoo Finance UK: Bank of England defies market expectations on interest rates vote",
+      "url": "https://uk.finance.yahoo.com/news/bank-england-defy-market-expectations-120121045.html",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "CBS News: Google agrees to record $1 billion FTC settlement and allows schools to opt out of AI search",
+      "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "NBC News: Google AI search on student devices: Schools can disable features in $1B FTC settlement",
+      "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Fortune: Google is paying $1 billion in the largest-ever children's privacy settlement",
+      "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Tech Times: Google Agrees to $1 Billion FTC Settlement, Promises Schools, Parents AI-Free Search; No Date Given",
+      "url": "https://www.techtimes.com/articles/332693/20261217/google-agrees-1-billion-ftc-settlement-promises-schools-parents-ai-free-search-no-date-given.htm",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Axios: States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+      "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "The Hill: States sue to stop advanced AI development",
+      "url": "https://thehill.com/policy/technology/6284603-states-sue-ai-companies",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "The Record: States sue AI giants to halt development of new models",
+      "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "CNBC: Howard Lutnick testimony live updates: Nvidia chip exports",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "CBS News: Defiant Lutnick deflects blame for Nvidia chip scandal at fiery Senate hearing",
+      "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "PBS NewsHour: Commerce Secretary Lutnick testifies in Senate hearing on AI chips and China",
+      "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+      "date": "2026-12-17"
+    }
+  ]
+}
