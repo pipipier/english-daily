@@ -1,0 +1,191 @@
+{
+  "title": {"en": "Japan and Europe Raise Rates as ChatGPT Learns to See", "zh": "日本和欧洲相继加息，ChatGPT 学会了“看”"},
+  "topic": "News brief",
+  "category": "news",
+  "level": "B2",
+  "summary_en": "The Bank of Japan raised interest rates to a 31-year high of 1.5% and the European Central Bank lifted its deposit rate to 2.75%, while OpenAI added live video to ChatGPT's voice mode and Apple signed an $8.5 billion deal with Micron for US-made memory chips.",
+  "paragraphs": [
+    {"sentences": [
+      {"en": "Central banks dominated the end of the week.", "zh": "本周后半段的焦点是各国央行。",
+       "phrases": [
+         {"text": "central bank", "pos": "n.", "meaning": "中央银行，央行"},
+         {"text": "dominate", "pos": "v.", "meaning": "占据主导，成为……的焦点", "note": "dominate the news / headlines 占据新闻头条"}
+       ]},
+      {"en": "Both the Bank of Japan and the European Central Bank raised interest rates, while OpenAI gave ChatGPT's voice mode the ability to see, and Apple signed a large deal for American-made memory chips.", "zh": "日本银行和欧洲央行双双加息；与此同时，OpenAI 让 ChatGPT 的语音模式具备了“看”的能力，苹果则签下了一笔采购美国制造存储芯片的大单。",
+       "phrases": [
+         {"text": "both ... and ...", "pos": "phr.", "meaning": "……和……都", "note": "连接两个并列主语时，谓语用复数"},
+         {"text": "raise interest rates", "pos": "phr.", "meaning": "加息，上调利率", "note": "raise 是及物动词（raise rates）；rise 是不及物动词（rates rise）"},
+         {"text": "voice mode", "pos": "n.", "meaning": "语音模式"},
+         {"text": "the ability to", "pos": "phr.", "meaning": "做……的能力", "note": "ability 后接 to do，不接 of doing"},
+         {"text": "sign a deal", "pos": "phr.", "meaning": "签署协议"},
+         {"text": "American-made", "pos": "adj.", "meaning": "美国制造的", "note": "名词/形容词 + made 构成复合形容词：handmade 手工制作的"},
+         {"text": "memory chip", "pos": "n.", "meaning": "存储芯片"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "On Friday, the Bank of Japan lifted its main interest rate by a quarter of a point to 1.5%, the highest level in 31 years.", "zh": "周五，日本银行将其主要利率上调 0.25 个百分点至 1.5%，为 31 年来的最高水平。",
+       "phrases": [
+         {"text": "lift", "pos": "v.", "meaning": "上调，提高", "note": "新闻里常用 lift 代替 raise，避免重复"},
+         {"text": "by a quarter of a point", "pos": "phr.", "meaning": "（上调）0.25 个百分点", "note": "by 表示变化幅度，to 表示变化后的结果"},
+         {"text": "the highest level in 31 years", "pos": "phr.", "meaning": "31 年来的最高水平", "note": "最高级 + in + 时间段：表示“多少年来最……”"}
+       ]},
+      {"en": "It was the bank's third increase this year, and the board approved it by seven votes to two.", "zh": "这是日本银行今年第三次加息，政策委员会以七票赞成、两票反对通过了这一决定。",
+       "phrases": [
+         {"text": "increase", "pos": "n.", "meaning": "增加；这里指加息", "note": "名词重音在前 /ˈɪnkriːs/，动词重音在后 /ɪnˈkriːs/"},
+         {"text": "board", "pos": "n.", "meaning": "委员会，理事会", "note": "这里不是“木板”；a policy board 政策委员会"},
+         {"text": "approve", "pos": "v.", "meaning": "批准，通过"},
+         {"text": "by seven votes to two", "pos": "phr.", "meaning": "以七票对两票", "note": "by ... votes to ... 是表示表决结果的固定说法"}
+       ]},
+      {"en": "The bank said it would continue to raise rates if the economy and prices develop as it expects.", "zh": "日本银行表示，如果经济和物价的走势符合预期，它将继续加息。",
+       "phrases": [
+         {"text": "continue to", "pos": "phr.", "meaning": "继续（做某事）", "note": "continue to do 和 continue doing 意思基本相同"},
+         {"text": "develop", "pos": "v.", "meaning": "发展，演变", "note": "这里指情况如何变化，不是“开发”"},
+         {"text": "as it expects", "pos": "phr.", "meaning": "如它所预期的那样", "note": "as 引导方式状语从句，意为“按照”"}
+       ]},
+      {"en": "However, the yen hardly reacted and stayed weak at around 161 to the dollar, partly because interest rates in the United States are still much higher.", "zh": "不过，日元几乎没有反应，仍然疲软，徘徊在 1 美元兑 161 日元左右，部分原因是美国的利率仍然高得多。",
+       "phrases": [
+         {"text": "yen", "pos": "n.", "meaning": "日元", "note": "单复数同形，不说 yens"},
+         {"text": "hardly", "pos": "adv.", "meaning": "几乎不", "note": "易错：hardly 不是 hard 的副词形式，本身带否定含义"},
+         {"text": "react", "pos": "v.", "meaning": "作出反应", "note": "react to sth. 对某事作出反应"},
+         {"text": "stay weak", "pos": "phr.", "meaning": "保持疲软", "note": "stay + 形容词，表示保持某种状态"},
+         {"text": "161 to the dollar", "pos": "phr.", "meaning": "1 美元兑 161 日元", "note": "数字 + to the dollar 是汇率的常见说法"},
+         {"text": "partly because", "pos": "phr.", "meaning": "部分原因是"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "A day earlier, the European Central Bank raised its deposit rate from 2.5% to 2.75%.", "zh": "此前一天，欧洲央行将存款利率从 2.5% 上调至 2.75%。",
+       "phrases": [
+         {"text": "a day earlier", "pos": "phr.", "meaning": "早一天，此前一天"},
+         {"text": "European Central Bank", "pos": "n.", "meaning": "欧洲中央银行，简称 ECB"},
+         {"text": "deposit rate", "pos": "n.", "meaning": "存款利率", "note": "欧洲央行的关键政策利率，指银行把钱存在央行所得到的利率"}
+       ]},
+      {"en": "The bank blamed an energy shock that has lasted longer than expected and is pushing prices up.", "zh": "欧洲央行把原因归结为一场能源冲击：它持续的时间比预期更长，并且正在推高物价。",
+       "phrases": [
+         {"text": "blame", "pos": "v.", "meaning": "把……归咎于", "note": "blame A for B = blame B on A"},
+         {"text": "energy shock", "pos": "n.", "meaning": "能源冲击", "note": "shock 在经济学里指突然的、对经济有重大影响的变化"},
+         {"text": "last", "pos": "v.", "meaning": "持续", "note": "这里是动词，不是“最后的”"},
+         {"text": "longer than expected", "pos": "phr.", "meaning": "比预期更久", "note": "比较级 + than expected：比预期更……"},
+         {"text": "push prices up", "pos": "phr.", "meaning": "推高物价"}
+       ]},
+      {"en": "President Christine Lagarde refused to promise further increases, saying decisions would be taken one meeting at a time.", "zh": "行长克里斯蒂娜·拉加德拒绝承诺进一步加息，她表示将逐次会议作出决定。",
+       "phrases": [
+         {"text": "President", "pos": "n.", "meaning": "（欧洲央行）行长", "note": "欧洲央行的最高负责人称 President，英国和日本央行称 Governor"},
+         {"text": "refuse to", "pos": "phr.", "meaning": "拒绝（做某事）"},
+         {"text": "further", "pos": "adj.", "meaning": "进一步的，更多的"},
+         {"text": "take a decision", "pos": "phr.", "meaning": "作出决定", "note": "英式用法；美式更常说 make a decision"},
+         {"text": "one meeting at a time", "pos": "phr.", "meaning": "一次会议一次会议地，逐次会议", "note": "one ... at a time 一次一个：one step at a time 一步一步来"}
+       ]},
+      {"en": "She also confirmed that February's meeting will be her last as president.", "zh": "她还确认，2 月份的会议将是她作为行长主持的最后一次会议。",
+       "phrases": [
+         {"text": "confirm", "pos": "v.", "meaning": "确认，证实"},
+         {"text": "her last", "pos": "phr.", "meaning": "她的最后一次（会议）", "note": "last 后面省略了 meeting"},
+         {"text": "as president", "pos": "phr.", "meaning": "以行长的身份", "note": "as + 职位表示身份，职位前常不加冠词"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "In technology, OpenAI released a new voice model called GPT-Live-1.2 on Friday.", "zh": "科技方面，OpenAI 于周五发布了名为 GPT-Live-1.2 的新语音模型。",
+       "phrases": [
+         {"text": "release", "pos": "v.", "meaning": "发布，推出"},
+         {"text": "voice model", "pos": "n.", "meaning": "语音模型"},
+         {"text": "called", "pos": "v.", "meaning": "名为……的", "note": "过去分词作后置定语"}
+       ]},
+      {"en": "Paying ChatGPT users can now point their phone camera at something, or share their screen, and talk about it with the assistant in real time.", "zh": "ChatGPT 的付费用户现在可以把手机摄像头对准某样东西，或者共享屏幕，然后和助手实时讨论。",
+       "phrases": [
+         {"text": "paying", "pos": "adj.", "meaning": "付费的", "note": "a paying user / customer 付费用户"},
+         {"text": "point ... at", "pos": "phr.", "meaning": "把……对准"},
+         {"text": "share their screen", "pos": "phr.", "meaning": "共享屏幕"},
+         {"text": "assistant", "pos": "n.", "meaning": "助手（这里指 AI 助手）"},
+         {"text": "in real time", "pos": "phr.", "meaning": "实时地", "note": "作形容词时写成 real-time，如 real-time translation"}
+       ]},
+      {"en": "The update also adds 15 new voices.", "zh": "这次更新还增加了 15 种新声音。",
+       "phrases": [
+         {"text": "update", "pos": "n.", "meaning": "更新（版本）"},
+         {"text": "add", "pos": "v.", "meaning": "增加，添加"}
+       ]},
+      {"en": "OpenAI admitted that the model can still make mistakes, such as missing fast movements or misreading very small text.", "zh": "OpenAI 承认，这个模型仍然会出错，比如漏看快速的动作，或者读错很小的文字。",
+       "phrases": [
+         {"text": "admit", "pos": "v.", "meaning": "承认", "note": "admit that ... / admit doing sth."},
+         {"text": "make mistakes", "pos": "phr.", "meaning": "犯错", "note": "搭配动词是 make，不是 do"},
+         {"text": "miss", "pos": "v.", "meaning": "没注意到，漏掉", "note": "这里不是“想念”或“错过（车）”"},
+         {"text": "movement", "pos": "n.", "meaning": "动作，移动"},
+         {"text": "misread", "pos": "v.", "meaning": "读错，看错", "note": "前缀 mis- 表示“错误地”：misunderstand 误解"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "Meanwhile, Apple and Micron announced an $8.5 billion partnership on Wednesday.", "zh": "另外，苹果和美光在周三宣布了一项价值 85 亿美元的合作。",
+       "phrases": [
+         {"text": "meanwhile", "pos": "adv.", "meaning": "与此同时；另外"},
+         {"text": "announce", "pos": "v.", "meaning": "宣布"},
+         {"text": "partnership", "pos": "n.", "meaning": "合作（关系）", "note": "an $8.5 billion partnership：8 的读音以元音开头，所以用 an"}
+       ]},
+      {"en": "Micron will produce memory for the 5G modems that Apple designs itself at its factory in Manassas, Virginia, and plans to spend more than $1 billion on expanding the site.", "zh": "美光将在其位于弗吉尼亚州马纳萨斯的工厂为苹果自研的 5G 调制解调器生产存储芯片，并计划投入超过 10 亿美元扩建该厂区。",
+       "phrases": [
+         {"text": "produce", "pos": "v.", "meaning": "生产"},
+         {"text": "memory", "pos": "n.", "meaning": "存储器，内存", "note": "这里是计算机术语，不是“记忆”"},
+         {"text": "modem", "pos": "n.", "meaning": "调制解调器（手机里负责连接移动网络的芯片）"},
+         {"text": "design ... itself", "pos": "phr.", "meaning": "自己设计，自研", "note": "itself 是强调用法的反身代词"},
+         {"text": "spend ... on", "pos": "phr.", "meaning": "在……上花费", "note": "spend money on (doing) sth."},
+         {"text": "expand", "pos": "v.", "meaning": "扩建，扩大"},
+         {"text": "site", "pos": "n.", "meaning": "厂区，场地"}
+       ]},
+      {"en": "Production is not due to begin until 2028, so the deal will not ease today's shortage of memory chips.", "zh": "生产要到 2028 年才会开始，因此这笔交易无法缓解眼下存储芯片短缺的局面。",
+       "phrases": [
+         {"text": "production", "pos": "n.", "meaning": "生产"},
+         {"text": "be due to", "pos": "phr.", "meaning": "预定（做某事）", "note": "be due to do 表示按计划将要发生；due to + 名词则是“由于”"},
+         {"text": "not ... until", "pos": "phr.", "meaning": "直到……才"},
+         {"text": "ease", "pos": "v.", "meaning": "缓解，减轻"},
+         {"text": "shortage", "pos": "n.", "meaning": "短缺", "note": "a shortage of sth. 某物短缺"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "What to watch next: the European Central Bank's next decision on February 4, whether the Bank of Japan acts again early next year, and how well ChatGPT's live video works in everyday use.", "zh": "接下来值得关注的是：欧洲央行 2 月 4 日的下一次利率决定；日本银行明年年初是否会再次行动；以及 ChatGPT 的实时视频功能在日常使用中表现如何。",
+       "phrases": [
+         {"text": "what to watch", "pos": "phr.", "meaning": "值得关注的事", "note": "新闻常用表达"},
+         {"text": "whether", "pos": "conj.", "meaning": "是否"},
+         {"text": "act", "pos": "v.", "meaning": "采取行动；这里指再次调整利率"},
+         {"text": "how well", "pos": "phr.", "meaning": "（效果）有多好"},
+         {"text": "live", "pos": "adj.", "meaning": "实时的，现场的", "note": "作形容词读 /laɪv/，不读动词的 /lɪv/"},
+         {"text": "everyday", "pos": "adj.", "meaning": "日常的", "note": "易混：everyday 是形容词；every day 是时间状语“每天”"}
+       ]}
+    ]}
+  ],
+  "vocabulary": [
+    {"word": "dominate", "ipa": "/ˈdɑːmɪneɪt/", "pos": "v.", "meaning": "占据主导，成为焦点", "collocation": "dominate the news; dominate the market", "example": "The election dominated the news for weeks."},
+    {"word": "approve", "ipa": "/əˈpruːv/", "pos": "v.", "meaning": "批准，通过", "collocation": "approve a plan; approve of sth.", "example": "The city council approved the new park."},
+    {"word": "hardly", "ipa": "/ˈhɑːrdli/", "pos": "adv.", "meaning": "几乎不", "collocation": "hardly ever; can hardly", "example": "I could hardly hear her over the noise."},
+    {"word": "react", "ipa": "/riˈækt/", "pos": "v.", "meaning": "作出反应", "collocation": "react to sth.; react quickly", "example": "How did your parents react to the news?"},
+    {"word": "deposit", "ipa": "/dɪˈpɑːzɪt/", "pos": "n.", "meaning": "存款；押金", "collocation": "deposit rate; pay a deposit", "example": "We paid a deposit to book the hotel room."},
+    {"word": "blame", "ipa": "/bleɪm/", "pos": "v.", "meaning": "归咎于，责怪", "collocation": "blame sb. for sth.; blame sth. on sb.", "example": "The driver blamed the accident on the icy road."},
+    {"word": "further", "ipa": "/ˈfɜːrðər/", "pos": "adj.", "meaning": "进一步的，更多的", "collocation": "further information; further increases", "example": "Please call us if you need further help."},
+    {"word": "confirm", "ipa": "/kənˈfɜːrm/", "pos": "v.", "meaning": "确认，证实", "collocation": "confirm a booking; confirm that ...", "example": "The airline confirmed that the flight was delayed."},
+    {"word": "in real time", "ipa": "/ɪn ˌriːəl ˈtaɪm/", "pos": "phr.", "meaning": "实时地", "collocation": "translate in real time; track in real time", "example": "The app shows where your bus is in real time."},
+    {"word": "admit", "ipa": "/ədˈmɪt/", "pos": "v.", "meaning": "承认", "collocation": "admit a mistake; admit that ...", "example": "He admitted that he had forgotten the meeting."},
+    {"word": "partnership", "ipa": "/ˈpɑːrtnərʃɪp/", "pos": "n.", "meaning": "合作（关系）", "collocation": "form a partnership; in partnership with", "example": "The two schools formed a partnership to share teachers."},
+    {"word": "expand", "ipa": "/ɪkˈspænd/", "pos": "v.", "meaning": "扩大，扩建", "collocation": "expand a business; expand into", "example": "The café is expanding into the shop next door."},
+    {"word": "ease", "ipa": "/iːz/", "pos": "v.", "meaning": "缓解，减轻", "collocation": "ease the pain; ease pressure", "example": "A new bridge would ease traffic in the city centre."},
+    {"word": "shortage", "ipa": "/ˈʃɔːrtɪdʒ/", "pos": "n.", "meaning": "短缺", "collocation": "a shortage of; water shortage", "example": "There is a shortage of nurses in many hospitals."}
+  ],
+  "quiz": [
+    {"question": "What did the Bank of Japan do on Friday?", "options": ["It cut its main rate to 1.25%.", "It raised its main rate to 1.5%.", "It kept its main rate unchanged.", "It raised its main rate to 2.75%."], "answer": 1, "explanation": "文中说日本银行周五把主要利率上调 0.25 个百分点至 1.5%，为 31 年来最高；2.75% 是欧洲央行的存款利率。"},
+    {"question": "According to the article, why did the yen stay weak after the decision?", "options": ["Because the vote was not unanimous.", "Because Japan's economy is shrinking.", "Partly because US interest rates are still much higher.", "Because the Bank of Japan promised to stop raising rates."], "answer": 2, "explanation": "文中给出的原因是美国的利率仍然高得多（partly because interest rates in the United States are still much higher）。"},
+    {"question": "What did Christine Lagarde say about future rate rises?", "options": ["She promised another rise in February.", "She said rates would start falling soon.", "She said there would be no more rises.", "She refused to promise more and said decisions would be taken one meeting at a time."], "answer": 3, "explanation": "拉加德拒绝承诺进一步加息，表示将逐次会议作出决定。"},
+    {"question": "What can paying ChatGPT users do with GPT-Live-1.2?", "options": ["Show the assistant things through their camera or screen while talking to it.", "Make 30-second videos with sound.", "Control their computer without speaking.", "Use ChatGPT without an internet connection."], "answer": 0, "explanation": "新模型让付费用户可以把摄像头对准物体或共享屏幕，并与助手实时交谈。"},
+    {"question": "Why will the Apple and Micron deal not help with today's memory chip shortage?", "options": ["Because the chips are only for laptops.", "Because the factory is outside the United States.", "Because production is not due to start until 2028.", "Because Micron has cancelled its expansion."], "answer": 2, "explanation": "文中说生产要到 2028 年才开始，所以无法缓解当前的存储芯片短缺。"}
+  ],
+  "sources": [
+    {"title": "UPI: Bank of Japan raises interest rate to 31-year high of 1.5%", "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/", "date": "2026-12-18"},
+    {"title": "The Korea Times: Bank of Japan raises rates to 31-year high, signals more hikes", "url": "https://www.koreatimes.co.kr/world/20261218/bank-of-japan-raises-rates-to-31-year-high-signals-more-hikes", "date": "2026-12-18"},
+    {"title": "MLQ: Bank of Japan raises rates to 1.5% in 7-2 vote and signals more hikes", "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/", "date": "2026-12-18"},
+    {"title": "Bushletter: Bank of Japan raises interest rates but yen stays weak", "url": "https://www.bushletter.com/japan-rate-rises-barely-budge-yen/", "date": "2026-12-18"},
+    {"title": "European Central Bank: Monetary policy decisions, 17 December 2026", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html", "date": "2026-12-17"},
+    {"title": "Babypips: ECB Raises Deposit Rate to 2.75% in Dec. 2026", "url": "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde", "date": "2026-12-17"},
+    {"title": "Eastern Herald: ECB Rate Hike to 2.75% Comes With No Promise of Another", "url": "https://easternherald.com/2026/12/17/ecb-rate-hike-2-75-lagarde-no-commitment-next-move/", "date": "2026-12-17"},
+    {"title": "Yahoo Finance / Reuters: Lagarde comments at ECB press conference", "url": "https://finance.yahoo.com/economy/policy/articles/lagarde-comments-ecb-press-conference-142405649.html", "date": "2026-12-17"},
+    {"title": "The Decoder: GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time", "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/", "date": "2026-12-18"},
+    {"title": "Android Headlines: OpenAI Launches GPT-Live-1.2 to Bring Live Video and Screen Sharing to ChatGPT Voice", "url": "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html", "date": "2026-12-18"},
+    {"title": "Yahoo Tech: OpenAI adds live video chat to ChatGPT", "url": "https://tech.yahoo.com/ai/chatgpt/articles/openai-adds-live-video-chat-160000946.html", "date": "2026-12-18"},
+    {"title": "Bloomberg: Apple, Micron Announce $8.5 Billion Deal for 5G Modem Memory Product", "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-and-micron-enter-8-5-billion-partnership-for-memory", "date": "2026-12-16"},
+    {"title": "Tom's Hardware: Apple to procure American-made memory from Micron starting in 2028 and beyond 2030 — companies announce $8.5 billion deal", "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal", "date": "2026-12-16"},
+    {"title": "Particle: Apple and Micron Sign $8.5 Billion Deal to Make Modem Memory in the U.S.", "url": "https://particle.news/story/apple-and-micron-sign-85-billion-deal-to-make-modem-memory-in-the-us", "date": "2026-12-16"}
+  ]
+}
