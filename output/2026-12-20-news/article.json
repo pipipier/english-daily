@@ -1,0 +1,827 @@
+{
+  "id": "2026-12-20-news",
+  "date": "2026-12-20",
+  "level": "B2",
+  "topic": "News brief",
+  "category": "news",
+  "title": {
+    "en": "Congress Votes to Ban Chinese Cars as Micron Reports a Record Quarter",
+    "zh": "美国国会表决禁售中国汽车，美光公布创纪录的季度业绩"
+  },
+  "summary_en": "The US Congress approved a bill that would ban Chinese-linked vehicles for at least 15 years, Micron reported record revenue of $63.61 billion thanks to AI demand, and Wall Street recovered strongly ahead of Monday's changes to the Nasdaq-100 index.",
+  "word_count": 317,
+  "reading_minutes": 2,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 144.9,
+    "title": {
+      "start": 0.0,
+      "end": 5.013
+    }
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "Trade policy and the AI boom shaped the end of the week in the United States.",
+          "zh": "贸易政策和 AI 热潮主导了美国本周后半段的新闻。",
+          "phrases": [
+            {
+              "text": "trade policy",
+              "pos": "n.",
+              "meaning": "贸易政策"
+            },
+            {
+              "text": "boom",
+              "pos": "n.",
+              "meaning": "繁荣，热潮",
+              "note": "the AI boom AI 热潮；反义词是 bust（萧条）"
+            },
+            {
+              "text": "shape",
+              "pos": "v.",
+              "meaning": "影响，决定……的走向",
+              "note": "这里是动词，不是名词“形状”"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 6.213,
+            "end": 11.099
+          }
+        },
+        {
+          "en": "Congress approved a long ban on Chinese vehicles, the chipmaker Micron reported record sales, and Wall Street finished a difficult week with a strong recovery.",
+          "zh": "国会通过了一项针对中国汽车的长期禁令，芯片制造商美光公布了创纪录的销售额，华尔街则以强劲反弹结束了艰难的一周。",
+          "phrases": [
+            {
+              "text": "Congress",
+              "pos": "n.",
+              "meaning": "（美国）国会",
+              "note": "由参议院 Senate 和众议院 House 组成；前面通常不加 the"
+            },
+            {
+              "text": "a ban on",
+              "pos": "phr.",
+              "meaning": "对……的禁令",
+              "note": "ban 后接介词 on"
+            },
+            {
+              "text": "vehicle",
+              "pos": "n.",
+              "meaning": "车辆",
+              "note": "发音 /ˈviːəkl/，h 不发音"
+            },
+            {
+              "text": "chipmaker",
+              "pos": "n.",
+              "meaning": "芯片制造商"
+            },
+            {
+              "text": "record",
+              "pos": "adj.",
+              "meaning": "创纪录的",
+              "note": "作定语：record sales 创纪录的销售额"
+            },
+            {
+              "text": "recovery",
+              "pos": "n.",
+              "meaning": "回升，反弹"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 11.549,
+            "end": 21.938
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "sentences": [
+        {
+          "en": "On Thursday, Congress gave final approval to the Connected Vehicle Security Act.",
+          "zh": "周四，国会最终通过了《网联汽车安全法案》。",
+          "phrases": [
+            {
+              "text": "give final approval to",
+              "pos": "phr.",
+              "meaning": "最终批准，最终通过"
+            },
+            {
+              "text": "connected vehicle",
+              "pos": "n.",
+              "meaning": "网联汽车（能联网的汽车）"
+            },
+            {
+              "text": "Act",
+              "pos": "n.",
+              "meaning": "法案，法令",
+              "note": "这里不是“行动”；法律名称中首字母大写"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 23.038,
+            "end": 28.115
+          }
+        },
+        {
+          "en": "The bill would block cars linked to China, as well as Russia, Iran and North Korea, from being imported, built or sold in the United States for at least 15 years.",
+          "zh": "该法案将在至少 15 年内禁止与中国以及俄罗斯、伊朗和朝鲜有关联的汽车在美国进口、生产或销售。",
+          "phrases": [
+            {
+              "text": "bill",
+              "pos": "n.",
+              "meaning": "法案，议案",
+              "note": "这里不是“账单”；bill 经总统签署后才成为 law"
+            },
+            {
+              "text": "block ... from",
+              "pos": "phr.",
+              "meaning": "阻止……（做某事）",
+              "note": "block sb./sth. from doing"
+            },
+            {
+              "text": "linked to",
+              "pos": "phr.",
+              "meaning": "与……有关联的",
+              "note": "过去分词短语作后置定语"
+            },
+            {
+              "text": "as well as",
+              "pos": "phr.",
+              "meaning": "以及，还有"
+            },
+            {
+              "text": "import",
+              "pos": "v.",
+              "meaning": "进口",
+              "note": "动词重音在后 /ɪmˈpɔːrt/，名词重音在前"
+            },
+            {
+              "text": "at least",
+              "pos": "phr.",
+              "meaning": "至少"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 28.565,
+            "end": 39.147
+          }
+        },
+        {
+          "en": "The Senate passed it late on Wednesday, and the House followed with a vote of 405 to 7.",
+          "zh": "参议院于周三深夜通过了该法案，众议院随后以 405 票对 7 票表决通过。",
+          "phrases": [
+            {
+              "text": "the Senate",
+              "pos": "n.",
+              "meaning": "（美国）参议院"
+            },
+            {
+              "text": "pass",
+              "pos": "v.",
+              "meaning": "通过（法案）",
+              "note": "pass a bill / law 通过法案"
+            },
+            {
+              "text": "the House",
+              "pos": "n.",
+              "meaning": "（美国）众议院",
+              "note": "全称 the House of Representatives"
+            },
+            {
+              "text": "a vote of 405 to 7",
+              "pos": "phr.",
+              "meaning": "405 票对 7 票的表决结果"
+            }
+          ],
+          "id": "p2s3",
+          "audio": {
+            "start": 39.597,
+            "end": 45.591
+          }
+        },
+        {
+          "en": "Supporters say modern cars collect large amounts of data and could be a security risk, and the ban is also expected to protect American carmakers from cheaper competitors.",
+          "zh": "支持者表示，现代汽车会收集大量数据，可能构成安全风险；这项禁令预计也会保护美国汽车制造商免受价格更低的竞争对手冲击。",
+          "phrases": [
+            {
+              "text": "supporter",
+              "pos": "n.",
+              "meaning": "支持者"
+            },
+            {
+              "text": "large amounts of",
+              "pos": "phr.",
+              "meaning": "大量的",
+              "note": "后接不可数名词，如 data、money"
+            },
+            {
+              "text": "security risk",
+              "pos": "n.",
+              "meaning": "安全风险"
+            },
+            {
+              "text": "be expected to",
+              "pos": "phr.",
+              "meaning": "预计会"
+            },
+            {
+              "text": "protect ... from",
+              "pos": "phr.",
+              "meaning": "保护……免受"
+            },
+            {
+              "text": "competitor",
+              "pos": "n.",
+              "meaning": "竞争对手"
+            }
+          ],
+          "id": "p2s4",
+          "audio": {
+            "start": 46.041,
+            "end": 57.519
+          }
+        },
+        {
+          "en": "The bill now goes to President Donald Trump to be signed.",
+          "zh": "该法案现已提交总统唐纳德·特朗普签署。",
+          "phrases": [
+            {
+              "text": "go to",
+              "pos": "phr.",
+              "meaning": "被送交，提交给"
+            },
+            {
+              "text": "to be signed",
+              "pos": "phr.",
+              "meaning": "等待签署",
+              "note": "不定式的被动形式，表示目的"
+            }
+          ],
+          "id": "p2s5",
+          "audio": {
+            "start": 57.969,
+            "end": 61.083
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Also on Thursday, Micron showed how much money the demand for AI is generating.",
+          "zh": "同样在周四，美光的业绩显示出 AI 需求正在带来多少收入。",
+          "phrases": [
+            {
+              "text": "demand for",
+              "pos": "phr.",
+              "meaning": "对……的需求",
+              "note": "demand 后接介词 for"
+            },
+            {
+              "text": "generate",
+              "pos": "v.",
+              "meaning": "产生，创造（收入）",
+              "note": "generate money / revenue / profit"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 62.183,
+            "end": 67.751
+          }
+        },
+        {
+          "en": "The memory chip maker reported revenue of $63.61 billion for its latest quarter, more than four times the figure from a year earlier.",
+          "zh": "这家存储芯片制造商公布最新一个季度的营收为 636.1 亿美元，是一年前同期的四倍多。",
+          "phrases": [
+            {
+              "text": "revenue",
+              "pos": "n.",
+              "meaning": "营收，收入",
+              "note": "revenue 是总收入；profit 是扣除成本后的利润"
+            },
+            {
+              "text": "quarter",
+              "pos": "n.",
+              "meaning": "季度",
+              "note": "这里不是“四分之一”或“25 美分”"
+            },
+            {
+              "text": "four times the figure",
+              "pos": "phr.",
+              "meaning": "是那个数字的四倍",
+              "note": "倍数 + the + 名词：three times the size 三倍大"
+            },
+            {
+              "text": "figure",
+              "pos": "n.",
+              "meaning": "数字，数额"
+            },
+            {
+              "text": "a year earlier",
+              "pos": "phr.",
+              "meaning": "一年前（同期）"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 68.201,
+            "end": 78.164
+          }
+        },
+        {
+          "en": "It also added $36 billion to its plan to buy back its own shares and forecast sales of about $68 billion for the current quarter.",
+          "zh": "它还把股票回购计划的规模增加了 360 亿美元，并预计本季度销售额约为 680 亿美元。",
+          "phrases": [
+            {
+              "text": "buy back",
+              "pos": "phr.",
+              "meaning": "回购",
+              "note": "名词写作 buyback：a share buyback 股票回购"
+            },
+            {
+              "text": "share",
+              "pos": "n.",
+              "meaning": "股份，股票",
+              "note": "这里不是动词“分享”"
+            },
+            {
+              "text": "forecast",
+              "pos": "v.",
+              "meaning": "预测，预计",
+              "note": "过去式可以是 forecast 或 forecasted，这里是过去式"
+            },
+            {
+              "text": "current",
+              "pos": "adj.",
+              "meaning": "当前的"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 78.614,
+            "end": 88.513
+          }
+        },
+        {
+          "en": "Even so, its shares fell about 5% in after-hours trading.",
+          "zh": "即便如此，其股价在盘后交易中仍下跌了约 5%。",
+          "phrases": [
+            {
+              "text": "even so",
+              "pos": "phr.",
+              "meaning": "即便如此，尽管这样"
+            },
+            {
+              "text": "after-hours trading",
+              "pos": "n.",
+              "meaning": "盘后交易（股市收盘后的交易）"
+            }
+          ],
+          "id": "p3s4",
+          "audio": {
+            "start": 88.963,
+            "end": 93.293
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Stock markets ended the week on a positive note.",
+          "zh": "股市以积极的态势结束了这一周。",
+          "phrases": [
+            {
+              "text": "stock market",
+              "pos": "n.",
+              "meaning": "股票市场，股市"
+            },
+            {
+              "text": "on a positive note",
+              "pos": "phr.",
+              "meaning": "以积极的方式（收尾）",
+              "note": "end on a ... note 以……的气氛结束"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 94.393,
+            "end": 97.273
+          }
+        },
+        {
+          "en": "The S&P 500 rose about 1.5% on Friday to close at 7,301, its third day of gains in a row, with AI-related companies leading the way.",
+          "zh": "标普 500 指数周五上涨约 1.5%，收于 7,301 点，连续第三天上涨，其中 AI 相关公司领涨。",
+          "phrases": [
+            {
+              "text": "close at",
+              "pos": "phr.",
+              "meaning": "收于（某个点位）"
+            },
+            {
+              "text": "gain",
+              "pos": "n.",
+              "meaning": "上涨，涨幅"
+            },
+            {
+              "text": "in a row",
+              "pos": "phr.",
+              "meaning": "连续地",
+              "note": "three days in a row 连续三天"
+            },
+            {
+              "text": "AI-related",
+              "pos": "adj.",
+              "meaning": "与 AI 相关的",
+              "note": "名词 + -related 构成复合形容词"
+            },
+            {
+              "text": "lead the way",
+              "pos": "phr.",
+              "meaning": "领先，带头",
+              "note": "with + 名词 + 现在分词，表示伴随情况"
+            }
+          ],
+          "id": "p4s2",
+          "audio": {
+            "start": 97.723,
+            "end": 110.779
+          }
+        },
+        {
+          "en": "Earlier in the week, the index had fallen sharply amid worries about whether the huge spending on AI will pay off.",
+          "zh": "本周早些时候，由于市场担心 AI 领域的巨额投入能否带来回报，该指数曾大幅下跌。",
+          "phrases": [
+            {
+              "text": "index",
+              "pos": "n.",
+              "meaning": "（股票）指数",
+              "note": "复数为 indexes 或 indices"
+            },
+            {
+              "text": "sharply",
+              "pos": "adv.",
+              "meaning": "急剧地，大幅地",
+              "note": "fall / rise sharply 大跌 / 大涨"
+            },
+            {
+              "text": "amid",
+              "pos": "prep.",
+              "meaning": "在……之中，伴随着",
+              "note": "新闻常用词，后接名词"
+            },
+            {
+              "text": "spending on",
+              "pos": "phr.",
+              "meaning": "在……上的支出"
+            },
+            {
+              "text": "pay off",
+              "pos": "phr.",
+              "meaning": "带来回报，取得成功",
+              "note": "不及物用法；pay off a debt 则是“还清债务”"
+            }
+          ],
+          "id": "p4s3",
+          "audio": {
+            "start": 111.229,
+            "end": 118.44
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "sentences": [
+        {
+          "en": "What to watch next: whether the president signs the vehicle bill, whose first restrictions are due to start in January 2027.",
+          "zh": "接下来值得关注的是：总统是否会签署这项汽车法案，其首批限制措施定于 2027 年 1 月开始生效。",
+          "phrases": [
+            {
+              "text": "what to watch",
+              "pos": "phr.",
+              "meaning": "值得关注的事"
+            },
+            {
+              "text": "whether",
+              "pos": "conj.",
+              "meaning": "是否"
+            },
+            {
+              "text": "restriction",
+              "pos": "n.",
+              "meaning": "限制（措施）",
+              "note": "restrictions on sth. 对某事的限制"
+            },
+            {
+              "text": "be due to",
+              "pos": "phr.",
+              "meaning": "预定（做某事）",
+              "note": "whose 引导定语从句，指代 the vehicle bill"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 119.54,
+            "end": 128.329
+          }
+        },
+        {
+          "en": "On Monday, the Nasdaq-100 index will add five companies, including the AI firm Anthropic and General Motors, so funds that follow the index will have to buy their shares.",
+          "zh": "周一，纳斯达克 100 指数将纳入五家公司，其中包括 AI 公司 Anthropic 和通用汽车，因此跟踪该指数的基金将不得不买入它们的股票。",
+          "phrases": [
+            {
+              "text": "including",
+              "pos": "prep.",
+              "meaning": "包括"
+            },
+            {
+              "text": "firm",
+              "pos": "n.",
+              "meaning": "公司",
+              "note": "这里是名词，不是形容词“坚固的”"
+            },
+            {
+              "text": "fund",
+              "pos": "n.",
+              "meaning": "基金"
+            },
+            {
+              "text": "follow the index",
+              "pos": "phr.",
+              "meaning": "跟踪指数",
+              "note": "指数基金按指数成分股的比例买入股票"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 128.779,
+            "end": 140.726
+          }
+        },
+        {
+          "en": "Markets will be closed on Friday for Christmas.",
+          "zh": "周五因圣诞节休市。",
+          "phrases": [
+            {
+              "text": "be closed",
+              "pos": "phr.",
+              "meaning": "休市，关闭"
+            },
+            {
+              "text": "for Christmas",
+              "pos": "phr.",
+              "meaning": "因为圣诞节",
+              "note": "for 表示原因"
+            }
+          ],
+          "id": "p5s3",
+          "audio": {
+            "start": 141.176,
+            "end": 143.8
+          }
+        }
+      ],
+      "id": "p5"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "ban",
+      "ipa": "/bæn/",
+      "pos": "n.",
+      "meaning": "禁令",
+      "collocation": "a ban on sth.; lift a ban",
+      "example": "The city introduced a ban on smoking in parks."
+    },
+    {
+      "word": "vehicle",
+      "ipa": "/ˈviːəkl/",
+      "pos": "n.",
+      "meaning": "车辆",
+      "collocation": "electric vehicle; motor vehicle",
+      "example": "Only emergency vehicles may park here."
+    },
+    {
+      "word": "bill",
+      "ipa": "/bɪl/",
+      "pos": "n.",
+      "meaning": "法案，议案",
+      "collocation": "pass a bill; sign a bill into law",
+      "example": "The bill was debated for three days."
+    },
+    {
+      "word": "import",
+      "ipa": "/ɪmˈpɔːrt/",
+      "pos": "v.",
+      "meaning": "进口",
+      "collocation": "import goods; import from",
+      "example": "The country imports most of its oil."
+    },
+    {
+      "word": "competitor",
+      "ipa": "/kəmˈpetɪtər/",
+      "pos": "n.",
+      "meaning": "竞争对手",
+      "collocation": "main competitor; beat a competitor",
+      "example": "Our main competitor just opened a shop across the street."
+    },
+    {
+      "word": "demand",
+      "ipa": "/dɪˈmænd/",
+      "pos": "n.",
+      "meaning": "需求",
+      "collocation": "demand for sth.; meet demand",
+      "example": "Demand for electric bikes has grown quickly."
+    },
+    {
+      "word": "generate",
+      "ipa": "/ˈdʒenəreɪt/",
+      "pos": "v.",
+      "meaning": "产生，创造",
+      "collocation": "generate revenue; generate electricity",
+      "example": "Tourism generates thousands of jobs in the region."
+    },
+    {
+      "word": "revenue",
+      "ipa": "/ˈrevənuː/",
+      "pos": "n.",
+      "meaning": "营收，收入",
+      "collocation": "annual revenue; revenue growth",
+      "example": "Most of the newspaper's revenue comes from advertising."
+    },
+    {
+      "word": "forecast",
+      "ipa": "/ˈfɔːrkæst/",
+      "pos": "v.",
+      "meaning": "预测，预计",
+      "collocation": "forecast sales; weather forecast",
+      "example": "Experts forecast a cold winter this year."
+    },
+    {
+      "word": "in a row",
+      "ipa": "/ɪn ə ˈroʊ/",
+      "pos": "phr.",
+      "meaning": "连续地",
+      "collocation": "three days in a row; twice in a row",
+      "example": "She has won the prize two years in a row."
+    },
+    {
+      "word": "amid",
+      "ipa": "/əˈmɪd/",
+      "pos": "prep.",
+      "meaning": "在……之中，伴随着",
+      "collocation": "amid fears; amid concerns",
+      "example": "The concert was cancelled amid safety concerns."
+    },
+    {
+      "word": "pay off",
+      "ipa": "/ˌpeɪ ˈɔːf/",
+      "pos": "phr.",
+      "meaning": "带来回报，取得成功",
+      "collocation": "hard work pays off; finally pay off",
+      "example": "All those hours of practice finally paid off."
+    },
+    {
+      "word": "restriction",
+      "ipa": "/rɪˈstrɪkʃn/",
+      "pos": "n.",
+      "meaning": "限制",
+      "collocation": "restrictions on; impose restrictions",
+      "example": "There are restrictions on how much luggage you can bring."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What would the Connected Vehicle Security Act do?",
+      "options": [
+        "Raise taxes on all imported cars.",
+        "Block vehicles linked to China and three other countries from the US for at least 15 years.",
+        "Require all cars sold in the US to be electric.",
+        "Ban Chinese cars for five years only."
+      ],
+      "answer": 1,
+      "explanation": "文中说该法案将在至少 15 年内禁止与中国、俄罗斯、伊朗和朝鲜有关联的汽车在美国进口、生产或销售。"
+    },
+    {
+      "question": "What still needs to happen before the bill becomes law?",
+      "options": [
+        "The Senate must vote on it.",
+        "The House must vote again.",
+        "President Trump must sign it.",
+        "Carmakers must approve it."
+      ],
+      "answer": 2,
+      "explanation": "参众两院都已通过，文中说法案现已提交总统特朗普签署。"
+    },
+    {
+      "question": "How did Micron's revenue compare with a year earlier?",
+      "options": [
+        "It was about the same.",
+        "It fell by 5%.",
+        "It doubled.",
+        "It was more than four times higher."
+      ],
+      "answer": 3,
+      "explanation": "文中说营收为 636.1 亿美元，是一年前同期的四倍多（more than four times the figure from a year earlier）。"
+    },
+    {
+      "question": "What happened to Micron's shares after the results?",
+      "options": [
+        "They fell about 5% in after-hours trading.",
+        "They rose 36%.",
+        "They stopped trading.",
+        "They did not move."
+      ],
+      "answer": 0,
+      "explanation": "尽管业绩创纪录，美光股价在盘后交易中仍下跌约 5%。"
+    },
+    {
+      "question": "Why will some funds have to buy Anthropic shares on Monday?",
+      "options": [
+        "Because Anthropic is cutting its share price.",
+        "Because Congress ordered them to.",
+        "Because Anthropic is joining the Nasdaq-100 and they follow that index.",
+        "Because Micron is leaving the index."
+      ],
+      "answer": 2,
+      "explanation": "Anthropic 周一被纳入纳斯达克 100 指数，跟踪该指数的基金因此必须买入它的股票。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Anchorage Daily News / AP: In a boon for US automakers, Congress votes to ban Chinese vehicles for at least 15 years",
+      "url": "https://www.adn.com/business-economy/2026/12/17/in-a-boon-for-us-automakers-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "The Boston Globe: Congress votes to ban Chinese vehicles in US",
+      "url": "https://www.bostonglobe.com/2026/12/17/business/congress-votes-ban-chinese-vehicles-us/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Transport Topics: Connected Vehicle Security Act passes House",
+      "url": "https://www.ttnews.com/articles/cvsa-passes-house-2026",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "Electrek: House passes bill to make cars more expensive, hasten US auto's demise",
+      "url": "https://electrek.co/2026/12/17/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "TechPowerUp: Micron Reports Record Results for the First Quarter of Fiscal 2027",
+      "url": "https://www.techpowerup.com/355915/micron-reports-record-results-for-the-first-quarter-of-fiscal-2027",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "StockAnalysis: Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours",
+      "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "BeInCrypto: Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback",
+      "url": "https://beincrypto.com/micron-earnings-record-36-billion-buyback/",
+      "date": "2026-12-17"
+    },
+    {
+      "title": "The Rio Times: US Stocks Rally 1.46% as Fear Gauge Falls",
+      "url": "https://www.riotimesonline.com/global-economy-briefing-december-19-2026/",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "TechFlow: U.S. Stocks Conclude With Three Consecutive Gains, Nasdaq Rises Nearly 2%",
+      "url": "https://www.techflowpost.com/en-US/article/36272/us-stocks-dec-19-three-day-rally-nasdaq-up-1-92-anthropic-jumps-13-micron-falls-6",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Nocta Daily Brief: Congress bans Chinese cars for 15 years, S&P closes at 7,301.33",
+      "url": "https://noctaaa.substack.com/p/daily-brief-saturday-19-december-2026",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Morningstar / GlobeNewswire: Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index",
+      "url": "https://www.morningstar.com/news/globe-newswire/9894784/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index",
+      "date": "2026-12-11"
+    },
+    {
+      "title": "StockAnalysis: CoreWeave dropped from Nasdaq-100; Nebius keeps place alongside Anthropic",
+      "url": "https://stockanalysis.com/news/nasdaq-100-reconstitution-2026-coreweave-out/",
+      "date": "2026-12-12"
+    }
+  ]
+}
