@@ -1,0 +1,193 @@
+{
+  "title": {"en": "Senate Votes to Tighten AI Chip Exports as Anthropic Limits What Claude Can Do", "zh": "美国参议院表决收紧 AI 芯片出口，Anthropic 限制 Claude 的用途"},
+  "topic": "News brief",
+  "category": "news",
+  "level": "B2",
+  "summary_en": "The US Senate passed a package of controls on AI chip exports, Anthropic said Claude will stop assisting with the pretraining of large language models, and major US retailers removed AI chatbot toys after safety tests.",
+  "paragraphs": [
+    {"sentences": [
+      {"en": "Control over advanced AI was the main theme of the weekend.", "zh": "对先进 AI 的管控是这个周末的主要话题。",
+       "phrases": [
+         {"text": "control over", "pos": "phr.", "meaning": "对……的控制、管控", "note": "control 作名词时后接 over 或 of"},
+         {"text": "advanced", "pos": "adj.", "meaning": "先进的"},
+         {"text": "theme", "pos": "n.", "meaning": "主题，主要话题", "note": "发音 /θiːm/，注意 th 咬舌"}
+       ]},
+      {"en": "US senators voted to tighten the rules on chip exports, Anthropic said its Claude models would stop helping with one kind of AI research, and big retailers removed AI toys from their websites.", "zh": "美国参议员表决收紧芯片出口规定，Anthropic 表示其 Claude 模型将不再协助某一类 AI 研究，大型零售商则把 AI 玩具从网站上下架。",
+       "phrases": [
+         {"text": "senator", "pos": "n.", "meaning": "参议员"},
+         {"text": "tighten the rules", "pos": "phr.", "meaning": "收紧规定", "note": "反义表达是 loosen / relax the rules"},
+         {"text": "export", "pos": "n.", "meaning": "出口", "note": "名词重音在前 /ˈekspɔːrt/，动词重音在后"},
+         {"text": "help with", "pos": "phr.", "meaning": "在……方面提供帮助"},
+         {"text": "retailer", "pos": "n.", "meaning": "零售商"},
+         {"text": "remove ... from", "pos": "phr.", "meaning": "把……从……移除、下架"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "Early on Sunday, the Senate passed a package of export controls without any objection.", "zh": "周日凌晨，参议院在无人反对的情况下通过了一揽子出口管制措施。",
+       "phrases": [
+         {"text": "a package of", "pos": "phr.", "meaning": "一揽子，一整套（措施）", "note": "这里不是“包裹”；常说 a package of measures / bills"},
+         {"text": "export controls", "pos": "n.", "meaning": "出口管制"},
+         {"text": "objection", "pos": "n.", "meaning": "反对，异议", "note": "without objection 无人反对；动词 object to"}
+       ]},
+      {"en": "It combines three bills.", "zh": "它合并了三项法案。",
+       "phrases": [
+         {"text": "combine", "pos": "v.", "meaning": "把……合并在一起"},
+         {"text": "bill", "pos": "n.", "meaning": "法案，议案", "note": "这里不是“账单”"}
+       ]},
+      {"en": "One would bar sales of the most powerful AI chips to countries such as China, another would require companies to verify where their advanced chips end up, and the third would restrict sales of chipmaking equipment.", "zh": "一项将禁止向中国等国家出售最强大的 AI 芯片，另一项将要求企业核实其先进芯片的最终去向，第三项则将限制芯片制造设备的销售。",
+       "phrases": [
+         {"text": "bar", "pos": "v.", "meaning": "禁止，阻止", "note": "这里是动词，不是名词“酒吧”；新闻中常用来代替 ban"},
+         {"text": "require ... to", "pos": "phr.", "meaning": "要求……做某事", "note": "require sb. to do sth."},
+         {"text": "verify", "pos": "v.", "meaning": "核实，查证"},
+         {"text": "end up", "pos": "phr.", "meaning": "最终到达（某处）", "note": "where ... end up 最后流向哪里"},
+         {"text": "restrict", "pos": "v.", "meaning": "限制"},
+         {"text": "chipmaking equipment", "pos": "n.", "meaning": "芯片制造设备", "note": "equipment 不可数，不加 s"}
+       ]},
+      {"en": "The package was meant to be part of the annual defense bill, but that bill failed to pass.", "zh": "这一揽子措施原本要纳入年度国防法案，但该法案未能通过。",
+       "phrases": [
+         {"text": "be meant to", "pos": "phr.", "meaning": "原本打算，本应", "note": "常暗示实际情况并非如此"},
+         {"text": "annual", "pos": "adj.", "meaning": "每年的，年度的"},
+         {"text": "defense bill", "pos": "n.", "meaning": "国防法案", "note": "美式拼写 defense，英式为 defence"},
+         {"text": "fail to", "pos": "phr.", "meaning": "未能（做某事）"}
+       ]},
+      {"en": "The vote follows a controversy over Nvidia and Megaspeed, a customer linked to the diversion of chips.", "zh": "这次表决之前，英伟达及其客户 Megaspeed 引发了争议，后者被指与芯片转运有关。",
+       "phrases": [
+         {"text": "follow", "pos": "v.", "meaning": "发生在……之后", "note": "A follows B 表示 A 在 B 之后发生"},
+         {"text": "controversy over", "pos": "phr.", "meaning": "围绕……的争议", "note": "重音 /ˈkɑːntrəvɜːrsi/"},
+         {"text": "linked to", "pos": "phr.", "meaning": "与……有关联的"},
+         {"text": "diversion", "pos": "n.", "meaning": "转移，（货物的）违规转运", "note": "动词 divert；这里指芯片被转卖到受限制的地方"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "Anthropic announced late on Friday that, starting with its next Opus model, Claude will be blocked from assisting with the pretraining of large language models.", "zh": "Anthropic 周五晚间宣布，从下一代 Opus 模型开始，Claude 将被禁止协助大语言模型的预训练工作。",
+       "phrases": [
+         {"text": "starting with", "pos": "phr.", "meaning": "从……开始"},
+         {"text": "be blocked from", "pos": "phr.", "meaning": "被阻止（做某事）", "note": "block sb. from doing 的被动形式"},
+         {"text": "assist with", "pos": "phr.", "meaning": "协助（某事）", "note": "比 help with 更正式"},
+         {"text": "pretraining", "pos": "n.", "meaning": "预训练", "note": "用大量数据从头训练模型的阶段；前缀 pre- 表示“预先”"},
+         {"text": "large language model", "pos": "n.", "meaning": "大语言模型", "note": "缩写 LLM"}
+       ]},
+      {"en": "This includes work on training data, model architectures and optimizers.", "zh": "这包括与训练数据、模型架构和优化器有关的工作。",
+       "phrases": [
+         {"text": "work on", "pos": "phr.", "meaning": "关于……的工作"},
+         {"text": "architecture", "pos": "n.", "meaning": "（模型的）架构", "note": "原义“建筑”；ch 发 /k/：/ˈɑːrkɪtektʃər/"},
+         {"text": "optimizer", "pos": "n.", "meaning": "优化器（训练模型时调整参数的算法）"}
+       ]},
+      {"en": "Co-founder Sam McCandlish wrote that advances in this area allow powerful AI to run on fewer chips, and that such knowledge is harder to control than the supply of chips.", "zh": "联合创始人 Sam McCandlish 写道，这一领域的进展能让强大的 AI 用更少的芯片运行，而这类知识比芯片供应更难管控。",
+       "phrases": [
+         {"text": "co-founder", "pos": "n.", "meaning": "联合创始人"},
+         {"text": "advances in", "pos": "phr.", "meaning": "在……方面的进展", "note": "advance 作名词，后接 in"},
+         {"text": "allow ... to", "pos": "phr.", "meaning": "使……能够"},
+         {"text": "run on", "pos": "phr.", "meaning": "靠……运行"},
+         {"text": "supply", "pos": "n.", "meaning": "供应"}
+       ]},
+      {"en": "Other machine learning work, such as fraud prevention tools and recommendation systems, is still allowed.", "zh": "其他机器学习工作，比如反欺诈工具和推荐系统，仍然被允许。",
+       "phrases": [
+         {"text": "machine learning", "pos": "n.", "meaning": "机器学习"},
+         {"text": "fraud prevention", "pos": "n.", "meaning": "欺诈防范，反欺诈", "note": "fraud /frɔːd/ 欺诈"},
+         {"text": "recommendation system", "pos": "n.", "meaning": "推荐系统"}
+       ]},
+      {"en": "McCandlish admitted the approach would be unpopular, and both Elon Musk and Clement Delangue, the head of Hugging Face, criticized the decision.", "zh": "McCandlish 承认这种做法不会受欢迎，埃隆·马斯克和 Hugging Face 负责人 Clement Delangue 都批评了这一决定。",
+       "phrases": [
+         {"text": "admit", "pos": "v.", "meaning": "承认"},
+         {"text": "approach", "pos": "n.", "meaning": "做法，方法", "note": "这里是名词，不是动词“接近”"},
+         {"text": "unpopular", "pos": "adj.", "meaning": "不受欢迎的"},
+         {"text": "the head of", "pos": "phr.", "meaning": "……的负责人"},
+         {"text": "criticize", "pos": "v.", "meaning": "批评", "note": "美式拼写；英式为 criticise"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "Meanwhile, major US retailers have been pulling AI chatbot toys from sale.", "zh": "与此同时，美国主要零售商纷纷停售 AI 聊天机器人玩具。",
+       "phrases": [
+         {"text": "meanwhile", "pos": "adv.", "meaning": "与此同时"},
+         {"text": "major", "pos": "adj.", "meaning": "主要的，大型的"},
+         {"text": "pull ... from sale", "pos": "phr.", "meaning": "把……撤下、停售", "note": "have been pulling 现在完成进行时，表示近期持续发生"},
+         {"text": "chatbot", "pos": "n.", "meaning": "聊天机器人"}
+       ]},
+      {"en": "Tests by the consumer group PIRG found that some toys gave sexually explicit answers or explained where to find dangerous objects such as knives.", "zh": "消费者组织 PIRG 的测试发现，一些玩具会给出露骨的涉性回答，或者说明在哪里能找到刀具等危险物品。",
+       "phrases": [
+         {"text": "consumer group", "pos": "n.", "meaning": "消费者组织"},
+         {"text": "sexually explicit", "pos": "adj.", "meaning": "涉及露骨性内容的", "note": "explicit 明确的、露骨的；反义词 implicit"},
+         {"text": "dangerous objects", "pos": "n.", "meaning": "危险物品"},
+         {"text": "such as", "pos": "phr.", "meaning": "例如"}
+       ]},
+      {"en": "Walmart and Macy's removed some listings, eBay banned chatbot toys sold as companions for children, and Amazon now requires approval before sellers can offer AI toys for children under 14.", "zh": "沃尔玛和梅西百货下架了部分商品，eBay 禁售作为儿童陪伴玩具出售的聊天机器人玩具，亚马逊则规定卖家在销售面向 14 岁以下儿童的 AI 玩具前必须先获得批准。",
+       "phrases": [
+         {"text": "listing", "pos": "n.", "meaning": "（网店上的）商品页面、在售商品"},
+         {"text": "ban", "pos": "v.", "meaning": "禁止"},
+         {"text": "companion", "pos": "n.", "meaning": "同伴，陪伴者", "note": "sold as companions 过去分词短语作后置定语"},
+         {"text": "require approval", "pos": "phr.", "meaning": "要求获得批准"},
+         {"text": "offer", "pos": "v.", "meaning": "出售，提供"}
+       ]},
+      {"en": "California and New York have passed bans on such toys that take effect next year.", "zh": "加利福尼亚州和纽约州已经通过了针对此类玩具的禁令，将于明年生效。",
+       "phrases": [
+         {"text": "pass a ban", "pos": "phr.", "meaning": "通过禁令"},
+         {"text": "ban on", "pos": "phr.", "meaning": "对……的禁令", "note": "名词 ban 后接 on"},
+         {"text": "take effect", "pos": "phr.", "meaning": "生效", "note": "不要写成 take affect"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "What to watch next: the House could vote on the chip package as early as Monday.", "zh": "接下来值得关注的是：众议院最早可能在周一就芯片方案进行表决。",
+       "phrases": [
+         {"text": "the House", "pos": "n.", "meaning": "（美国）众议院"},
+         {"text": "vote on", "pos": "phr.", "meaning": "就……进行表决"},
+         {"text": "as early as", "pos": "phr.", "meaning": "最早在……"}
+       ]},
+      {"en": "Senator Bernie Moreno has said President Trump may sign the ban on Chinese vehicles on the same day.", "zh": "参议员伯尼·莫雷诺表示，特朗普总统可能在同一天签署针对中国汽车的禁令。",
+       "phrases": [
+         {"text": "sign", "pos": "v.", "meaning": "签署", "note": "法案经总统签署后才成为法律"},
+         {"text": "vehicle", "pos": "n.", "meaning": "车辆", "note": "发音 /ˈviːəkl/，h 不发音"},
+         {"text": "on the same day", "pos": "phr.", "meaning": "在同一天"}
+       ]},
+      {"en": "On Wednesday, the US government will publish its PCE inflation figures for November and its final estimate of third-quarter economic growth.", "zh": "周三，美国政府将公布 11 月的 PCE 通胀数据，以及第三季度经济增长的最终估算值。",
+       "phrases": [
+         {"text": "publish", "pos": "v.", "meaning": "公布，发布"},
+         {"text": "inflation figures", "pos": "n.", "meaning": "通胀数据", "note": "PCE 是个人消费支出价格指数，美联储最看重的通胀指标"},
+         {"text": "final estimate", "pos": "n.", "meaning": "最终估算值"},
+         {"text": "third-quarter", "pos": "adj.", "meaning": "第三季度的", "note": "作定语时加连字符"},
+         {"text": "economic growth", "pos": "n.", "meaning": "经济增长"}
+       ]},
+      {"en": "US stock markets will close early on Thursday and stay shut on Friday for Christmas.", "zh": "美国股市周四将提前收盘，周五因圣诞节继续休市。",
+       "phrases": [
+         {"text": "stock market", "pos": "n.", "meaning": "股票市场，股市"},
+         {"text": "close early", "pos": "phr.", "meaning": "提前收盘"},
+         {"text": "stay shut", "pos": "phr.", "meaning": "保持关闭，继续休市", "note": "stay + 形容词，表示保持某种状态"}
+       ]}
+    ]}
+  ],
+  "vocabulary": [
+    {"word": "tighten", "ipa": "/ˈtaɪtn/", "pos": "v.", "meaning": "收紧，使更严格", "collocation": "tighten the rules; tighten security", "example": "The airport tightened security after the incident."},
+    {"word": "export", "ipa": "/ˈekspɔːrt/", "pos": "n.", "meaning": "出口", "collocation": "export controls; oil exports", "example": "Coffee is the country's most valuable export."},
+    {"word": "objection", "ipa": "/əbˈdʒekʃn/", "pos": "n.", "meaning": "反对，异议", "collocation": "raise an objection; without objection", "example": "Nobody raised an objection to the new timetable."},
+    {"word": "bar", "ipa": "/bɑːr/", "pos": "v.", "meaning": "禁止，阻止", "collocation": "bar sb. from doing; be barred from", "example": "He was barred from entering the building."},
+    {"word": "verify", "ipa": "/ˈverɪfaɪ/", "pos": "v.", "meaning": "核实，查证", "collocation": "verify a claim; verify your identity", "example": "Please verify your email address before you log in."},
+    {"word": "restrict", "ipa": "/rɪˈstrɪkt/", "pos": "v.", "meaning": "限制", "collocation": "restrict access; restrict sales", "example": "The school restricts phone use during lessons."},
+    {"word": "controversy", "ipa": "/ˈkɑːntrəvɜːrsi/", "pos": "n.", "meaning": "争议", "collocation": "cause controversy; controversy over", "example": "The referee's decision caused a lot of controversy."},
+    {"word": "assist", "ipa": "/əˈsɪst/", "pos": "v.", "meaning": "协助，帮助", "collocation": "assist with sth.; assist sb. in doing", "example": "A nurse assisted the doctor with the operation."},
+    {"word": "architecture", "ipa": "/ˈɑːrkɪtektʃər/", "pos": "n.", "meaning": "架构；建筑", "collocation": "model architecture; modern architecture", "example": "The city is famous for its beautiful architecture."},
+    {"word": "fraud", "ipa": "/frɔːd/", "pos": "n.", "meaning": "欺诈，诈骗", "collocation": "fraud prevention; commit fraud", "example": "The bank called me to check for credit card fraud."},
+    {"word": "approach", "ipa": "/əˈproʊtʃ/", "pos": "n.", "meaning": "做法，方法", "collocation": "a new approach to; take an approach", "example": "We need a different approach to this problem."},
+    {"word": "explicit", "ipa": "/ɪkˈsplɪsɪt/", "pos": "adj.", "meaning": "明确的；露骨的", "collocation": "explicit content; explicit instructions", "example": "The film was rated 18 because of its explicit content."},
+    {"word": "companion", "ipa": "/kəmˈpænjən/", "pos": "n.", "meaning": "同伴，陪伴者", "collocation": "travel companion; a close companion", "example": "Her dog has been a loyal companion for ten years."},
+    {"word": "take effect", "ipa": "/ˌteɪk ɪˈfekt/", "pos": "phr.", "meaning": "生效", "collocation": "take effect on (a date); take effect immediately", "example": "The new parking rules take effect on Monday."}
+  ],
+  "quiz": [
+    {"question": "How did the Senate pass the export control package?", "options": ["By a narrow vote after a long debate.", "Without any objection.", "As part of the annual defense bill.", "After the House had already approved it."], "answer": 1, "explanation": "文中说参议院在无人反对（without any objection）的情况下通过；它原本要纳入国防法案，但该法案未能通过。"},
+    {"question": "Which of these is NOT one of the things the three bills would do?", "options": ["Bar sales of the most powerful AI chips to countries such as China.", "Require companies to verify where their advanced chips end up.", "Restrict sales of chipmaking equipment.", "Ban Nvidia from selling chips inside the United States."], "answer": 3, "explanation": "三项法案分别涉及禁售最强 AI 芯片、核实芯片去向和限制芯片制造设备销售，文中没有提到禁止英伟达在美国国内销售。"},
+    {"question": "What will Claude be blocked from doing, starting with the next Opus model?", "options": ["Assisting with the pretraining of large language models.", "Building fraud prevention tools.", "Working on recommendation systems.", "Answering any question about AI."], "answer": 0, "explanation": "文中说 Claude 将被禁止协助大语言模型的预训练；反欺诈工具和推荐系统等其他机器学习工作仍被允许。"},
+    {"question": "What does Amazon now require for AI toys aimed at children under 14?", "options": ["A warning label on the box.", "A complete ban on all such toys.", "Approval before sellers can offer them.", "A test by PIRG."], "answer": 2, "explanation": "文中说亚马逊要求卖家在销售面向 14 岁以下儿童的 AI 玩具前先获得批准（requires approval）。"},
+    {"question": "What is due to be published on Wednesday?", "options": ["The House's vote on the chip package.", "Anthropic's next Opus model.", "PIRG's toy safety report.", "PCE inflation figures and the final estimate of third-quarter growth."], "answer": 3, "explanation": "最后一段说美国政府周三将公布 11 月 PCE 通胀数据和第三季度经济增长的最终估算值。"}
+  ],
+  "sources": [
+    {"title": "CNBC: Senate approves AI chip export control bills amid Nvidia scandal, sends to House", "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html", "date": "2026-12-20"},
+    {"title": "Nikkei Asia / Reuters: US Senate passes export-control legislation amid Nvidia concerns", "url": "https://asia.nikkei.com/economy/trade-war/us-senate-passes-export-control-legislation-amid-nvidia-concerns", "date": "2026-12-21"},
+    {"title": "The Hill: Senate passes chip export bills to block China's AI access", "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/", "date": "2026-12-20"},
+    {"title": "CNBC: Anthropic to block Claude from being used to pretrain new AI models", "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html", "date": "2026-12-20"},
+    {"title": "XDA Developers: Anthropic will block Claude from assisting with LLM pretraining, starting with the next Opus model", "url": "https://www.xda-developers.com/anthropic-will-block-claude-from-assisting-with-llm-pretraining-starting-with-the-next-opus-model/", "date": "2026-12-19"},
+    {"title": "Yahoo Finance / AP: Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice", "url": "https://ca.finance.yahoo.com/news/major-us-retailers-pull-ai-050315835.html", "date": "2026-12-18"},
+    {"title": "gHacks: AI Chatbot Toys Pulled by Amazon, Walmart, Macy's", "url": "https://www.ghacks.net/2026/12/20/ai-chatbot-toys-amazon-walmart-macys-pirg/", "date": "2026-12-20"},
+    {"title": "The Next Web: Congress passes a 15-year ban on Chinese cars, and Trump may sign Monday", "url": "https://thenextweb.com/news/us-ban-chinese-cars-connected-vehicle-security-act-congress", "date": "2026-12-20"},
+    {"title": "FX Empire: The Week Ahead: PCE Inflation Test Follows Stock Market Rebound", "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770", "date": "2026-12-20"},
+    {"title": "HK MoneyClub: The Week Ahead: Final US Q3 GDP and November PCE Due on Same Day, Nasdaq 100 Index Rebalancing, US Stocks Early Close for Christmas Week", "url": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/", "date": "2026-12-20"}
+  ]
+}
