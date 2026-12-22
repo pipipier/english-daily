@@ -1,0 +1,183 @@
+{
+  "title": {"en": "Chip Export Curbs Head to Trump as Anthropic Slips in Its Nasdaq-100 Debut", "zh": "芯片出口管制法案送交特朗普，Anthropic 首日进入纳斯达克 100 指数即下跌"},
+  "topic": "News brief",
+  "category": "news",
+  "level": "B2",
+  "summary_en": "The US House unanimously passed a package of AI chip export controls and sent it to President Trump, Anthropic's shares fell on their first day in the Nasdaq-100, and Amazon signed a 20-year deal to buy nuclear power from Vistra.",
+  "paragraphs": [
+    {"sentences": [
+      {"en": "Congress finished its work on AI chip exports on Monday, passing the decision on to the White House.", "zh": "周一，美国国会完成了关于 AI 芯片出口的立法工作，把最终决定交给了白宫。",
+       "phrases": [
+         {"text": "Congress", "pos": "n.", "meaning": "（美国）国会", "note": "由参议院 the Senate 和众议院 the House 组成"},
+         {"text": "finish its work on", "pos": "phr.", "meaning": "完成在……方面的工作"},
+         {"text": "pass ... on to", "pos": "phr.", "meaning": "把……转交给", "note": "pass sth. on to sb.；passing 是现在分词，表示伴随结果"}
+       ]},
+      {"en": "Meanwhile, investors took a closer look at Anthropic's shares, and Amazon signed a long-term deal for nuclear power.", "zh": "与此同时，投资者更仔细地审视了 Anthropic 的股票，亚马逊则签下了一份长期核电协议。",
+       "phrases": [
+         {"text": "meanwhile", "pos": "adv.", "meaning": "与此同时"},
+         {"text": "take a closer look at", "pos": "phr.", "meaning": "更仔细地审视"},
+         {"text": "shares", "pos": "n.", "meaning": "股票，股份", "note": "这里不是动词“分享”"},
+         {"text": "long-term", "pos": "adj.", "meaning": "长期的", "note": "作定语时加连字符"},
+         {"text": "nuclear power", "pos": "n.", "meaning": "核电，核能", "note": "nuclear 发音 /ˈnuːkliər/"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "The House of Representatives voted 331 to 0 to pass the export control package that the Senate had approved on Sunday.", "zh": "众议院以 331 票对 0 票通过了参议院周日批准的出口管制一揽子方案。",
+       "phrases": [
+         {"text": "the House of Representatives", "pos": "n.", "meaning": "（美国）众议院"},
+         {"text": "vote 331 to 0", "pos": "phr.", "meaning": "以 331 票对 0 票表决", "note": "比分式票数读作 three hundred and thirty-one to nothing"},
+         {"text": "export control", "pos": "n.", "meaning": "出口管制"},
+         {"text": "package", "pos": "n.", "meaning": "一揽子（法案、措施）", "note": "这里不是“包裹”"},
+         {"text": "approve", "pos": "v.", "meaning": "批准，通过", "note": "had approved 过去完成时，表示在众议院投票之前已发生"}
+       ]},
+      {"en": "It brings together three bills, including the Chip Security Act, which would require location-tracking technology in advanced AI chips so that they cannot easily be moved to blocked countries.", "zh": "它整合了三项法案，其中包括《芯片安全法》，该法要求先进 AI 芯片内置位置追踪技术，使其无法轻易被转运到受封锁的国家。",
+       "phrases": [
+         {"text": "bring together", "pos": "phr.", "meaning": "把……整合在一起"},
+         {"text": "bill", "pos": "n.", "meaning": "法案", "note": "这里不是“账单”"},
+         {"text": "require", "pos": "v.", "meaning": "要求，规定必须有"},
+         {"text": "location-tracking", "pos": "adj.", "meaning": "追踪位置的"},
+         {"text": "advanced", "pos": "adj.", "meaning": "先进的"},
+         {"text": "so that", "pos": "conj.", "meaning": "以便，为了", "note": "引导目的状语从句"},
+         {"text": "blocked", "pos": "adj.", "meaning": "被封锁的，被禁止往来的"}
+       ]},
+      {"en": "The package would also raise penalties for breaking export rules and push allies such as the Netherlands and Japan to tighten their own controls.", "zh": "该方案还将提高违反出口规定的处罚，并促使荷兰和日本等盟友收紧各自的管制。",
+       "phrases": [
+         {"text": "raise penalties", "pos": "phr.", "meaning": "提高处罚", "note": "penalty /ˈpenəlti/ 处罚、罚款"},
+         {"text": "break the rules", "pos": "phr.", "meaning": "违反规定"},
+         {"text": "push ... to", "pos": "phr.", "meaning": "促使、施压让……做某事", "note": "push sb. to do sth."},
+         {"text": "ally", "pos": "n.", "meaning": "盟友，盟国", "note": "复数 allies"},
+         {"text": "tighten", "pos": "v.", "meaning": "收紧，使更严格"}
+       ]},
+      {"en": "The White House has not said whether President Trump will sign it, and China has warned that it would respond with \"resolute measures\" if the bill becomes law.", "zh": "白宫尚未表态特朗普总统是否会签署该法案，中国则警告称，如果法案成为法律，将采取“坚决措施”予以回应。",
+       "phrases": [
+         {"text": "whether", "pos": "conj.", "meaning": "是否"},
+         {"text": "sign", "pos": "v.", "meaning": "签署"},
+         {"text": "warn", "pos": "v.", "meaning": "警告"},
+         {"text": "respond with", "pos": "phr.", "meaning": "以……作为回应"},
+         {"text": "resolute", "pos": "adj.", "meaning": "坚决的，坚定的", "note": "发音 /ˈrezəluːt/"},
+         {"text": "become law", "pos": "phr.", "meaning": "成为法律", "note": "law 前不加冠词"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "Anthropic's stock had a difficult first day in the Nasdaq-100, where it replaced the cloud computing company CoreWeave.", "zh": "Anthropic 的股票在进入纳斯达克 100 指数的第一天表现不佳，它在该指数中取代了云计算公司 CoreWeave。",
+       "phrases": [
+         {"text": "stock", "pos": "n.", "meaning": "股票"},
+         {"text": "the Nasdaq-100", "pos": "n.", "meaning": "纳斯达克 100 指数", "note": "由纳斯达克市值最大的约 100 家非金融公司组成"},
+         {"text": "replace", "pos": "v.", "meaning": "取代，替换"},
+         {"text": "cloud computing", "pos": "n.", "meaning": "云计算"}
+       ]},
+      {"en": "The shares had risen sharply before the change, as investors expected index funds to buy billions of dollars' worth of them.", "zh": "在调整之前，这只股票已经大幅上涨，因为投资者预计指数基金会买入价值数十亿美元的股票。",
+       "phrases": [
+         {"text": "rise sharply", "pos": "phr.", "meaning": "大幅上涨", "note": "sharply 表示“急剧地”"},
+         {"text": "expect ... to", "pos": "phr.", "meaning": "预计……会做某事"},
+         {"text": "index fund", "pos": "n.", "meaning": "指数基金", "note": "按指数成分买入股票的基金"},
+         {"text": "billions of", "pos": "phr.", "meaning": "数十亿的"},
+         {"text": "worth of", "pos": "phr.", "meaning": "价值……的（东西）", "note": "billions of dollars' worth of 注意 dollars 后的撇号"}
+       ]},
+      {"en": "On Monday, many traders sold to take their profits instead, and the stock fell more than 11% at one point before closing about 4% lower.", "zh": "周一，许多交易员反而卖出股票获利了结，股价一度下跌超过 11%，收盘时下跌约 4%。",
+       "phrases": [
+         {"text": "trader", "pos": "n.", "meaning": "交易员"},
+         {"text": "take profits", "pos": "phr.", "meaning": "获利了结（卖出赚钱的股票）"},
+         {"text": "instead", "pos": "adv.", "meaning": "反而，却", "note": "与预期的买入相反"},
+         {"text": "at one point", "pos": "phr.", "meaning": "一度，某一时刻"},
+         {"text": "close lower", "pos": "phr.", "meaning": "收盘走低", "note": "反义 close higher"}
+       ]},
+      {"en": "The wider market did better: the S&P 500 rose 0.66% to 7,349.16, its fourth gain in a row.", "zh": "整体市场表现更好：标普 500 指数上涨 0.66%，至 7349.16 点，连续第四天上涨。",
+       "phrases": [
+         {"text": "the wider market", "pos": "n.", "meaning": "整体市场，大盘"},
+         {"text": "do better", "pos": "phr.", "meaning": "表现更好"},
+         {"text": "rise ... to", "pos": "phr.", "meaning": "上涨……至", "note": "rise by 表示涨幅，rise to 表示达到的数值"},
+         {"text": "gain", "pos": "n.", "meaning": "上涨，涨幅"},
+         {"text": "in a row", "pos": "phr.", "meaning": "连续地"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "Amazon has agreed to buy 1,872 megawatts of electricity from Vistra's Beaver Valley nuclear plant in Pennsylvania for 20 years.", "zh": "亚马逊已同意在 20 年内从 Vistra 公司位于宾夕法尼亚州的比弗谷核电站购买 1872 兆瓦的电力。",
+       "phrases": [
+         {"text": "agree to", "pos": "phr.", "meaning": "同意（做某事）"},
+         {"text": "megawatt", "pos": "n.", "meaning": "兆瓦（功率单位，百万瓦）"},
+         {"text": "electricity", "pos": "n.", "meaning": "电，电力", "note": "不可数名词"},
+         {"text": "nuclear plant", "pos": "n.", "meaning": "核电站", "note": "plant 这里是“发电厂、工厂”，不是“植物”"}
+       ]},
+      {"en": "Supply will begin on January 1, 2027, and reach the full amount by 2029, although the price has not been made public.", "zh": "供电将于 2027 年 1 月 1 日开始，到 2029 年达到全部电量，不过价格尚未公开。",
+       "phrases": [
+         {"text": "supply", "pos": "n.", "meaning": "供应"},
+         {"text": "full amount", "pos": "n.", "meaning": "全部数量"},
+         {"text": "although", "pos": "conj.", "meaning": "虽然，不过"},
+         {"text": "make ... public", "pos": "phr.", "meaning": "公开，公布", "note": "被动形式 be made public"}
+       ]},
+      {"en": "Amazon will also help pay for studies of a possible 960-megawatt expansion at the same site, using small modular reactors designed by X-energy.", "zh": "亚马逊还将出资支持对同一厂址可能扩建 960 兆瓦的研究，扩建将使用 X-energy 公司设计的小型模块化反应堆。",
+       "phrases": [
+         {"text": "help pay for", "pos": "phr.", "meaning": "帮助支付……的费用", "note": "help 后可直接接动词原形"},
+         {"text": "study", "pos": "n.", "meaning": "研究，（可行性）调查"},
+         {"text": "expansion", "pos": "n.", "meaning": "扩建，扩张"},
+         {"text": "site", "pos": "n.", "meaning": "场地，厂址"},
+         {"text": "small modular reactor", "pos": "n.", "meaning": "小型模块化反应堆", "note": "缩写 SMR"}
+       ]},
+      {"en": "Deals like this show how much steady power tech companies now need for their data centers.", "zh": "这类协议说明，科技公司如今的数据中心需要多么大量的稳定电力。",
+       "phrases": [
+         {"text": "deal", "pos": "n.", "meaning": "协议，交易"},
+         {"text": "steady", "pos": "adj.", "meaning": "稳定的，持续的"},
+         {"text": "tech company", "pos": "n.", "meaning": "科技公司"},
+         {"text": "data center", "pos": "n.", "meaning": "数据中心", "note": "美式拼写 center，英式 centre"}
+       ]}
+    ]},
+    {"sentences": [
+      {"en": "What to watch next: on Wednesday, the US will publish November's PCE inflation data and its final estimate of third-quarter growth.", "zh": "接下来值得关注的是：周三，美国将公布 11 月的 PCE 通胀数据以及第三季度经济增长的最终估算值。",
+       "phrases": [
+         {"text": "what to watch", "pos": "phr.", "meaning": "值得关注的事"},
+         {"text": "publish", "pos": "v.", "meaning": "公布，发布"},
+         {"text": "inflation data", "pos": "n.", "meaning": "通胀数据", "note": "PCE 即个人消费支出价格指数"},
+         {"text": "final estimate", "pos": "n.", "meaning": "最终估算值"}
+       ]},
+      {"en": "Investors will also wait to see whether Trump signs the chip package.", "zh": "投资者也在等待特朗普是否签署这一芯片法案。",
+       "phrases": [
+         {"text": "wait to see", "pos": "phr.", "meaning": "等着看，观望"},
+         {"text": "whether", "pos": "conj.", "meaning": "是否", "note": "这里不用 will，从句用一般现在时"}
+       ]},
+      {"en": "US stock markets will close early on Thursday and stay shut on Friday for Christmas.", "zh": "美国股市周四将提前收盘，周五因圣诞节休市。",
+       "phrases": [
+         {"text": "close early", "pos": "phr.", "meaning": "提前收盘"},
+         {"text": "stay shut", "pos": "phr.", "meaning": "保持关闭，休市", "note": "stay + 形容词表示保持某种状态"}
+       ]}
+    ]}
+  ],
+  "vocabulary": [
+    {"word": "approve", "ipa": "/əˈpruːv/", "pos": "v.", "meaning": "批准，通过", "collocation": "approve a plan; approve of sth.", "example": "The school board approved the new timetable."},
+    {"word": "require", "ipa": "/rɪˈkwaɪər/", "pos": "v.", "meaning": "要求，需要", "collocation": "require sb. to do; be required by law", "example": "All visitors are required to show an ID card."},
+    {"word": "penalty", "ipa": "/ˈpenəlti/", "pos": "n.", "meaning": "处罚，罚款", "collocation": "raise penalties; a heavy penalty", "example": "There is a penalty for returning library books late."},
+    {"word": "ally", "ipa": "/ˈælaɪ/", "pos": "n.", "meaning": "盟友，盟国", "collocation": "a close ally; allies and partners", "example": "The two countries have been allies for decades."},
+    {"word": "resolute", "ipa": "/ˈrezəluːt/", "pos": "adj.", "meaning": "坚决的，坚定的", "collocation": "resolute action; remain resolute", "example": "She was resolute in her decision to study abroad."},
+    {"word": "replace", "ipa": "/rɪˈpleɪs/", "pos": "v.", "meaning": "取代，替换", "collocation": "replace A with B; be replaced by", "example": "The old bridge will be replaced by a new one next year."},
+    {"word": "sharply", "ipa": "/ˈʃɑːrpli/", "pos": "adv.", "meaning": "急剧地，大幅地", "collocation": "rise sharply; fall sharply", "example": "Prices rose sharply after the storm."},
+    {"word": "profit", "ipa": "/ˈprɑːfɪt/", "pos": "n.", "meaning": "利润，收益", "collocation": "take profits; make a profit", "example": "The small shop made a profit in its first year."},
+    {"word": "in a row", "ipa": "/ɪn ə roʊ/", "pos": "phr.", "meaning": "连续地", "collocation": "three days in a row; win in a row", "example": "It has rained five days in a row."},
+    {"word": "electricity", "ipa": "/ɪˌlekˈtrɪsəti/", "pos": "n.", "meaning": "电，电力", "collocation": "generate electricity; electricity bill", "example": "The storm cut off electricity to the whole town."},
+    {"word": "expansion", "ipa": "/ɪkˈspænʃn/", "pos": "n.", "meaning": "扩建，扩张", "collocation": "rapid expansion; business expansion", "example": "The airport's expansion will take five years."},
+    {"word": "site", "ipa": "/saɪt/", "pos": "n.", "meaning": "场地，地点", "collocation": "building site; on site", "example": "Workers must wear helmets on the building site."},
+    {"word": "steady", "ipa": "/ˈstedi/", "pos": "adj.", "meaning": "稳定的，持续的", "collocation": "a steady income; steady growth", "example": "He wants a job with a steady income."},
+    {"word": "estimate", "ipa": "/ˈestɪmət/", "pos": "n.", "meaning": "估算，估计", "collocation": "a rough estimate; final estimate", "example": "The builder gave us an estimate for the repairs."}
+  ],
+  "quiz": [
+    {"question": "What was the result of the House vote on the chip export package?", "options": ["It failed by a few votes.", "It passed 331 to 0.", "It was delayed until next year.", "It passed only after the Senate rejected it."], "answer": 1, "explanation": "文中说众议院以 331 票对 0 票通过了参议院周日已批准的方案。"},
+    {"question": "What would the Chip Security Act require?", "options": ["Location-tracking technology in advanced AI chips.", "A ban on all chip sales to Japan.", "Lower penalties for breaking export rules.", "Nvidia to build new factories in the US."], "answer": 0, "explanation": "文中说《芯片安全法》要求先进 AI 芯片内置位置追踪技术，防止被转运到受封锁的国家。"},
+    {"question": "Why did Anthropic's shares fall on Monday?", "options": ["The company reported a large loss.", "It was removed from the Nasdaq-100.", "Many traders sold to take their profits after a sharp rise.", "The House passed a bill against the company."], "answer": 2, "explanation": "文中说股价此前因预期指数基金买入而大涨，周一许多交易员卖出获利了结，导致下跌。"},
+    {"question": "Which statement about the Amazon–Vistra deal is true?", "options": ["Supply will start in 2029.", "The price has been made public.", "It lasts for 20 years.", "It covers a new plant that is already built."], "answer": 2, "explanation": "协议期限为 20 年；供电 2027 年开始、2029 年达到全部电量，价格未公开，960 兆瓦的扩建还只是在研究阶段。"},
+    {"question": "What will happen on Wednesday?", "options": ["US stock markets will close early.", "The US will publish PCE inflation data and its final estimate of third-quarter growth.", "Trump will sign the chip package.", "Anthropic will leave the Nasdaq-100."], "answer": 1, "explanation": "最后一段说周三将公布 11 月 PCE 通胀数据和第三季度经济增长最终估算值；提前收盘是在周四，特朗普是否签署尚不确定。"}
+  ],
+  "sources": [
+    {"title": "ABC News: House unanimously passes chip export control package after Nvidia chip-smuggling hearings", "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252", "date": "2026-12-21"},
+    {"title": "NBC News: House passes AI chip export restrictions, sending bill to Trump's desk", "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847", "date": "2026-12-21"},
+    {"title": "The Hill: House passes chip export bills, sending to Trump's desk", "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/", "date": "2026-12-21"},
+    {"title": "Roll Call: Chips export package cleared for Trump's signature", "url": "http://www.rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature", "date": "2026-12-21"},
+    {"title": "BNN Bloomberg / Reuters: Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test", "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/", "date": "2026-12-21"},
+    {"title": "Yahoo Finance: Anthropic stock sinks 4% on its first day in the Nasdaq-100", "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html", "date": "2026-12-21"},
+    {"title": "CEO Economy: S&P 500 climbs 0.66% to 7,349.16, extends four-session winning streak", "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21", "date": "2026-12-21"},
+    {"title": "Eurasia Business News: Stock market today, December 21, 2026", "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/", "date": "2026-12-22"},
+    {"title": "Quartz: Amazon, Vistra sign Pennsylvania nuclear deal to study new reactors", "url": "https://qz.com/amazon-vistra-pennsylvania-nuclear-deal-study-reactors-122126", "date": "2026-12-21"},
+    {"title": "GuruFocus: Vistra (VST) Signs 20-Year Deal to Supply Amazon 1,872 MW Nuclear", "url": "https://www.gurufocus.com/news/9265593/vistra-vst-signs-20year-deal-to-supply-amazon-1872-mw-nuclear", "date": "2026-12-21"},
+    {"title": "The Energy Mag: Amazon Signs 20-Year Nuclear Deal With Vistra, Backs 960 MW Expansion", "url": "https://www.theenergymag.com/news/market-news/vistra-20-year-amazon-deal-nuclear-beaver-valley", "date": "2026-12-21"},
+    {"title": "HK MoneyClub: The Week Ahead: Final US Q3 GDP and November PCE Due on Same Day, US Stocks Early Close for Christmas Week", "url": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/", "date": "2026-12-20"},
+    {"title": "FX Empire: The Week Ahead: PCE Inflation Test Follows Stock Market Rebound", "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770", "date": "2026-12-20"}
+  ]
+}

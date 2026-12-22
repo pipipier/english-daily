@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-21T09:18:53",
+  "updated": "2026-12-22T09:17:14",
   "lessons": [
+    {
+      "id": "2026-12-22-news",
+      "date": "2026-12-22",
+      "level": "B2",
+      "topic": "News brief",
+      "category": "news",
+      "title": {
+        "en": "Chip Export Curbs Head to Trump as Anthropic Slips in Its Nasdaq-100 Debut",
+        "zh": "芯片出口管制法案送交特朗普，Anthropic 首日进入纳斯达克 100 指数即下跌"
+      },
+      "summary_en": "The US House unanimously passed a package of AI chip export controls and sent it to President Trump, Anthropic's shares fell on their first day in the Nasdaq-100, and Amazon signed a 20-year deal to buy nuclear power from Vistra.",
+      "word_count": 338,
+      "reading_minutes": 2,
+      "duration": 165.764
+    },
     {
       "id": "2026-12-21-news",
       "date": "2026-12-21",
