@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-22T09:17:14",
+  "updated": "2026-12-23T09:17:42",
   "lessons": [
+    {
+      "id": "2026-12-23-news",
+      "date": "2026-12-23",
+      "level": "B2",
+      "topic": "News brief",
+      "category": "news",
+      "title": {
+        "en": "Chip Stocks Slide as Trump Hesitates Over the Export Bill and Nvidia's Rating Is Cut",
+        "zh": "特朗普对芯片出口法案态度未定，英伟达遭降级，芯片股下跌"
+      },
+      "summary_en": "Chip stocks fell after Congress passed new export controls that President Trump has not promised to sign, and S&P lowered Nvidia's credit rating. US consumer confidence also dropped sharply, while attacks on tankers pushed oil prices higher.",
+      "word_count": 338,
+      "reading_minutes": 2,
+      "duration": 162.431
+    },
     {
       "id": "2026-12-22-news",
       "date": "2026-12-22",

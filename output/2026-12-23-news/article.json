@@ -1,0 +1,919 @@
+{
+  "id": "2026-12-23-news",
+  "date": "2026-12-23",
+  "level": "B2",
+  "topic": "News brief",
+  "category": "news",
+  "title": {
+    "en": "Chip Stocks Slide as Trump Hesitates Over the Export Bill and Nvidia's Rating Is Cut",
+    "zh": "特朗普对芯片出口法案态度未定，英伟达遭降级，芯片股下跌"
+  },
+  "summary_en": "Chip stocks fell after Congress passed new export controls that President Trump has not promised to sign, and S&P lowered Nvidia's credit rating. US consumer confidence also dropped sharply, while attacks on tankers pushed oil prices higher.",
+  "word_count": 338,
+  "reading_minutes": 2,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 162.431,
+    "title": {
+      "start": 0.0,
+      "end": 5.803
+    }
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "A new US bill on AI chip exports shook markets and allies on Tuesday, even though it is not yet law.",
+          "zh": "周二，美国一项关于 AI 芯片出口的新法案震动了市场和盟友，尽管它还没有成为法律。",
+          "phrases": [
+            {
+              "text": "bill",
+              "pos": "n.",
+              "meaning": "法案",
+              "note": "这里不是“账单”；签署生效后才称为 law"
+            },
+            {
+              "text": "shake",
+              "pos": "v.",
+              "meaning": "震动，使不安",
+              "note": "过去式 shook，过去分词 shaken"
+            },
+            {
+              "text": "ally",
+              "pos": "n.",
+              "meaning": "盟友，盟国",
+              "note": "复数 allies"
+            },
+            {
+              "text": "even though",
+              "pos": "conj.",
+              "meaning": "尽管，虽然",
+              "note": "语气比 although 强"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 7.003,
+            "end": 14.256
+          }
+        },
+        {
+          "en": "At the same time, Nvidia lost part of its high credit rating, and Americans became more worried about the economy.",
+          "zh": "与此同时，英伟达的高信用评级被下调，美国民众对经济也更加担忧。",
+          "phrases": [
+            {
+              "text": "at the same time",
+              "pos": "phr.",
+              "meaning": "与此同时"
+            },
+            {
+              "text": "credit rating",
+              "pos": "n.",
+              "meaning": "信用评级",
+              "note": "衡量借款人偿还债务能力的等级"
+            },
+            {
+              "text": "worried about",
+              "pos": "phr.",
+              "meaning": "对……感到担忧"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 14.706,
+            "end": 22.237
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Asked whether he would sign the export controls that Congress passed unanimously, President Trump said only, \"We'll see.\"",
+          "zh": "当被问及是否会签署国会一致通过的出口管制法案时，特朗普总统只说了一句：“到时候看吧。”",
+          "phrases": [
+            {
+              "text": "asked whether",
+              "pos": "phr.",
+              "meaning": "当被问及是否……",
+              "note": "过去分词短语作状语，相当于 When he was asked whether"
+            },
+            {
+              "text": "sign",
+              "pos": "v.",
+              "meaning": "签署"
+            },
+            {
+              "text": "export control",
+              "pos": "n.",
+              "meaning": "出口管制"
+            },
+            {
+              "text": "unanimously",
+              "pos": "adv.",
+              "meaning": "全体一致地",
+              "note": "发音 /juˈnænɪməsli/"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 23.337,
+            "end": 30.569
+          }
+        },
+        {
+          "en": "He has also warned that the bill could hurt the share prices of chip companies.",
+          "zh": "他还警告说，该法案可能会打击芯片公司的股价。",
+          "phrases": [
+            {
+              "text": "warn",
+              "pos": "v.",
+              "meaning": "警告，提醒"
+            },
+            {
+              "text": "hurt",
+              "pos": "v.",
+              "meaning": "损害，打击",
+              "note": "过去式、过去分词同形"
+            },
+            {
+              "text": "share price",
+              "pos": "n.",
+              "meaning": "股价"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 31.019,
+            "end": 35.499
+          }
+        },
+        {
+          "en": "China promised to take countermeasures if Washington goes ahead, without saying what they would be.",
+          "zh": "中国承诺，如果华盛顿一意推进，将采取反制措施，但没有说明具体内容。",
+          "phrases": [
+            {
+              "text": "take countermeasures",
+              "pos": "phr.",
+              "meaning": "采取反制措施",
+              "note": "counter- 表示“反、对抗”"
+            },
+            {
+              "text": "Washington",
+              "pos": "n.",
+              "meaning": "华盛顿，这里代指美国政府"
+            },
+            {
+              "text": "go ahead",
+              "pos": "phr.",
+              "meaning": "着手进行，推进"
+            },
+            {
+              "text": "without saying",
+              "pos": "phr.",
+              "meaning": "没有说明",
+              "note": "without + 动名词"
+            }
+          ],
+          "id": "p2s3",
+          "audio": {
+            "start": 35.949,
+            "end": 41.879
+          }
+        },
+        {
+          "en": "The European Union expressed regret, because the rules would limit what the Dutch company ASML can sell and repair in China.",
+          "zh": "欧盟对此表示遗憾，因为这些规定将限制荷兰公司阿斯麦（ASML）在中国销售和维修的设备范围。",
+          "phrases": [
+            {
+              "text": "express regret",
+              "pos": "phr.",
+              "meaning": "表示遗憾"
+            },
+            {
+              "text": "limit",
+              "pos": "v.",
+              "meaning": "限制"
+            },
+            {
+              "text": "Dutch",
+              "pos": "adj.",
+              "meaning": "荷兰的",
+              "note": "国名是 the Netherlands"
+            },
+            {
+              "text": "repair",
+              "pos": "v.",
+              "meaning": "维修，修理"
+            }
+          ],
+          "id": "p2s4",
+          "audio": {
+            "start": 42.329,
+            "end": 50.18
+          }
+        },
+        {
+          "en": "A key index of US chip stocks fell 4.57%, while the S&P 500 slipped 0.42% and ended its four-day winning run.",
+          "zh": "美国一项重要的芯片股指数下跌 4.57%，标普 500 指数则小幅下跌 0.42%，结束了连续四天的上涨。",
+          "phrases": [
+            {
+              "text": "index",
+              "pos": "n.",
+              "meaning": "指数",
+              "note": "这里指费城半导体指数"
+            },
+            {
+              "text": "slip",
+              "pos": "v.",
+              "meaning": "小幅下跌",
+              "note": "本义是“滑倒”，过去式 slipped"
+            },
+            {
+              "text": "winning run",
+              "pos": "n.",
+              "meaning": "连胜，连续上涨",
+              "note": "也可说 winning streak"
+            }
+          ],
+          "id": "p2s5",
+          "audio": {
+            "start": 50.63,
+            "end": 61.958
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Nvidia had its own problem: S&P Global Ratings lowered its long-term credit rating by one step, from AA to AA-.",
+          "zh": "英伟达还有自己的麻烦：标普全球评级将其长期信用评级下调一级，从 AA 降至 AA-。",
+          "phrases": [
+            {
+              "text": "lower",
+              "pos": "v.",
+              "meaning": "降低，下调",
+              "note": "这里是动词，不是 low 的比较级"
+            },
+            {
+              "text": "long-term",
+              "pos": "adj.",
+              "meaning": "长期的"
+            },
+            {
+              "text": "by one step",
+              "pos": "phr.",
+              "meaning": "一级，一个等级",
+              "note": "by 表示变化的幅度"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 63.058,
+            "end": 71.826
+          }
+        },
+        {
+          "en": "The agency said the business remained strong, but it pointed to possible export violations, ongoing investigations and weak oversight of executives.",
+          "zh": "该机构表示，公司业务依然强劲，但指出了可能存在的出口违规、正在进行的调查以及对高管监督不力等问题。",
+          "phrases": [
+            {
+              "text": "agency",
+              "pos": "n.",
+              "meaning": "机构",
+              "note": "这里指评级机构 ratings agency"
+            },
+            {
+              "text": "point to",
+              "pos": "phr.",
+              "meaning": "指出，提到（原因或证据）"
+            },
+            {
+              "text": "violation",
+              "pos": "n.",
+              "meaning": "违反，违规行为",
+              "note": "动词 violate"
+            },
+            {
+              "text": "ongoing",
+              "pos": "adj.",
+              "meaning": "正在进行的"
+            },
+            {
+              "text": "oversight",
+              "pos": "n.",
+              "meaning": "监督",
+              "note": "另一个意思是“疏忽”，这里取“监督”"
+            },
+            {
+              "text": "executive",
+              "pos": "n.",
+              "meaning": "高管",
+              "note": "发音 /ɪɡˈzekjətɪv/"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 72.276,
+            "end": 82.473
+          }
+        },
+        {
+          "en": "AA- is still a high rating, but a lower one can make borrowing more expensive.",
+          "zh": "AA- 仍然是较高的评级，但评级下降可能会使借款成本上升。",
+          "phrases": [
+            {
+              "text": "rating",
+              "pos": "n.",
+              "meaning": "评级，等级"
+            },
+            {
+              "text": "borrowing",
+              "pos": "n.",
+              "meaning": "借款，融资",
+              "note": "动名词作 make 的宾语"
+            },
+            {
+              "text": "make ... more expensive",
+              "pos": "phr.",
+              "meaning": "使……更昂贵",
+              "note": "make + 宾语 + 形容词"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 82.923,
+            "end": 87.723
+          }
+        },
+        {
+          "en": "Nvidia's shares closed 4.6% lower.",
+          "zh": "英伟达股价收盘下跌 4.6%。",
+          "phrases": [
+            {
+              "text": "shares",
+              "pos": "n.",
+              "meaning": "股票，股份"
+            },
+            {
+              "text": "close lower",
+              "pos": "phr.",
+              "meaning": "收盘走低",
+              "note": "反义 close higher"
+            }
+          ],
+          "id": "p3s4",
+          "audio": {
+            "start": 88.173,
+            "end": 91.203
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "sentences": [
+        {
+          "en": "American shoppers are also feeling less cheerful.",
+          "zh": "美国消费者的心情也不那么乐观了。",
+          "phrases": [
+            {
+              "text": "shopper",
+              "pos": "n.",
+              "meaning": "购物者，消费者"
+            },
+            {
+              "text": "cheerful",
+              "pos": "adj.",
+              "meaning": "愉快的，乐观的"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 92.303,
+            "end": 95.289
+          }
+        },
+        {
+          "en": "The Conference Board's consumer confidence index dropped 10.2 points to 92.2 in December, wiping out most of November's gain.",
+          "zh": "美国经济咨商局的消费者信心指数 12 月下降 10.2 点，至 92.2，抹去了 11 月的大部分涨幅。",
+          "phrases": [
+            {
+              "text": "consumer confidence",
+              "pos": "n.",
+              "meaning": "消费者信心"
+            },
+            {
+              "text": "drop",
+              "pos": "v.",
+              "meaning": "下降",
+              "note": "过去式 dropped，双写 p"
+            },
+            {
+              "text": "wipe out",
+              "pos": "phr.",
+              "meaning": "抹去，彻底消除"
+            },
+            {
+              "text": "gain",
+              "pos": "n.",
+              "meaning": "上涨，涨幅"
+            }
+          ],
+          "id": "p4s2",
+          "audio": {
+            "start": 95.739,
+            "end": 105.062
+          }
+        },
+        {
+          "en": "The research group said that falling stock markets, the possibility of higher interest rates, lasting inflation and a weaker job market had probably all played a part.",
+          "zh": "这家研究机构表示，股市下跌、利率可能上升、持续的通胀以及就业市场走弱，可能都起了作用。",
+          "phrases": [
+            {
+              "text": "interest rate",
+              "pos": "n.",
+              "meaning": "利率",
+              "note": "interest 这里是“利息”，不是“兴趣”"
+            },
+            {
+              "text": "lasting",
+              "pos": "adj.",
+              "meaning": "持久的，持续的"
+            },
+            {
+              "text": "inflation",
+              "pos": "n.",
+              "meaning": "通货膨胀"
+            },
+            {
+              "text": "job market",
+              "pos": "n.",
+              "meaning": "就业市场"
+            },
+            {
+              "text": "play a part",
+              "pos": "phr.",
+              "meaning": "起作用，是原因之一",
+              "note": "同 play a role"
+            }
+          ],
+          "id": "p4s3",
+          "audio": {
+            "start": 105.512,
+            "end": 116.179
+          }
+        },
+        {
+          "en": "This matters because consumer spending drives much of the US economy.",
+          "zh": "这一点很重要，因为消费支出在很大程度上推动着美国经济。",
+          "phrases": [
+            {
+              "text": "matter",
+              "pos": "v.",
+              "meaning": "要紧，有重要影响",
+              "note": "这里是动词"
+            },
+            {
+              "text": "consumer spending",
+              "pos": "n.",
+              "meaning": "消费支出"
+            },
+            {
+              "text": "drive",
+              "pos": "v.",
+              "meaning": "推动，驱动",
+              "note": "这里不是“开车”"
+            }
+          ],
+          "id": "p4s4",
+          "audio": {
+            "start": 116.629,
+            "end": 121.301
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Oil added to the pressure.",
+          "zh": "油价又增添了一重压力。",
+          "phrases": [
+            {
+              "text": "add to",
+              "pos": "phr.",
+              "meaning": "增加，加重"
+            },
+            {
+              "text": "pressure",
+              "pos": "n.",
+              "meaning": "压力"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 122.401,
+            "end": 124.001
+          }
+        },
+        {
+          "en": "Brent crude rose about 3.6% to $93.90 a barrel as attacks on tankers in the Middle East spread beyond the Strait of Hormuz.",
+          "zh": "随着中东油轮遇袭事件蔓延到霍尔木兹海峡以外，布伦特原油上涨约 3.6%，至每桶 93.90 美元。",
+          "phrases": [
+            {
+              "text": "Brent crude",
+              "pos": "n.",
+              "meaning": "布伦特原油",
+              "note": "国际油价的主要基准之一"
+            },
+            {
+              "text": "barrel",
+              "pos": "n.",
+              "meaning": "桶（石油计量单位）"
+            },
+            {
+              "text": "tanker",
+              "pos": "n.",
+              "meaning": "油轮"
+            },
+            {
+              "text": "spread beyond",
+              "pos": "phr.",
+              "meaning": "蔓延到……以外",
+              "note": "spread 过去式同形"
+            },
+            {
+              "text": "strait",
+              "pos": "n.",
+              "meaning": "海峡",
+              "note": "与 straight 同音"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 124.451,
+            "end": 135.416
+          }
+        },
+        {
+          "en": "The price has climbed roughly 13% in five trading days, in a quiet market before the holidays.",
+          "zh": "在节前清淡的市场中，油价在五个交易日内上涨了约 13%。",
+          "phrases": [
+            {
+              "text": "climb",
+              "pos": "v.",
+              "meaning": "攀升，上涨",
+              "note": "字母 b 不发音"
+            },
+            {
+              "text": "roughly",
+              "pos": "adv.",
+              "meaning": "大约"
+            },
+            {
+              "text": "trading day",
+              "pos": "n.",
+              "meaning": "交易日"
+            },
+            {
+              "text": "quiet",
+              "pos": "adj.",
+              "meaning": "清淡的，交易不活跃的",
+              "note": "形容市场时指成交量小"
+            }
+          ],
+          "id": "p5s3",
+          "audio": {
+            "start": 135.866,
+            "end": 142.351
+          }
+        }
+      ],
+      "id": "p5"
+    },
+    {
+      "sentences": [
+        {
+          "en": "What to watch next: later on Wednesday, the US will publish November's PCE inflation figures and its final estimate of third-quarter growth.",
+          "zh": "接下来值得关注的是：周三晚些时候，美国将公布 11 月 PCE 通胀数据和第三季度经济增长的最终估算值。",
+          "phrases": [
+            {
+              "text": "publish",
+              "pos": "v.",
+              "meaning": "公布，发布"
+            },
+            {
+              "text": "figures",
+              "pos": "n.",
+              "meaning": "数据，数字",
+              "note": "这里不是“人物、身材”"
+            },
+            {
+              "text": "estimate",
+              "pos": "n.",
+              "meaning": "估算值",
+              "note": "名词发音 /ˈestɪmət/，动词 /ˈestɪmeɪt/"
+            },
+            {
+              "text": "third-quarter",
+              "pos": "adj.",
+              "meaning": "第三季度的"
+            }
+          ],
+          "id": "p6s1",
+          "audio": {
+            "start": 143.451,
+            "end": 153.307
+          }
+        },
+        {
+          "en": "Trump's decision on the chip bill could come at any time, and the US-China trade truce is due to end on January 10.",
+          "zh": "特朗普随时可能就芯片法案作出决定，而中美贸易休战将于 1 月 10 日到期。",
+          "phrases": [
+            {
+              "text": "at any time",
+              "pos": "phr.",
+              "meaning": "随时"
+            },
+            {
+              "text": "truce",
+              "pos": "n.",
+              "meaning": "休战，停战协议",
+              "note": "trade truce 指贸易休战"
+            },
+            {
+              "text": "be due to",
+              "pos": "phr.",
+              "meaning": "预定，按计划将要",
+              "note": "后接动词原形；不同于 due to + 名词“由于”"
+            }
+          ],
+          "id": "p6s2",
+          "audio": {
+            "start": 153.757,
+            "end": 161.331
+          }
+        }
+      ],
+      "id": "p6"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "unanimously",
+      "ipa": "/juˈnænɪməsli/",
+      "pos": "adv.",
+      "meaning": "全体一致地",
+      "collocation": "vote unanimously; unanimously agree",
+      "example": "The class unanimously chose the beach for its summer trip."
+    },
+    {
+      "word": "countermeasure",
+      "ipa": "/ˈkaʊntərmeʒər/",
+      "pos": "n.",
+      "meaning": "反制措施，对策",
+      "collocation": "take countermeasures; an effective countermeasure",
+      "example": "The bank introduced new countermeasures against online fraud."
+    },
+    {
+      "word": "regret",
+      "ipa": "/rɪˈɡret/",
+      "pos": "n.",
+      "meaning": "遗憾，懊悔",
+      "collocation": "express regret; have no regrets",
+      "example": "The airline expressed regret for the long delay."
+    },
+    {
+      "word": "slip",
+      "ipa": "/slɪp/",
+      "pos": "v.",
+      "meaning": "小幅下跌；滑倒",
+      "collocation": "slip to second place; slip by 1%",
+      "example": "Sales slipped a little during the rainy season."
+    },
+    {
+      "word": "credit rating",
+      "ipa": "/ˈkredɪt ˌreɪtɪŋ/",
+      "pos": "n.",
+      "meaning": "信用评级",
+      "collocation": "a high credit rating; cut a credit rating",
+      "example": "Paying your bills on time helps you keep a good credit rating."
+    },
+    {
+      "word": "violation",
+      "ipa": "/ˌvaɪəˈleɪʃn/",
+      "pos": "n.",
+      "meaning": "违反，违规行为",
+      "collocation": "a violation of the rules; a traffic violation",
+      "example": "Parking here is a violation of the building's rules."
+    },
+    {
+      "word": "ongoing",
+      "ipa": "/ˈɑːnɡoʊɪŋ/",
+      "pos": "adj.",
+      "meaning": "正在进行的，持续的",
+      "collocation": "an ongoing investigation; ongoing talks",
+      "example": "The road is closed because of ongoing repairs."
+    },
+    {
+      "word": "oversight",
+      "ipa": "/ˈoʊvərsaɪt/",
+      "pos": "n.",
+      "meaning": "监督；疏忽",
+      "collocation": "oversight of; lack of oversight",
+      "example": "The project needs better oversight to stay within its budget."
+    },
+    {
+      "word": "executive",
+      "ipa": "/ɪɡˈzekjətɪv/",
+      "pos": "n.",
+      "meaning": "高管，主管",
+      "collocation": "a senior executive; chief executive",
+      "example": "She became a senior executive at the age of thirty-five."
+    },
+    {
+      "word": "wipe out",
+      "ipa": "/waɪp aʊt/",
+      "pos": "phr.",
+      "meaning": "抹去，彻底消除",
+      "collocation": "wipe out a gain; wipe out savings",
+      "example": "One big repair bill wiped out their holiday savings."
+    },
+    {
+      "word": "confidence",
+      "ipa": "/ˈkɑːnfɪdəns/",
+      "pos": "n.",
+      "meaning": "信心",
+      "collocation": "consumer confidence; lose confidence in",
+      "example": "Good weather gave farmers more confidence about the harvest."
+    },
+    {
+      "word": "pressure",
+      "ipa": "/ˈpreʃər/",
+      "pos": "n.",
+      "meaning": "压力",
+      "collocation": "under pressure; add to the pressure",
+      "example": "He works well even when he is under pressure."
+    },
+    {
+      "word": "roughly",
+      "ipa": "/ˈrʌfli/",
+      "pos": "adv.",
+      "meaning": "大约，大致",
+      "collocation": "roughly half; roughly the same",
+      "example": "The walk to the station takes roughly ten minutes."
+    },
+    {
+      "word": "truce",
+      "ipa": "/truːs/",
+      "pos": "n.",
+      "meaning": "休战，停战协议",
+      "collocation": "call a truce; a trade truce",
+      "example": "The two brothers called a truce and cleaned the room together."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did President Trump say about signing the chip export bill?",
+      "options": [
+        "He promised to sign it this week.",
+        "He said he had already rejected it.",
+        "He did not commit either way.",
+        "He asked the Senate to vote again."
+      ],
+      "answer": 2,
+      "explanation": "文中说特朗普只回答了“We'll see”，没有表明是否会签署。"
+    },
+    {
+      "question": "Why did the European Union express regret over the bill?",
+      "options": [
+        "It would limit ASML's sales and repairs in China.",
+        "It would ban European cars in the US.",
+        "It would lower the EU's credit rating.",
+        "It would raise oil prices in Europe."
+      ],
+      "answer": 0,
+      "explanation": "文中说这些规定将限制荷兰公司 ASML 在中国销售和维修的设备范围，因此欧盟表示遗憾。"
+    },
+    {
+      "question": "Which statement about Nvidia's new credit rating is true?",
+      "options": [
+        "It fell by several steps.",
+        "S&P said the company's business had become weak.",
+        "It rose from AA- to AA.",
+        "It is lower than before but still high."
+      ],
+      "answer": 3,
+      "explanation": "评级从 AA 下调一级至 AA-，仍属较高等级；标普表示公司业务依然强劲。"
+    },
+    {
+      "question": "What happened to US consumer confidence in December?",
+      "options": [
+        "It stayed the same as in November.",
+        "It lost most of the gain made in November.",
+        "It reached a record high.",
+        "It rose because of a stronger job market."
+      ],
+      "answer": 1,
+      "explanation": "指数下降 10.2 点至 92.2，抹去了 11 月的大部分涨幅。"
+    },
+    {
+      "question": "Why did oil prices rise, according to the article?",
+      "options": [
+        "The US stopped producing oil.",
+        "China bought more oil before the holidays.",
+        "Attacks on tankers in the Middle East spread to a wider area.",
+        "The trade truce between the US and China ended."
+      ],
+      "answer": 2,
+      "explanation": "文中说中东油轮遇袭事件蔓延到霍尔木兹海峡以外，推动布伦特原油上涨约 3.6%。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CNBC: Trump leaves open whether he'll sign AI chip export control bill",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "ABC News: 'We'll see': Trump noncommittal on signing chip export control bill that Congress passed unanimously",
+      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "ABC News / AP: European Union pushes back on new US chip restrictions in latest trade dispute",
+      "url": "https://abcnews.com/International/wireStory/european-union-netherlands-push-back-new-us-chip-139114632",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "The Deep Dive: China Threatens Countermeasures as Congress Sends AI Chip Export Bill to Trump",
+      "url": "https://thedeepdive.ca/china-threatens-countermeasures-as-congress-sends-ai-chip-export-bill-to-trump/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "StockAnalysis: China threatens countermeasures over US chip export bill as trade truce nears January 10 expiry",
+      "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "CEO Economy: S&P 500 falls 0.42% to 7,318.07 as semiconductor index drops 4.57%",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "The Motley Fool: Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "CNBC: Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "The National: S&P cuts Nvidia's credit rating after Jensen Huang's message to workers",
+      "url": "https://www.thenationalnews.com/future/technology/2026/12/22/nvidia-sp-credit-rating-report-aa-/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "The Conference Board / PR Newswire: US Consumer Confidence Retreated in December",
+      "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "StockAnalysis: Conference Board consumer confidence index falls from 102.4 to 92.2 in December",
+      "url": "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "Rigzone: Oil Surges as Tanker Attacks Intensify",
+      "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "The Circuitry: Brent settles at $93.90 and WTI at $84.34 as tanker attacks widen",
+      "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b",
+      "date": "2026-12-22"
+    },
+    {
+      "title": "FX Empire: The Week Ahead: PCE Inflation Test Follows Stock Market Rebound",
+      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-pce-inflation-test-follows-stock-market-rebound-1653770",
+      "date": "2026-12-20"
+    },
+    {
+      "title": "HK MoneyClub: The Week Ahead: Final US Q3 GDP and November PCE Due on Same Day, US Stocks Early Close for Christmas Week",
+      "url": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/",
+      "date": "2026-12-20"
+    }
+  ]
+}
