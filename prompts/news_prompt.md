@@ -13,7 +13,10 @@
 
 ## 2. 写文章
 
-- 英文，CEFR B2 水平，300–420 词，4–6 段。
+- 英文，CEFR B1 水平，260–350 词，4–6 段。
+- B1 的写法：句子短而清楚，大多不超过 18 个词，一句只讲一件事；用常见词、常见短语动词和简单连接词（because、so、but、although）；少用长从句、抽象名词和被动语态。
+- 绕不开的专业词（如 inflation、regulator）可以用，但第一次出现时用简单英文顺带解释一下。数字只留最关键的。
+- 2026-12-23 及以前的新闻是 B2，只能参考它们的 JSON 结构，不要模仿语言难度。
 - 标题要说清楚今天最重要的事，不要用「Today's News」这类空泛标题。
 - 第一段用一两句话概括今天最值得关注的是什么；中间每段讲一件事：发生了什么、为什么重要；最后一段写「接下来要关注什么」，比如即将公布的数据或决定。
 - 用自己的话概括和改写，不要照搬或逐句改写原报道，也不要引用超过一句的原话。
@@ -24,9 +27,9 @@
 
 保存为 `content/<日期>-news.json`（如 `content/2026-12-18-news.json`），结构和其他课程一样（见 `prompts/article_prompt.md` 的「Breakdown requirements」和「Output」），另外：
 
-- `"topic": "News brief"`，`"category": "news"`，`"level": "B2"`。
-- 每一句都要有 `zh`（自然的中文翻译）和 `phrases`（2–8 个重点词句，带 `pos`、`meaning`，必要时加 `note`）。
-- `vocabulary` 10–14 个，`quiz` 5 道题，`summary_en` 一两句英文概括。
+- `"topic": "News brief"`，`"category": "news"`，`"level": "B1"`。
+- 每一句都要有 `zh`（自然的中文翻译）和 `phrases`（2–8 个 B1 学习者可能不会的重点词句，带 `pos`、`meaning`，必要时加 `note`）。
+- `vocabulary` 10–14 个，`quiz` 5 道题，`summary_en` 一两句英文概括；测验题、例句和概括也用 B1 难度。
 - `sources`：列出用到的每一篇报道，`[{"title": "媒体名: 报道标题", "url": "https://...", "date": "YYYY-MM-DD"}]`。
 
 ## 4. 生成并发布
