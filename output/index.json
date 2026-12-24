@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-23T09:17:42",
+  "updated": "2026-12-24T09:17:27",
   "lessons": [
+    {
+      "id": "2026-12-24-news",
+      "date": "2026-12-24",
+      "level": "B1",
+      "topic": "News brief",
+      "category": "news",
+      "title": {
+        "en": "US and China Extend Their Trade Truce, but a Chip Bill Could Test It",
+        "zh": "中美延长贸易休战，但芯片法案可能带来考验"
+      },
+      "summary_en": "The US and China will keep their trade truce until July 2027, but a chip bill could still cause problems. US inflation is still high, OpenAI's chief wants a new AI agency, and Roblox will pay Texas $75 million.",
+      "word_count": 309,
+      "reading_minutes": 2,
+      "duration": 136.393
+    },
     {
       "id": "2026-12-23-news",
       "date": "2026-12-23",

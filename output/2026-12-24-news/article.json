@@ -1,0 +1,1019 @@
+{
+  "id": "2026-12-24-news",
+  "date": "2026-12-24",
+  "level": "B1",
+  "topic": "News brief",
+  "category": "news",
+  "title": {
+    "en": "US and China Extend Their Trade Truce, but a Chip Bill Could Test It",
+    "zh": "中美延长贸易休战，但芯片法案可能带来考验"
+  },
+  "summary_en": "The US and China will keep their trade truce until July 2027, but a chip bill could still cause problems. US inflation is still high, OpenAI's chief wants a new AI agency, and Roblox will pay Texas $75 million.",
+  "word_count": 309,
+  "reading_minutes": 2,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 136.393,
+    "title": {
+      "start": 0.0,
+      "end": 4.437
+    }
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "The United States and China have agreed to keep their trade truce for six more months.",
+          "zh": "美国和中国同意将贸易休战再延长六个月。",
+          "phrases": [
+            {
+              "text": "agree to",
+              "pos": "phr.",
+              "meaning": "同意（做某事）",
+              "note": "后接动词原形"
+            },
+            {
+              "text": "trade",
+              "pos": "n.",
+              "meaning": "贸易"
+            },
+            {
+              "text": "truce",
+              "pos": "n.",
+              "meaning": "休战，停战协议",
+              "note": "这里指双方暂停加征关税等对抗措施"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 5.637,
+            "end": 10.587
+          }
+        },
+        {
+          "en": "A truce is an agreement to stop fighting for a time.",
+          "zh": "休战是指双方约定在一段时间内停止争斗。",
+          "phrases": [
+            {
+              "text": "agreement",
+              "pos": "n.",
+              "meaning": "协议，约定",
+              "note": "动词是 agree"
+            },
+            {
+              "text": "stop fighting",
+              "pos": "phr.",
+              "meaning": "停止争斗",
+              "note": "stop doing 表示停止正在做的事"
+            },
+            {
+              "text": "for a time",
+              "pos": "phr.",
+              "meaning": "一段时间，暂时"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 11.037,
+            "end": 14.258
+          }
+        },
+        {
+          "en": "However, a new bill on AI chips could still cause trouble between them.",
+          "zh": "不过，一项有关 AI 芯片的新法案仍可能给两国关系带来麻烦。",
+          "phrases": [
+            {
+              "text": "however",
+              "pos": "adv.",
+              "meaning": "然而，不过",
+              "note": "放在句首时后面加逗号"
+            },
+            {
+              "text": "bill",
+              "pos": "n.",
+              "meaning": "法案",
+              "note": "这里不是“账单”；签署生效后才称为 law"
+            },
+            {
+              "text": "chip",
+              "pos": "n.",
+              "meaning": "芯片"
+            },
+            {
+              "text": "cause trouble",
+              "pos": "phr.",
+              "meaning": "引起麻烦"
+            }
+          ],
+          "id": "p1s3",
+          "audio": {
+            "start": 14.708,
+            "end": 18.932
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "sentences": [
+        {
+          "en": "US officials shared the news on Wednesday.",
+          "zh": "美国官员周三公布了这一消息。",
+          "phrases": [
+            {
+              "text": "official",
+              "pos": "n.",
+              "meaning": "官员",
+              "note": "这里是名词，不是形容词“官方的”"
+            },
+            {
+              "text": "share the news",
+              "pos": "phr.",
+              "meaning": "公布消息，告知消息"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 20.032,
+            "end": 22.741
+          }
+        },
+        {
+          "en": "The truce was going to end on January 10, but now it will last until July 10, 2027.",
+          "zh": "休战原定于 1 月 10 日到期，现在将持续到 2027 年 7 月 10 日。",
+          "phrases": [
+            {
+              "text": "was going to",
+              "pos": "phr.",
+              "meaning": "原本将要",
+              "note": "表示过去的计划，后来有了变化"
+            },
+            {
+              "text": "last",
+              "pos": "v.",
+              "meaning": "持续",
+              "note": "这里是动词，不是“最后的”"
+            },
+            {
+              "text": "until",
+              "pos": "prep.",
+              "meaning": "直到……为止"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 23.191,
+            "end": 30.338
+          }
+        },
+        {
+          "en": "It keeps US tariffs, or taxes on imported goods, at a lower level.",
+          "zh": "它使美国的关税（即对进口商品征收的税）保持在较低水平。",
+          "phrases": [
+            {
+              "text": "tariff",
+              "pos": "n.",
+              "meaning": "关税"
+            },
+            {
+              "text": "tax on",
+              "pos": "phr.",
+              "meaning": "对……征收的税"
+            },
+            {
+              "text": "imported goods",
+              "pos": "n.",
+              "meaning": "进口商品",
+              "note": "goods 表示“商品”时总用复数"
+            },
+            {
+              "text": "at a lower level",
+              "pos": "phr.",
+              "meaning": "处于较低水平"
+            }
+          ],
+          "id": "p2s3",
+          "audio": {
+            "start": 30.788,
+            "end": 35.14
+          }
+        },
+        {
+          "en": "China's government did not confirm the deal right away.",
+          "zh": "中国政府没有立即证实这项协议。",
+          "phrases": [
+            {
+              "text": "confirm",
+              "pos": "v.",
+              "meaning": "证实，确认"
+            },
+            {
+              "text": "deal",
+              "pos": "n.",
+              "meaning": "协议，交易"
+            },
+            {
+              "text": "right away",
+              "pos": "phr.",
+              "meaning": "立刻，马上",
+              "note": "相当于 immediately"
+            }
+          ],
+          "id": "p2s4",
+          "audio": {
+            "start": 35.59,
+            "end": 38.769
+          }
+        },
+        {
+          "en": "On the same day, President Trump warned that the chip bill could start a large trade war.",
+          "zh": "同一天，特朗普总统警告说，芯片法案可能引发一场大规模贸易战。",
+          "phrases": [
+            {
+              "text": "on the same day",
+              "pos": "phr.",
+              "meaning": "在同一天"
+            },
+            {
+              "text": "warn",
+              "pos": "v.",
+              "meaning": "警告",
+              "note": "常用 warn that + 句子"
+            },
+            {
+              "text": "trade war",
+              "pos": "n.",
+              "meaning": "贸易战"
+            }
+          ],
+          "id": "p2s5",
+          "audio": {
+            "start": 39.219,
+            "end": 44.317
+          }
+        },
+        {
+          "en": "It would limit sales of advanced AI chips to China, but he has not said if he will sign it.",
+          "zh": "该法案将限制向中国出售先进的 AI 芯片，但他还没有表明是否会签署。",
+          "phrases": [
+            {
+              "text": "limit",
+              "pos": "v.",
+              "meaning": "限制"
+            },
+            {
+              "text": "advanced",
+              "pos": "adj.",
+              "meaning": "先进的"
+            },
+            {
+              "text": "sign",
+              "pos": "v.",
+              "meaning": "签署",
+              "note": "这里不是名词“标志”"
+            },
+            {
+              "text": "if",
+              "pos": "conj.",
+              "meaning": "是否",
+              "note": "这里引导宾语从句，相当于 whether"
+            }
+          ],
+          "id": "p2s6",
+          "audio": {
+            "start": 44.767,
+            "end": 50.314
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "sentences": [
+        {
+          "en": "New data also gave a mixed picture of the US economy.",
+          "zh": "新数据也显示，美国经济喜忧参半。",
+          "phrases": [
+            {
+              "text": "data",
+              "pos": "n.",
+              "meaning": "数据"
+            },
+            {
+              "text": "mixed picture",
+              "pos": "n.",
+              "meaning": "好坏参半的情况",
+              "note": "mixed 指有好有坏"
+            },
+            {
+              "text": "economy",
+              "pos": "n.",
+              "meaning": "经济"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 51.414,
+            "end": 55.318
+          }
+        },
+        {
+          "en": "Inflation, which means rising prices, was 3.8% in November.",
+          "zh": "11 月的通货膨胀率（即物价上涨的幅度）为 3.8%。",
+          "phrases": [
+            {
+              "text": "inflation",
+              "pos": "n.",
+              "meaning": "通货膨胀"
+            },
+            {
+              "text": "mean",
+              "pos": "v.",
+              "meaning": "意思是"
+            },
+            {
+              "text": "rising prices",
+              "pos": "n.",
+              "meaning": "上涨的物价",
+              "note": "rising 是 rise 的现在分词作定语"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 55.768,
+            "end": 61.059
+          }
+        },
+        {
+          "en": "Without food and energy, it was 3.4%, the highest rate since late 2023.",
+          "zh": "不计食品和能源，通胀率为 3.4%，是 2023 年底以来的最高水平。",
+          "phrases": [
+            {
+              "text": "without",
+              "pos": "prep.",
+              "meaning": "不包括，没有"
+            },
+            {
+              "text": "energy",
+              "pos": "n.",
+              "meaning": "能源",
+              "note": "这里指汽油、电力等，不是“精力”"
+            },
+            {
+              "text": "rate",
+              "pos": "n.",
+              "meaning": "比率"
+            },
+            {
+              "text": "since",
+              "pos": "prep.",
+              "meaning": "自……以来"
+            },
+            {
+              "text": "late 2023",
+              "pos": "phr.",
+              "meaning": "2023 年底",
+              "note": "late 表示一段时间的后期"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 61.509,
+            "end": 68.143
+          }
+        },
+        {
+          "en": "Both numbers are far above the 2% goal of the Federal Reserve, the US central bank.",
+          "zh": "这两个数字都远高于美国央行美联储 2% 的目标。",
+          "phrases": [
+            {
+              "text": "both",
+              "pos": "det.",
+              "meaning": "两者都"
+            },
+            {
+              "text": "far above",
+              "pos": "phr.",
+              "meaning": "远高于",
+              "note": "far 用来加强程度"
+            },
+            {
+              "text": "goal",
+              "pos": "n.",
+              "meaning": "目标"
+            },
+            {
+              "text": "Federal Reserve",
+              "pos": "n.",
+              "meaning": "美国联邦储备委员会，美联储",
+              "note": "常简称 the Fed"
+            },
+            {
+              "text": "central bank",
+              "pos": "n.",
+              "meaning": "中央银行"
+            }
+          ],
+          "id": "p3s4",
+          "audio": {
+            "start": 68.593,
+            "end": 74.332
+          }
+        },
+        {
+          "en": "The bank raised interest rates earlier this month to fight inflation.",
+          "zh": "美联储本月早些时候已加息，以对抗通胀。",
+          "phrases": [
+            {
+              "text": "raise",
+              "pos": "v.",
+              "meaning": "提高",
+              "note": "及物动词；rise 是不及物动词"
+            },
+            {
+              "text": "interest rate",
+              "pos": "n.",
+              "meaning": "利率",
+              "note": "这里的 interest 是“利息”"
+            },
+            {
+              "text": "earlier this month",
+              "pos": "phr.",
+              "meaning": "本月早些时候"
+            },
+            {
+              "text": "fight",
+              "pos": "v.",
+              "meaning": "对抗，抑制"
+            }
+          ],
+          "id": "p3s5",
+          "audio": {
+            "start": 74.782,
+            "end": 78.75
+          }
+        },
+        {
+          "en": "But the economy is still growing fast, at a yearly rate of 4.3% from July to September.",
+          "zh": "但经济仍在快速增长，7 月至 9 月折合年增长率为 4.3%。",
+          "phrases": [
+            {
+              "text": "grow",
+              "pos": "v.",
+              "meaning": "增长"
+            },
+            {
+              "text": "yearly rate",
+              "pos": "n.",
+              "meaning": "年率",
+              "note": "把一个季度的增速折算成全年的速度"
+            },
+            {
+              "text": "from ... to ...",
+              "pos": "phr.",
+              "meaning": "从……到……"
+            }
+          ],
+          "id": "p3s6",
+          "audio": {
+            "start": 79.2,
+            "end": 86.091
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "sentences": [
+        {
+          "en": "In the AI world, OpenAI's chief, Sam Altman, asked the US to create a new government agency.",
+          "zh": "在 AI 领域，OpenAI 首席执行官萨姆·奥尔特曼呼吁美国设立一个新的政府机构。",
+          "phrases": [
+            {
+              "text": "chief",
+              "pos": "n.",
+              "meaning": "负责人，首脑",
+              "note": "这里指 CEO（首席执行官）"
+            },
+            {
+              "text": "ask ... to",
+              "pos": "phr.",
+              "meaning": "请求……做某事"
+            },
+            {
+              "text": "create",
+              "pos": "v.",
+              "meaning": "创建，设立"
+            },
+            {
+              "text": "government agency",
+              "pos": "n.",
+              "meaning": "政府机构",
+              "note": "agency 这里不是“代理公司”"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 87.191,
+            "end": 94.615
+          }
+        },
+        {
+          "en": "It would check only the few companies that build the most powerful AI systems.",
+          "zh": "它只会检查少数几家开发最强大 AI 系统的公司。",
+          "phrases": [
+            {
+              "text": "check",
+              "pos": "v.",
+              "meaning": "检查"
+            },
+            {
+              "text": "the few",
+              "pos": "phr.",
+              "meaning": "少数几个"
+            },
+            {
+              "text": "build",
+              "pos": "v.",
+              "meaning": "开发，建造"
+            },
+            {
+              "text": "powerful",
+              "pos": "adj.",
+              "meaning": "强大的"
+            }
+          ],
+          "id": "p4s2",
+          "audio": {
+            "start": 95.065,
+            "end": 99.801
+          }
+        },
+        {
+          "en": "It could also set limits on how smart these systems can become.",
+          "zh": "它还可以为这些系统能变得多聪明设定上限。",
+          "phrases": [
+            {
+              "text": "set limits on",
+              "pos": "phr.",
+              "meaning": "对……设定限制",
+              "note": "这里 limit 是名词"
+            },
+            {
+              "text": "how smart",
+              "pos": "phr.",
+              "meaning": "多么聪明",
+              "note": "how + 形容词引导宾语从句"
+            },
+            {
+              "text": "become",
+              "pos": "v.",
+              "meaning": "变得"
+            }
+          ],
+          "id": "p4s3",
+          "audio": {
+            "start": 100.251,
+            "end": 103.899
+          }
+        },
+        {
+          "en": "This is only an idea for now, not a law.",
+          "zh": "目前这只是一个设想，还不是法律。",
+          "phrases": [
+            {
+              "text": "idea",
+              "pos": "n.",
+              "meaning": "想法，设想"
+            },
+            {
+              "text": "for now",
+              "pos": "phr.",
+              "meaning": "目前，暂时"
+            },
+            {
+              "text": "law",
+              "pos": "n.",
+              "meaning": "法律"
+            }
+          ],
+          "id": "p4s4",
+          "audio": {
+            "start": 104.349,
+            "end": 106.866
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Finally, the gaming platform Roblox agreed to pay Texas $75 million over child safety claims.",
+          "zh": "最后，游戏平台 Roblox 同意就儿童安全方面的指控向得克萨斯州支付 7500 万美元。",
+          "phrases": [
+            {
+              "text": "gaming platform",
+              "pos": "n.",
+              "meaning": "游戏平台"
+            },
+            {
+              "text": "over",
+              "pos": "prep.",
+              "meaning": "因为，关于",
+              "note": "这里不是“超过”"
+            },
+            {
+              "text": "child safety",
+              "pos": "n.",
+              "meaning": "儿童安全"
+            },
+            {
+              "text": "claim",
+              "pos": "n.",
+              "meaning": "指控，声称",
+              "note": "这里是名词，指尚未证实的说法"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 107.966,
+            "end": 115.305
+          }
+        },
+        {
+          "en": "It must check users' ages before they can chat, and give parents more control.",
+          "zh": "它必须先核实用户年龄，才能让他们聊天，并给予家长更多控制权。",
+          "phrases": [
+            {
+              "text": "user",
+              "pos": "n.",
+              "meaning": "用户"
+            },
+            {
+              "text": "chat",
+              "pos": "v.",
+              "meaning": "聊天"
+            },
+            {
+              "text": "control",
+              "pos": "n.",
+              "meaning": "控制（权）"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 115.755,
+            "end": 120.341
+          }
+        },
+        {
+          "en": "Roblox says it did not break any law.",
+          "zh": "Roblox 表示自己没有违反任何法律。",
+          "phrases": [
+            {
+              "text": "break a law",
+              "pos": "phr.",
+              "meaning": "违反法律",
+              "note": "也说 break the law"
+            },
+            {
+              "text": "any",
+              "pos": "det.",
+              "meaning": "任何",
+              "note": "常用于否定句"
+            }
+          ],
+          "id": "p5s3",
+          "audio": {
+            "start": 120.791,
+            "end": 123.159
+          }
+        }
+      ],
+      "id": "p5"
+    },
+    {
+      "sentences": [
+        {
+          "en": "What should we watch next?",
+          "zh": "接下来要关注什么？",
+          "phrases": [
+            {
+              "text": "watch",
+              "pos": "v.",
+              "meaning": "关注，留意"
+            },
+            {
+              "text": "next",
+              "pos": "adv.",
+              "meaning": "接下来"
+            }
+          ],
+          "id": "p6s1",
+          "audio": {
+            "start": 124.259,
+            "end": 125.753
+          }
+        },
+        {
+          "en": "Trump has until January 1 to decide on the chip bill.",
+          "zh": "特朗普必须在 1 月 1 日之前就芯片法案作出决定。",
+          "phrases": [
+            {
+              "text": "have until ... to",
+              "pos": "phr.",
+              "meaning": "最晚要在……之前（做某事）"
+            },
+            {
+              "text": "decide on",
+              "pos": "phr.",
+              "meaning": "就……作出决定"
+            }
+          ],
+          "id": "p6s2",
+          "audio": {
+            "start": 126.203,
+            "end": 129.915
+          }
+        },
+        {
+          "en": "The next US inflation and growth reports will come out on January 28.",
+          "zh": "美国下一次通胀和增长报告将于 1 月 28 日公布。",
+          "phrases": [
+            {
+              "text": "growth",
+              "pos": "n.",
+              "meaning": "增长",
+              "note": "动词是 grow"
+            },
+            {
+              "text": "report",
+              "pos": "n.",
+              "meaning": "报告"
+            },
+            {
+              "text": "come out",
+              "pos": "phr.",
+              "meaning": "公布，发布"
+            }
+          ],
+          "id": "p6s3",
+          "audio": {
+            "start": 130.365,
+            "end": 135.293
+          }
+        }
+      ],
+      "id": "p6"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "truce",
+      "ipa": "/truːs/",
+      "pos": "n.",
+      "meaning": "休战，停战协议",
+      "collocation": "a trade truce; call a truce",
+      "example": "The two brothers called a truce and shared the last piece of cake."
+    },
+    {
+      "word": "bill",
+      "ipa": "/bɪl/",
+      "pos": "n.",
+      "meaning": "法案",
+      "collocation": "pass a bill; sign a bill",
+      "example": "The president will sign the bill next week."
+    },
+    {
+      "word": "tariff",
+      "ipa": "/ˈterɪf/",
+      "pos": "n.",
+      "meaning": "关税",
+      "collocation": "raise tariffs; a tariff on steel",
+      "example": "The new tariff made foreign shoes more expensive."
+    },
+    {
+      "word": "imported",
+      "ipa": "/ɪmˈpɔːrtɪd/",
+      "pos": "adj.",
+      "meaning": "进口的",
+      "collocation": "imported goods; imported food",
+      "example": "This shop sells imported cheese from France."
+    },
+    {
+      "word": "confirm",
+      "ipa": "/kənˈfɜːrm/",
+      "pos": "v.",
+      "meaning": "证实，确认",
+      "collocation": "confirm a deal; confirm the news",
+      "example": "Please call the hotel to confirm your booking."
+    },
+    {
+      "word": "warn",
+      "ipa": "/wɔːrn/",
+      "pos": "v.",
+      "meaning": "警告，提醒",
+      "collocation": "warn that; warn someone about",
+      "example": "My teacher warned that the test would be hard."
+    },
+    {
+      "word": "limit",
+      "ipa": "/ˈlɪmɪt/",
+      "pos": "v./n.",
+      "meaning": "限制；上限",
+      "collocation": "limit sales; set limits on",
+      "example": "Many parents limit screen time for their children."
+    },
+    {
+      "word": "advanced",
+      "ipa": "/ədˈvænst/",
+      "pos": "adj.",
+      "meaning": "先进的，高级的",
+      "collocation": "advanced technology; an advanced course",
+      "example": "This hospital uses very advanced machines."
+    },
+    {
+      "word": "inflation",
+      "ipa": "/ɪnˈfleɪʃn/",
+      "pos": "n.",
+      "meaning": "通货膨胀",
+      "collocation": "high inflation; fight inflation",
+      "example": "Because of inflation, my lunch costs more this year."
+    },
+    {
+      "word": "interest rate",
+      "ipa": "/ˈɪntrəst reɪt/",
+      "pos": "n.",
+      "meaning": "利率",
+      "collocation": "raise interest rates; a low interest rate",
+      "example": "When interest rates go up, home loans cost more."
+    },
+    {
+      "word": "central bank",
+      "ipa": "/ˌsentrəl ˈbæŋk/",
+      "pos": "n.",
+      "meaning": "中央银行",
+      "collocation": "the country's central bank",
+      "example": "The central bank will meet again in spring."
+    },
+    {
+      "word": "agency",
+      "ipa": "/ˈeɪdʒənsi/",
+      "pos": "n.",
+      "meaning": "（政府）机构",
+      "collocation": "a government agency; a federal agency",
+      "example": "This agency checks that our food is safe."
+    },
+    {
+      "word": "powerful",
+      "ipa": "/ˈpaʊərfl/",
+      "pos": "adj.",
+      "meaning": "强大的",
+      "collocation": "a powerful computer; a powerful tool",
+      "example": "You need a powerful computer to play this game."
+    },
+    {
+      "word": "claim",
+      "ipa": "/kleɪm/",
+      "pos": "n.",
+      "meaning": "指控，声称",
+      "collocation": "make a claim; a false claim",
+      "example": "The company said the claims were not true."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How long will the US-China trade truce last now?",
+      "options": [
+        "Until January 1, 2027",
+        "Until January 10, 2027",
+        "Until January 28, 2027",
+        "Until July 10, 2027"
+      ],
+      "answer": 3,
+      "explanation": "文中说休战原定 1 月 10 日到期，现在将持续到 2027 年 7 月 10 日。"
+    },
+    {
+      "question": "What did President Trump say about the chip bill?",
+      "options": [
+        "He has already signed it.",
+        "It could start a large trade war.",
+        "It will help sales to China.",
+        "He will never sign it."
+      ],
+      "answer": 1,
+      "explanation": "文中说特朗普警告芯片法案可能引发大规模贸易战，但没有表明是否会签署。"
+    },
+    {
+      "question": "What do the new numbers show about the US economy?",
+      "options": [
+        "Prices are falling, and growth has stopped.",
+        "Inflation has reached the 2% goal.",
+        "Inflation is high, but growth is fast.",
+        "Growth is slow, but prices are steady."
+      ],
+      "answer": 2,
+      "explanation": "通胀率为 3.8%，远高于 2% 的目标；同时经济折合年增长率为 4.3%，增长很快。"
+    },
+    {
+      "question": "What does Sam Altman want the US to do?",
+      "options": [
+        "Create an agency to check the most powerful AI",
+        "Stop all companies from building AI",
+        "Check every company that uses AI",
+        "Pay OpenAI to build safer systems"
+      ],
+      "answer": 0,
+      "explanation": "奥尔特曼呼吁设立新的政府机构，只检查少数开发最强大 AI 系统的公司。"
+    },
+    {
+      "question": "What must Roblox do under its deal with Texas?",
+      "options": [
+        "Close its platform in Texas",
+        "Stop all users from chatting",
+        "Say that it broke the law",
+        "Check users' ages before they can chat"
+      ],
+      "answer": 3,
+      "explanation": "文中说 Roblox 必须先核实用户年龄才能让他们聊天；它否认自己违法。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance: US, China agree to extend trade truce for another 6 months, Trump says",
+      "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "The Daily Wire: U.S. And China Extend Trade Truce Until July",
+      "url": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Qazinform: U.S. and China extend trade truce amid strong Trump-Xi relations",
+      "url": "https://qazinform.com/news/us-and-china-extend-trade-truce-amid-strong-trump-xi-relations-a3ecab",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "MS NOW: Trump: Tighter AI chip export controls on China will cause 'trade war' or 'worse'",
+      "url": "https://www.ms.now/news/trump-ai-chip-export-law-veto",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Yahoo News / Newsweek: Trump may veto Republican AI chip export bill amid Jensen Huang scandal",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Investing.com / Reuters: Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
+      "url": "https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "StockAnalysis: Trump calls unanimous chip export bill a trade war risk, with veto decision due by January 1",
+      "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "US Bureau of Economic Analysis: Personal Income and Outlays, November 2026",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "US Bureau of Economic Analysis: Gross Domestic Product, 3rd Quarter 2026 (Third Estimate)",
+      "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Yahoo Finance: Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-closes-above-50-000-231032945.html",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Business Standard: 'Models surpass humans': Sam Altman seeks federal agency to regulate AI",
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Unite.AI: Sam Altman Proposes Federal AI Agency With Capability Limits",
+      "url": "https://www.unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Inven Global: Roblox to pay Texas $75 million to settle child safety lawsuit",
+      "url": "https://www.invenglobal.com/articles/30427/roblox-to-pay-texas-75-million-to-settle-child-safety-lawsuit",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "KXXV: Texas reaches $75 million settlement with Roblox requiring sweeping child safety changes",
+      "url": "https://www.kxxv.com/news/local-news/texas-reaches-75-million-settlement-with-roblox-requiring-sweeping-child-safety-changes",
+      "date": "2026-12-23"
+    }
+  ]
+}
