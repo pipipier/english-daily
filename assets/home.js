@@ -1,10 +1,12 @@
-import { loadIndex, lessonUrl, CATEGORIES, categoryOf, inCategory } from './data.js';
+import { loadIndex, loadLesson, lessonUrl, CATEGORIES, categoryOf, inCategory } from './data.js';
 import { el, setContent, showError, showLoading } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { formatTime } from './timeline.js';
+import { createWordPanel } from './wordpanel.js';
 
 const store = createStore(defaultStorage());
 const app = document.getElementById('app');
+const wordPanel = createWordPanel({ store });
 const localToday = () => new Date().toLocaleDateString('sv-SE'); // YYYY-MM-DD（本地时区）
 
 function metaRow(l) {
@@ -51,6 +53,7 @@ async function render() {
   const cat = currentCat();
   const lessons = inCategory(index.lessons ?? [], cat);
   if (!lessons.length) {
+    wordPanel.hide();
     setContent(app, catTabs(cat), el('p', { class: 'muted center empty' }, cat === 'news' ? '还没有新闻' : '还没有文章'), reviewLink());
     return;
   }
@@ -61,6 +64,18 @@ async function render() {
     reviewLink(),
     rest.length ? el('h2', {}, cat === 'news' ? '往期' : '更多文章') : null,
     rest.length ? el('ul', { class: 'lesson-list' }, rest.map(listItem)) : null);
+  showWords(latest.id);
+}
+
+// 右侧放最新一篇的生词；加载失败就不显示，不影响首页
+async function showWords(id) {
+  try {
+    const article = await loadLesson(id);
+    if (document.querySelector('.hero')?.getAttribute('href') === lessonUrl(id)) wordPanel.show(article);
+  } catch (err) {
+    console.error(err);
+    wordPanel.hide();
+  }
 }
 
 // 顶部分类：每日新闻 / 其它文章，记在网址 # 里，返回和刷新都留在同一栏

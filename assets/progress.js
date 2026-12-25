@@ -86,6 +86,17 @@ export function createStore(storage, { now = () => new Date().toISOString(), tod
       return prefs;
     },
 
+    // 单词测试：某一课里已经答对的词 { 词: true }
+    getKnown: (lessonId) => read('drill', isPlainObject, {})[lessonId] ?? {},
+    setKnown(lessonId, word, known) {
+      const all = read('drill', isPlainObject, {});
+      const rec = { ...(all[lessonId] ?? {}) };
+      if (known) rec[word] = true;
+      else delete rec[word];
+      all[lessonId] = rec;
+      write('drill', all);
+    },
+
     getWords: readWords,
     isSaved: (word, lessonId) => readWords().some((w) => w.word === word && w.lessonId === lessonId),
     toggleWord(entry, lessonId) {

@@ -4,15 +4,18 @@ import { createStore, defaultStorage } from './progress.js';
 import { segmentSentence } from './text.js';
 import { createPlayback } from './playbar.js';
 import { buildPrintDoc } from './printdoc.js';
+import { createWordPanel } from './wordpanel.js';
 
 const store = createStore(defaultStorage());
 const app = document.getElementById('app');
 let id = new URLSearchParams(location.search).get('id');
 let hasAudio = false;
 let currentArticle = null;
+const wordPanel = createWordPanel({ store });
 const playback = createPlayback({ store, onEnded: playNextInList });
 
 function notFound() {
+  wordPanel.hide();
   setContent(app,
     el('p', { class: 'center' }, '找不到这一课。'),
     el('p', { class: 'center' }, el('a', { href: './' }, '返回首页')));
@@ -39,6 +42,7 @@ async function show(nextId, { autoplay = false } = {}) {
     document.getElementById('back-link').href = homeUrl(categoryOf(article));
     hasAudio = playback.load(article, id, articleEl);
     applyPractice();
+    wordPanel.show(article);
     if (autoplay && hasAudio) playback.player.playAll();
   } catch (err) {
     console.error(err);
@@ -250,7 +254,7 @@ function openSheet(p, sentence) {
     save.setAttribute('aria-pressed', String(saved));
   };
   paint(store.isSaved(entry.word, id));
-  save.addEventListener('click', () => paint(store.toggleWord(entry, id)));
+  save.addEventListener('click', () => { paint(store.toggleWord(entry, id)); wordPanel.refresh(); });
   setContent(document.getElementById('sheet-body'),
     el('div', { class: 'term' }, p.text, ' ', el('span', { class: 'muted small' }, p.pos ?? '')),
     p.meaning ? el('p', {}, p.meaning) : null,

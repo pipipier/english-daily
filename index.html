@@ -10,10 +10,15 @@
   <main>
     <header class="topnav">
       <span class="site-title">English Daily</span>
-      <a href="wordbook.html">生词本</a>
+      <span class="nav-right">
+        <button type="button" class="nav-btn" id="btn-words" aria-controls="words" aria-expanded="false" hidden>生词测试</button>
+        <a href="wordbook.html">生词本</a>
+      </span>
     </header>
     <div id="app"></div>
   </main>
+  <aside class="words" id="words" aria-label="生词和测试" hidden></aside>
+  <div class="sheet-backdrop words-backdrop" id="words-backdrop" hidden></div>
   <script type="module" src="assets/home.js"></script>
 </body>
 </html>
