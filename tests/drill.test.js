@@ -59,3 +59,17 @@ test('store：测试结果按课保存，答错会取消已掌握', () => {
   s.setKnown('d', 'veto', false);
   assert.deepEqual(s.getKnown('d'), {});
 });
+
+test('easy：不分大小写、跨课程生效，可以恢复，最近标的在前', () => {
+  const m = new Map();
+  let t = 0;
+  const s = createStore({ getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, v) }, { now: () => `2026-12-25T00:00:0${t++}Z` });
+  assert.equal(s.isEasy('veto'), false);
+  s.setEasy({ word: 'Hit back', meaning: '反击' }, true);
+  s.setEasy({ word: 'constructor', meaning: '构造' }, true);
+  assert.equal(s.isEasy('hit back'), true);
+  assert.equal(s.isEasy('toString'), false);
+  assert.deepEqual(s.getEasy().map((w) => w.word), ['constructor', 'Hit back']);
+  s.setEasy({ word: 'hit back' }, false);
+  assert.equal(s.isEasy('Hit back'), false);
+});

@@ -227,17 +227,24 @@ body.words-open .words { transform: none; visibility: visible; }
 .words .btn { margin: 14px 0 0; }
 .words-test .btn { margin-top: 6px; }
 .words-test p { margin: 8px 0 0; text-align: center; font-variant-numeric: tabular-nums; }
-.words-tabs { display: flex; gap: 20px; margin-top: 10px; border-bottom: 1px solid var(--rule); }
-.words-tab { min-height: 44px; margin-bottom: -1px; padding: 0; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--pencil); font-size: .95rem; cursor: pointer; }
-.words-tab[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--pen); font-weight: 600; }
-.words-list { list-style: none; margin: 0; padding: 0; }
+.words-list { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--rule); }
 .words-list li { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; padding: 9px 0; border-bottom: 1px solid var(--rule); }
 .words-list .w { font-family: var(--serif); font-weight: 700; font-size: 1.05rem; }
-.words-list .ipa { margin-left: .5em; color: var(--pencil); font-size: .82rem; }
+.words-list .ipa { display: inline-block; margin-left: .5em; color: var(--pencil); font-size: .82rem; }
 .words-list .known { margin-left: .6em; color: var(--ok); font-size: .75rem; white-space: nowrap; }
 .words-list .m { font-size: .88rem; color: var(--pencil); }
 .words-list .star { position: static; flex: none; margin: -4px -10px -4px 0; color: var(--pencil); }
 .words-list .star[aria-pressed="true"] { color: var(--star); }
+.words-list .grow { flex: 1; min-width: 0; }
+.easy {
+  flex: none; min-height: 32px; padding: 0 10px; border: 1px solid var(--rule); border-radius: 16px;
+  background: none; color: var(--pencil); font-size: .8rem; cursor: pointer;
+}
+.easy[aria-pressed="true"] { border-color: var(--ok); color: var(--ok); }
+.feedback .easy { margin-top: 12px; min-height: 40px; border-radius: 20px; padding: 0 14px; }
+@media (hover: hover) { .easy:hover { border-color: var(--pen); color: var(--pen); } }
+.undo { position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 10px 0 0; padding: 2px 4px 2px 12px; border-radius: 10px; background: var(--pen-soft); font-size: .88rem; }
+.undo button { min-width: 52px; min-height: 40px; border: 0; background: none; color: var(--pen); font-weight: 600; cursor: pointer; }
 .words .prompt { margin: 14px 0 16px; font-size: 1.3rem; font-weight: 700; line-height: 1.35; }
 .words .prompt.en { font-family: var(--serif); font-size: 1.6rem; }
 .options { display: grid; gap: 8px; }

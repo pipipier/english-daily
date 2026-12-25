@@ -4,17 +4,18 @@ import { localDate } from './study.js';
 
 const ROUND = 10;
 
-// 右侧的「今日生词」：单词/短语列表 + 小测试。宽屏固定在右边，窄屏从右侧滑出
+// 右侧的「今日生词」：单词和短语列表 + 小测试。宽屏固定在右边，窄屏从右侧滑出
 export function createWordPanel({ store }) {
   const panel = document.getElementById('words');
   const backdrop = document.getElementById('words-backdrop');
   const openBtn = document.getElementById('btn-words');
   let article = null;
-  let groups = { words: [], phrases: [] };
-  let tab = 'words';
+  let items = []; // 单词在前，短语在后
   let testing = false;
 
-  const all = () => [...groups.words, ...groups.phrases];
+  let undo = null; // 刚标为 easy 的词，可以撤销
+
+  const visible = () => items.filter((w) => !store.isEasy(w.word));
   const title = () => {
     if (article.date === localDate()) return '今日生词';
     const [, m, d] = article.date.split('-');
@@ -50,35 +51,70 @@ export function createWordPanel({ store }) {
     return btn;
   }
 
+  const easyBtn = (item, onclick) => el('button', {
+    type: 'button', class: 'easy', 'aria-label': `标为 easy，以后不再出现：${item.word}`, title: '以后不再出现', onclick,
+  }, 'easy');
+
+  function markEasy(item) {
+    // 标记后这一行会消失，把焦点交给「撤销」
+    store.setEasy(item, true);
+    undo = item;
+    renderList();
+    panel.querySelector('.undo button').focus({ preventScroll: true });
+  }
+
+  function renderEasy() {
+    testing = true; // 离开列表页，refresh 不要打断
+    undo = null;
+    const list = store.getEasy();
+    setContent(panel,
+      head('标为 easy 的词', el('button', { type: 'button', class: 'words-quit', onclick: renderList }, '返回')),
+      el('p', { class: 'muted small' }, list.length ? '这些词不会出现在每天的列表和测试里。' : '没有标为 easy 的词。'),
+      el('ul', { class: 'words-list' }, list.map((w) => el('li', {},
+        el('div', {}, el('span', { class: 'w' }, w.word), el('div', { class: 'm' }, w.meaning ?? '')),
+        el('button', {
+          type: 'button', class: 'easy', 'aria-label': `恢复：${w.word}`,
+          onclick: () => { store.setEasy(w, false); renderEasy(); panel.querySelector('.words-quit').focus(); },
+        }, '恢复')))));
+    panel.scrollTop = 0;
+    panel.querySelector('.words-quit').focus();
+  }
+
   function renderList() {
+    const top = testing ? 0 : panel.scrollTop;
     testing = false;
     const known = store.getKnown(article.id);
-    const total = all().length;
-    const done = all().filter((w) => known[w.word]).length;
-    const tabBtn = (key, label) => el('button', {
-      type: 'button', class: 'words-tab', 'aria-pressed': String(tab === key),
-      onclick: () => { tab = key; renderList(); panel.querySelector('.words-tab[aria-pressed="true"]').focus(); },
-    }, `${label} ${groups[key].length}`);
+    const rows = visible();
+    const total = rows.length;
+    const done = rows.filter((w) => known[w.word]).length;
+    const easyCount = store.getEasy().length;
     setContent(panel,
       head(title()),
-      el('div', { class: 'words-test' },
+      total === 0 ? null : el('div', { class: 'words-test' },
         el('button', { type: 'button', class: 'btn', onclick: startTest }, done === total ? '再测一遍' : done ? '继续测试' : '开始测试'),
         el('p', { class: 'muted small' }, `已答对 ${done} / ${total}`)),
-      el('div', { class: 'words-tabs', role: 'group', 'aria-label': '单词或短语' }, tabBtn('words', '单词'), tabBtn('phrases', '短语')),
-      el('ul', { class: 'words-list' }, groups[tab].map((w) => el('li', {},
-        el('div', {},
+      rows.length ? null : el('p', { class: 'muted small' }, '这篇的词都标为 easy 了。'),
+      el('ul', { class: 'words-list' }, rows.map((w) => el('li', {},
+        el('div', { class: 'grow' },
           el('span', { class: 'w' }, w.word),
           w.ipa ? el('span', { class: 'ipa' }, w.ipa) : null,
           known[w.word] ? el('span', { class: 'known', title: '测试答对过' }, '✓ 答对过') : null,
-          el('div', { class: 'm' }, tab === 'words' ? `${w.pos ?? ''} ` : '', w.meaning)),
-        saveStar(w)))));
+          el('div', { class: 'm' }, `${w.pos ?? ''} `, w.meaning)),
+        easyBtn(w, () => markEasy(w)),
+        saveStar(w)))),
+      easyCount ? el('button', { type: 'button', class: 'words-quit', onclick: renderEasy }, `标为 easy 的词 ${easyCount}`) : null,
+      undo ? el('p', { class: 'undo', role: 'status' }, el('span', {}, el('b', {}, undo.word), ' 以后不再出现'),
+        el('button', { type: 'button', onclick: () => { store.setEasy(undo, false); undo = null; renderList(); panel.querySelector('.words-test .btn').focus({ preventScroll: true }); } }, '撤销')) : null);
+    panel.scrollTop = top;
   }
 
   // 一轮 10 题：答错的排到最后再来一次；只有第一次就答对才算掌握
   function startTest() {
     testing = true;
-    const pool = all();
-    const queue = pickRound(pool, store.getKnown(article.id), ROUND).map((item) => ({ item, retry: false }));
+    undo = null;
+    if (!visible().length) return renderList();
+    const pool = items; // 干扰项可以用 easy 的词，题目不会
+    const queue = pickRound(visible(), store.getKnown(article.id), ROUND).map((item) => ({ item, retry: false }));
     const total = queue.length;
     const missed = [];
     let passed = 0;
@@ -94,6 +130,19 @@ export function createWordPanel({ store }) {
         el('button', { type: 'button', class: 'btn secondary', onclick: renderList }, '回到生词'));
       panel.scrollTop = 0;
       panel.querySelector('.btn').focus();
+    };
+
+    // 答对后可以直接标为 easy，再点一次取消
+    const easyToggle = (item) => {
+      const btn = el('button', { type: 'button', class: 'easy' });
+      const paint = () => {
+        const on = store.isEasy(item.word);
+        btn.textContent = on ? '✓ 以后不再出现' : '标为 easy，以后不再出现';
+        btn.setAttribute('aria-pressed', String(on));
+      };
+      btn.addEventListener('click', () => { store.setEasy(item, !store.isEasy(item.word)); paint(); });
+      paint();
+      return btn;
     };
 
     const next = () => {
@@ -121,6 +170,7 @@ export function createWordPanel({ store }) {
           el('p', { class: 'answer' }, el('b', {}, item.word), ` ${item.meaning}`),
           item.example ? el('p', { class: 'eg' }, item.example) : null,
           item.note ? el('p', { class: 'muted small' }, item.note) : null,
+          o.correct ? easyToggle(item) : null,
           go);
         go.focus();
         go.scrollIntoView({ block: 'nearest' });
@@ -140,9 +190,10 @@ export function createWordPanel({ store }) {
   return {
     show(a) {
       article = a;
-      groups = collectWords(a);
-      const has = all().length > 0;
-      if (!groups[tab].length) tab = groups.words.length ? 'words' : 'phrases';
+      undo = null;
+      const { words, phrases } = collectWords(a);
+      items = [...words, ...phrases];
+      const has = items.length > 0;
       panel.hidden = !has;
       openBtn.hidden = !has;
       document.body.classList.toggle('has-words', has);

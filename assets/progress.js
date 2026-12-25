@@ -97,6 +97,15 @@ export function createStore(storage, { now = () => new Date().toISOString(), tod
       write('drill', all);
     },
 
+    // 标为 easy 的词：按词记，不分课程和大小写，以后的列表和测试都不再出现
+    isEasy: (word) => read('easy', Array.isArray, []).some((w) => w.word.toLowerCase() === word.toLowerCase()),
+    getEasy: () => read('easy', Array.isArray, []).sort((a, b) => String(b.at).localeCompare(String(a.at))),
+    setEasy({ word, meaning }, easy) {
+      const list = read('easy', Array.isArray, []).filter((w) => w.word.toLowerCase() !== word.toLowerCase());
+      if (easy) list.push({ word, meaning, at: now() });
+      write('easy', list);
+    },
+
     getWords: readWords,
     isSaved: (word, lessonId) => readWords().some((w) => w.word === word && w.lessonId === lessonId),
     toggleWord(entry, lessonId) {
