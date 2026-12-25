@@ -1,0 +1,811 @@
+{
+  "title": {
+    "en": "Trump Says He Will Sign the AI Chip Bill, and Japan's Central Bank Watches AI",
+    "zh": "特朗普称将签署 AI 芯片法案，日本央行关注 AI 影响"
+  },
+  "topic": "News brief",
+  "category": "news",
+  "level": "B1",
+  "summary_en": "President Trump says he will sign a bill that limits sales of advanced AI chips to China. Japan's central bank says AI will affect its interest rate plans, Tesla delivered its first Cybercab to a private buyer, and two AI companies joined together.",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "President Trump now says he will sign a tough new bill on AI chips.",
+          "zh": "特朗普总统现在表示，他将签署一项严格的 AI 芯片新法案。",
+          "phrases": [
+            {
+              "text": "sign",
+              "pos": "v.",
+              "meaning": "签署"
+            },
+            {
+              "text": "tough",
+              "pos": "adj.",
+              "meaning": "严格的，强硬的",
+              "note": "这里形容规定严厉，不是“坚韧”"
+            },
+            {
+              "text": "bill",
+              "pos": "n.",
+              "meaning": "法案",
+              "note": "这里不是“账单”"
+            },
+            {
+              "text": "chip",
+              "pos": "n.",
+              "meaning": "芯片"
+            }
+          ]
+        },
+        {
+          "en": "This is a big change, because a day earlier he warned it could start a trade war.",
+          "zh": "这是一个很大的转变，因为就在前一天，他还警告说这项法案可能引发贸易战。",
+          "phrases": [
+            {
+              "text": "a day earlier",
+              "pos": "phr.",
+              "meaning": "前一天"
+            },
+            {
+              "text": "warn",
+              "pos": "v.",
+              "meaning": "警告",
+              "note": "后接从句，that 可以省略"
+            },
+            {
+              "text": "trade war",
+              "pos": "n.",
+              "meaning": "贸易战"
+            }
+          ]
+        },
+        {
+          "en": "There was also news from Japan's central bank, Tesla and the AI company Cohere.",
+          "zh": "日本央行、特斯拉和 AI 公司 Cohere 也有新消息。",
+          "phrases": [
+            {
+              "text": "central bank",
+              "pos": "n.",
+              "meaning": "中央银行",
+              "note": "负责制定利率等货币政策"
+            },
+            {
+              "text": "news",
+              "pos": "n.",
+              "meaning": "消息，新闻",
+              "note": "不可数名词，谓语用单数"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "Trump spoke to NBC News by phone on Thursday.",
+          "zh": "特朗普周四接受了 NBC 新闻的电话采访。",
+          "phrases": [
+            {
+              "text": "speak to",
+              "pos": "phr.",
+              "meaning": "与……交谈",
+              "note": "过去式是 spoke"
+            },
+            {
+              "text": "by phone",
+              "pos": "phr.",
+              "meaning": "通过电话",
+              "note": "by 后面不加冠词"
+            }
+          ]
+        },
+        {
+          "en": "He said the bill could cause many problems, but he would not veto it.",
+          "zh": "他说这项法案可能带来很多问题，但他不会否决它。",
+          "phrases": [
+            {
+              "text": "cause",
+              "pos": "v.",
+              "meaning": "引起，造成"
+            },
+            {
+              "text": "veto",
+              "pos": "v.",
+              "meaning": "否决",
+              "note": "读作 /ˈviːtoʊ/"
+            }
+          ]
+        },
+        {
+          "en": "To veto a bill means to stop it from becoming law.",
+          "zh": "否决法案，就是阻止它成为法律。",
+          "phrases": [
+            {
+              "text": "stop ... from",
+              "pos": "phr.",
+              "meaning": "阻止……做某事",
+              "note": "from 后接动词 -ing 形式"
+            },
+            {
+              "text": "become law",
+              "pos": "phr.",
+              "meaning": "成为法律",
+              "note": "这里 law 前不加冠词"
+            }
+          ]
+        },
+        {
+          "en": "The bill would block sales of the most powerful US chips to countries such as China.",
+          "zh": "该法案将禁止向中国等国家出售性能最强的美国芯片。",
+          "phrases": [
+            {
+              "text": "block",
+              "pos": "v.",
+              "meaning": "阻止，禁止"
+            },
+            {
+              "text": "sales",
+              "pos": "n.",
+              "meaning": "销售"
+            },
+            {
+              "text": "powerful",
+              "pos": "adj.",
+              "meaning": "性能强大的"
+            },
+            {
+              "text": "such as",
+              "pos": "phr.",
+              "meaning": "例如"
+            }
+          ]
+        },
+        {
+          "en": "China says it will hit back if the bill becomes law.",
+          "zh": "中国表示，如果法案成为法律，将采取反制措施。",
+          "phrases": [
+            {
+              "text": "hit back",
+              "pos": "phr.",
+              "meaning": "反击，回击",
+              "note": "这里指采取反制措施"
+            },
+            {
+              "text": "if",
+              "pos": "conj.",
+              "meaning": "如果",
+              "note": "从句用一般现在时表示将来"
+            }
+          ]
+        },
+        {
+          "en": "Even so, the S&P 500 stock index rose 0.7% that day.",
+          "zh": "尽管如此，标普 500 股票指数当天仍上涨了 0.7%。",
+          "phrases": [
+            {
+              "text": "even so",
+              "pos": "phr.",
+              "meaning": "尽管如此"
+            },
+            {
+              "text": "stock",
+              "pos": "n.",
+              "meaning": "股票"
+            },
+            {
+              "text": "index",
+              "pos": "n.",
+              "meaning": "指数"
+            },
+            {
+              "text": "rise",
+              "pos": "v.",
+              "meaning": "上涨",
+              "note": "过去式是 rose"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "In Tokyo, the head of the Bank of Japan, Kazuo Ueda, gave a speech about AI.",
+          "zh": "在东京，日本银行行长植田和男发表了关于 AI 的演讲。",
+          "phrases": [
+            {
+              "text": "head",
+              "pos": "n.",
+              "meaning": "负责人",
+              "note": "这里不是“头”"
+            },
+            {
+              "text": "give a speech",
+              "pos": "phr.",
+              "meaning": "发表演讲"
+            }
+          ]
+        },
+        {
+          "en": "The bank raised its main interest rate to 1.5% last week, the highest level in 31 years.",
+          "zh": "日本银行上周将主要利率上调至 1.5%，为 31 年来最高水平。",
+          "phrases": [
+            {
+              "text": "raise",
+              "pos": "v.",
+              "meaning": "提高",
+              "note": "及物动词；rise 是不及物动词"
+            },
+            {
+              "text": "interest rate",
+              "pos": "n.",
+              "meaning": "利率",
+              "note": "interest 在这里指“利息”"
+            },
+            {
+              "text": "level",
+              "pos": "n.",
+              "meaning": "水平"
+            }
+          ]
+        },
+        {
+          "en": "Ueda said strong demand for AI is pushing up prices, for example for computer chips.",
+          "zh": "植田表示，对 AI 的强劲需求正在推高价格，例如计算机芯片的价格。",
+          "phrases": [
+            {
+              "text": "demand for",
+              "pos": "phr.",
+              "meaning": "对……的需求"
+            },
+            {
+              "text": "push up",
+              "pos": "phr.",
+              "meaning": "推高"
+            },
+            {
+              "text": "for example",
+              "pos": "phr.",
+              "meaning": "例如"
+            }
+          ]
+        },
+        {
+          "en": "So the bank will think about AI when it plans its next rate rise.",
+          "zh": "因此，日本银行在规划下一次加息时，会把 AI 考虑进去。",
+          "phrases": [
+            {
+              "text": "think about",
+              "pos": "phr.",
+              "meaning": "考虑"
+            },
+            {
+              "text": "rate rise",
+              "pos": "n.",
+              "meaning": "加息"
+            },
+            {
+              "text": "plan",
+              "pos": "v.",
+              "meaning": "计划，规划"
+            }
+          ]
+        },
+        {
+          "en": "But he also said that AI could slow inflation, or rising prices, in the long term.",
+          "zh": "但他也说，从长期来看，AI 可能会减缓通货膨胀，也就是物价上涨。",
+          "phrases": [
+            {
+              "text": "slow",
+              "pos": "v.",
+              "meaning": "使放慢",
+              "note": "这里作动词"
+            },
+            {
+              "text": "inflation",
+              "pos": "n.",
+              "meaning": "通货膨胀"
+            },
+            {
+              "text": "in the long term",
+              "pos": "phr.",
+              "meaning": "从长期来看"
+            }
+          ]
+        },
+        {
+          "en": "That is because it may help companies produce more.",
+          "zh": "这是因为它可能帮助企业提高产出。",
+          "phrases": [
+            {
+              "text": "that is because",
+              "pos": "phr.",
+              "meaning": "这是因为",
+              "note": "后面接原因"
+            },
+            {
+              "text": "produce",
+              "pos": "v.",
+              "meaning": "生产"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "In Austin, Texas, Tesla delivered its first Cybercab to a private buyer on Wednesday.",
+          "zh": "周三，特斯拉在得克萨斯州奥斯汀向私人买家交付了第一辆 Cybercab。",
+          "phrases": [
+            {
+              "text": "deliver",
+              "pos": "v.",
+              "meaning": "交付，递送"
+            },
+            {
+              "text": "private",
+              "pos": "adj.",
+              "meaning": "私人的"
+            },
+            {
+              "text": "buyer",
+              "pos": "n.",
+              "meaning": "买家"
+            }
+          ]
+        },
+        {
+          "en": "The electric car has two seats, but no steering wheel or pedals.",
+          "zh": "这款电动车有两个座位，但没有方向盘和踏板。",
+          "phrases": [
+            {
+              "text": "electric",
+              "pos": "adj.",
+              "meaning": "电动的"
+            },
+            {
+              "text": "seat",
+              "pos": "n.",
+              "meaning": "座位"
+            },
+            {
+              "text": "steering wheel",
+              "pos": "n.",
+              "meaning": "方向盘"
+            },
+            {
+              "text": "pedal",
+              "pos": "n.",
+              "meaning": "踏板"
+            }
+          ]
+        },
+        {
+          "en": "It drove itself to the buyer's home.",
+          "zh": "它自动驾驶到了买家家中。",
+          "phrases": [
+            {
+              "text": "drive itself",
+              "pos": "phr.",
+              "meaning": "自动驾驶",
+              "note": "drove 是 drive 的过去式"
+            },
+            {
+              "text": "buyer",
+              "pos": "n.",
+              "meaning": "买家"
+            }
+          ]
+        },
+        {
+          "en": "The car costs $29,990 before tax, and owners must also pay $299 a month to use it.",
+          "zh": "这款车税前售价 29,990 美元，车主每月还必须支付 299 美元才能使用。",
+          "phrases": [
+            {
+              "text": "cost",
+              "pos": "v.",
+              "meaning": "花费，售价为"
+            },
+            {
+              "text": "before tax",
+              "pos": "phr.",
+              "meaning": "税前"
+            },
+            {
+              "text": "owner",
+              "pos": "n.",
+              "meaning": "车主，拥有者"
+            },
+            {
+              "text": "a month",
+              "pos": "phr.",
+              "meaning": "每月",
+              "note": "a 在这里表示“每”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "Also on Wednesday, Canada's Cohere and Germany's Aleph Alpha finished joining together.",
+          "zh": "同样在周三，加拿大的 Cohere 和德国的 Aleph Alpha 完成了合并。",
+          "phrases": [
+            {
+              "text": "finish",
+              "pos": "v.",
+              "meaning": "完成",
+              "note": "后接动词 -ing 形式"
+            },
+            {
+              "text": "join together",
+              "pos": "phr.",
+              "meaning": "联合，合并"
+            }
+          ]
+        },
+        {
+          "en": "They want to sell AI to governments and to industries with strict rules, such as banking.",
+          "zh": "它们希望向政府以及银行等监管严格的行业销售 AI。",
+          "phrases": [
+            {
+              "text": "government",
+              "pos": "n.",
+              "meaning": "政府"
+            },
+            {
+              "text": "industry",
+              "pos": "n.",
+              "meaning": "行业"
+            },
+            {
+              "text": "strict",
+              "pos": "adj.",
+              "meaning": "严格的"
+            }
+          ]
+        },
+        {
+          "en": "Customers can run it on their own computers, so they have more control over their data.",
+          "zh": "客户可以在自己的计算机上运行它，因此对自己的数据有更多控制权。",
+          "phrases": [
+            {
+              "text": "run",
+              "pos": "v.",
+              "meaning": "运行",
+              "note": "这里不是“跑”"
+            },
+            {
+              "text": "control over",
+              "pos": "phr.",
+              "meaning": "对……的控制"
+            },
+            {
+              "text": "data",
+              "pos": "n.",
+              "meaning": "数据"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "What should we watch next?",
+          "zh": "接下来要关注什么？",
+          "phrases": [
+            {
+              "text": "watch",
+              "pos": "v.",
+              "meaning": "关注，留意"
+            },
+            {
+              "text": "next",
+              "pos": "adv.",
+              "meaning": "接下来"
+            }
+          ]
+        },
+        {
+          "en": "Trump has not given a date for signing the chip bill.",
+          "zh": "特朗普还没有给出签署芯片法案的日期。",
+          "phrases": [
+            {
+              "text": "give a date",
+              "pos": "phr.",
+              "meaning": "给出日期"
+            },
+            {
+              "text": "sign",
+              "pos": "v.",
+              "meaning": "签署",
+              "note": "for 是介词，所以后面用 signing"
+            }
+          ]
+        },
+        {
+          "en": "The Bank of Japan will meet on January 21 and 22, and the US Federal Reserve on January 26 and 27.",
+          "zh": "日本银行将于 1 月 21 日至 22 日开会，美联储将于 1 月 26 日至 27 日开会。",
+          "phrases": [
+            {
+              "text": "meet",
+              "pos": "v.",
+              "meaning": "开会"
+            },
+            {
+              "text": "Federal Reserve",
+              "pos": "n.",
+              "meaning": "美联储",
+              "note": "美国的中央银行；后半句省略了 will meet"
+            }
+          ]
+        },
+        {
+          "en": "US stock markets are closed on Friday for Christmas and will open again on Monday.",
+          "zh": "美国股市周五因圣诞节休市，将于周一重新开市。",
+          "phrases": [
+            {
+              "text": "stock market",
+              "pos": "n.",
+              "meaning": "股市"
+            },
+            {
+              "text": "closed",
+              "pos": "adj.",
+              "meaning": "关闭的，休市的"
+            },
+            {
+              "text": "open again",
+              "pos": "phr.",
+              "meaning": "重新开放"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "veto",
+      "ipa": "/ˈviːtoʊ/",
+      "pos": "v.",
+      "meaning": "否决",
+      "collocation": "veto a bill; veto a plan",
+      "example": "The president may veto the new plan."
+    },
+    {
+      "word": "warn",
+      "ipa": "/wɔːrn/",
+      "pos": "v.",
+      "meaning": "警告，提醒",
+      "collocation": "warn that...; warn someone about",
+      "example": "My teacher warned that the test would be hard."
+    },
+    {
+      "word": "block",
+      "ipa": "/blɑːk/",
+      "pos": "v.",
+      "meaning": "阻止，禁止",
+      "collocation": "block sales; block a website",
+      "example": "The school blocks some websites on its computers."
+    },
+    {
+      "word": "hit back",
+      "ipa": "/hɪt bæk/",
+      "pos": "phr.",
+      "meaning": "反击，回击",
+      "collocation": "hit back at someone",
+      "example": "The singer hit back at people who said bad things about her."
+    },
+    {
+      "word": "index",
+      "ipa": "/ˈɪndeks/",
+      "pos": "n.",
+      "meaning": "指数",
+      "collocation": "a stock index; a price index",
+      "example": "The index fell for three days and then went up."
+    },
+    {
+      "word": "interest rate",
+      "ipa": "/ˈɪntrəst reɪt/",
+      "pos": "n.",
+      "meaning": "利率",
+      "collocation": "raise interest rates; a high interest rate",
+      "example": "A lower interest rate makes it cheaper to borrow money."
+    },
+    {
+      "word": "demand",
+      "ipa": "/dɪˈmænd/",
+      "pos": "n.",
+      "meaning": "需求",
+      "collocation": "strong demand for; meet demand",
+      "example": "There is strong demand for ice cream in summer."
+    },
+    {
+      "word": "push up",
+      "ipa": "/pʊʃ ʌp/",
+      "pos": "phr.",
+      "meaning": "推高",
+      "collocation": "push up prices; push up costs",
+      "example": "Bad weather can push up the price of vegetables."
+    },
+    {
+      "word": "inflation",
+      "ipa": "/ɪnˈfleɪʃn/",
+      "pos": "n.",
+      "meaning": "通货膨胀",
+      "collocation": "high inflation; slow inflation",
+      "example": "Because of inflation, my lunch costs more this year."
+    },
+    {
+      "word": "deliver",
+      "ipa": "/dɪˈlɪvər/",
+      "pos": "v.",
+      "meaning": "交付，递送",
+      "collocation": "deliver a package; deliver a car",
+      "example": "They will deliver my new bed on Saturday."
+    },
+    {
+      "word": "steering wheel",
+      "ipa": "/ˈstɪrɪŋ wiːl/",
+      "pos": "n.",
+      "meaning": "方向盘",
+      "collocation": "hold the steering wheel",
+      "example": "Keep both hands on the steering wheel."
+    },
+    {
+      "word": "industry",
+      "ipa": "/ˈɪndəstri/",
+      "pos": "n.",
+      "meaning": "行业，产业",
+      "collocation": "the car industry; the food industry",
+      "example": "She has worked in the travel industry for ten years."
+    },
+    {
+      "word": "strict",
+      "ipa": "/strɪkt/",
+      "pos": "adj.",
+      "meaning": "严格的",
+      "collocation": "strict rules; a strict teacher",
+      "example": "Our library has strict rules about noise."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Trump say about the chip bill on Thursday?",
+      "options": [
+        "He will veto it.",
+        "He will sign it.",
+        "He has already signed it.",
+        "He wants Congress to vote again."
+      ],
+      "answer": 1,
+      "explanation": "文中说特朗普周四表示不会否决，将签署该法案，但还没有给出签署日期。"
+    },
+    {
+      "question": "Why is AI pushing up prices in Japan, according to Ueda?",
+      "options": [
+        "Workers want higher pay.",
+        "Japan has stopped making chips.",
+        "There is strong demand for AI.",
+        "AI companies pay more tax."
+      ],
+      "answer": 2,
+      "explanation": "植田表示，对 AI 的强劲需求正在推高价格，例如计算机芯片的价格。"
+    },
+    {
+      "question": "How could AI slow inflation in the long term?",
+      "options": [
+        "It may help companies produce more.",
+        "It may make interest rates higher.",
+        "It may stop people from shopping.",
+        "It may close some banks."
+      ],
+      "answer": 0,
+      "explanation": "文中说 AI 可能帮助企业提高产出，从而在长期减缓通货膨胀。"
+    },
+    {
+      "question": "What is unusual about the Cybercab?",
+      "options": [
+        "It has four seats.",
+        "It is free to use.",
+        "It can only be used by Tesla.",
+        "It has no steering wheel or pedals."
+      ],
+      "answer": 3,
+      "explanation": "文中说这款车有两个座位，但没有方向盘和踏板。"
+    },
+    {
+      "question": "Who do Cohere and Aleph Alpha want to sell AI to?",
+      "options": [
+        "Mainly to students",
+        "Governments and industries with strict rules",
+        "Only car companies",
+        "Small shops and restaurants"
+      ],
+      "answer": 1,
+      "explanation": "文中说它们希望向政府以及银行等监管严格的行业销售 AI。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PBS NewsHour / AP: Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+      "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "MS NOW: Trump says he won't veto legislation restricting AI chip exports",
+      "url": "https://www.ms.now/news/trump-ai-chip-export-bill-veto",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Yahoo News / AFP: Trump says will not veto US chip export control bill",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-says-not-veto-us-195430946.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Yahoo Finance / The Motley Fool: Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-221829681.html",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Strategitz: Global Markets Close 12/24/26: Trade Truce Extension Lifts Global Stocks",
+      "url": "https://strategitz.substack.com/p/global-markets-close-122426-trade",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "StockTitan: Stock Market Today, December 24, 2026: US Stocks Close Higher on Christmas Eve",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Taipei Times / Bloomberg: Bank of Japan's Ueda sees AI as key factor for hikes",
+      "url": "https://taipeitimes.com/News/biz/archives/2026/12/25/2003870045",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Investing.com / Reuters: Bank of Japan highlights AI as key factor affecting rate-hike schedule",
+      "url": "https://investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Electrek: Tesla Cybercab 'delivers itself' to first buyer — we've seen this stunt",
+      "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "paultan.org: First customer Tesla Cybercab delivered in the US – owner drives it with an on-screen joystick",
+      "url": "https://paultan.org/2026/12/24/tesla-cybercab-first-customer-delivery-manual-joystick/",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Cohere: Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Let's Data Science: Cohere completes business combination with Germany's Aleph Alpha",
+      "url": "https://letsdatascience.com/news/cohere-completes-business-combination-with-germanys-aleph-al-be7e559d",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "TestingCatalog: Cohere and Aleph Alpha complete business unification",
+      "url": "https://www.testingcatalog.com/cohere-and-aleph-alpha-complete-business-unification/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "FedGazette: Next FOMC Meeting: Jan 26–27, 2027, and the 2026–27 Schedule",
+      "url": "https://fedgazette.com/fomc-meetings/",
+      "date": "2026-12-23"
+    },
+    {
+      "title": "Trade Momentum: FOMC Meeting Dates 2027: Next Is January 26 to 27",
+      "url": "https://www.trademomentum.org/blog/fomc-meeting-dates",
+      "date": "2026-12-10"
+    }
+  ]
+}

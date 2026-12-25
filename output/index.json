@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-24T09:17:27",
+  "updated": "2026-12-25T09:20:09",
   "lessons": [
+    {
+      "id": "2026-12-25-news",
+      "date": "2026-12-25",
+      "level": "B1",
+      "topic": "News brief",
+      "category": "news",
+      "title": {
+        "en": "Trump Says He Will Sign the AI Chip Bill, and Japan's Central Bank Watches AI",
+        "zh": "特朗普称将签署 AI 芯片法案，日本央行关注 AI 影响"
+      },
+      "summary_en": "President Trump says he will sign a bill that limits sales of advanced AI chips to China. Japan's central bank says AI will affect its interest rate plans, Tesla delivered its first Cybercab to a private buyer, and two AI companies joined together.",
+      "word_count": 341,
+      "reading_minutes": 2,
+      "duration": 148.149
+    },
     {
       "id": "2026-12-24-news",
       "date": "2026-12-24",
