@@ -1,0 +1,786 @@
+{
+  "title": {
+    "en": "SoftBank Pauses Its Data Center Share Sale, and India Asks Who Pays for AI Mistakes",
+    "zh": "软银暂停数据中心业务上市，印度就 AI 出错谁担责征求意见"
+  },
+  "topic": "News brief",
+  "category": "news",
+  "level": "B1",
+  "summary_en": "SoftBank has put the share sale of its data center company SB Energy on hold because of money worries. India is asking the public how to make rules for AI, and China again promised to answer the US chip bill, which President Trump has not signed yet.",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "A huge AI building project in the United States has run into a money problem.",
+          "zh": "美国一个庞大的 AI 建设项目遇到了资金问题。",
+          "phrases": [
+            {
+              "text": "huge",
+              "pos": "adj.",
+              "meaning": "巨大的"
+            },
+            {
+              "text": "project",
+              "pos": "n.",
+              "meaning": "项目，工程"
+            },
+            {
+              "text": "run into",
+              "pos": "phr.",
+              "meaning": "遇到（困难）",
+              "note": "这里不是“撞上”；has run 是现在完成时"
+            }
+          ]
+        },
+        {
+          "en": "SoftBank has put a planned share sale for its data center company on hold.",
+          "zh": "软银已暂停旗下数据中心公司原定的股票发售计划。",
+          "phrases": [
+            {
+              "text": "put ... on hold",
+              "pos": "phr.",
+              "meaning": "暂停，搁置"
+            },
+            {
+              "text": "planned",
+              "pos": "adj.",
+              "meaning": "计划中的"
+            },
+            {
+              "text": "share",
+              "pos": "n.",
+              "meaning": "股票，股份",
+              "note": "这里不是“分享”"
+            },
+            {
+              "text": "data center",
+              "pos": "n.",
+              "meaning": "数据中心"
+            }
+          ]
+        },
+        {
+          "en": "There was also news from India about AI rules, and from China about the US chip bill.",
+          "zh": "印度有关于 AI 规则的新消息，中国也就美国芯片法案再次表态。",
+          "phrases": [
+            {
+              "text": "rule",
+              "pos": "n.",
+              "meaning": "规则，规定"
+            },
+            {
+              "text": "chip",
+              "pos": "n.",
+              "meaning": "芯片"
+            },
+            {
+              "text": "bill",
+              "pos": "n.",
+              "meaning": "法案",
+              "note": "这里不是“账单”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "SoftBank's company SB Energy is building a very big data center campus in Ohio.",
+          "zh": "软银旗下的 SB Energy 公司正在俄亥俄州建设一个超大型数据中心园区。",
+          "phrases": [
+            {
+              "text": "campus",
+              "pos": "n.",
+              "meaning": "园区",
+              "note": "这里不是“校园”，指一大片建筑群"
+            },
+            {
+              "text": "build",
+              "pos": "v.",
+              "meaning": "建造"
+            }
+          ]
+        },
+        {
+          "en": "A data center is a building full of computers that run AI services.",
+          "zh": "数据中心是一栋装满计算机的建筑，这些计算机用来运行 AI 服务。",
+          "phrases": [
+            {
+              "text": "full of",
+              "pos": "phr.",
+              "meaning": "装满，充满"
+            },
+            {
+              "text": "run",
+              "pos": "v.",
+              "meaning": "运行",
+              "note": "这里不是“跑”"
+            },
+            {
+              "text": "service",
+              "pos": "n.",
+              "meaning": "服务"
+            }
+          ]
+        },
+        {
+          "en": "The project with OpenAI could cost up to $500 billion.",
+          "zh": "这个与 OpenAI 合作的项目耗资可能高达 5000 亿美元。",
+          "phrases": [
+            {
+              "text": "cost",
+              "pos": "v.",
+              "meaning": "花费"
+            },
+            {
+              "text": "up to",
+              "pos": "phr.",
+              "meaning": "最多，高达"
+            },
+            {
+              "text": "billion",
+              "pos": "n.",
+              "meaning": "十亿"
+            }
+          ]
+        },
+        {
+          "en": "SB Energy wanted to raise money through an IPO, which means selling shares to the public for the first time.",
+          "zh": "SB Energy 原本想通过 IPO 筹集资金，IPO 就是首次向公众出售股票。",
+          "phrases": [
+            {
+              "text": "raise money",
+              "pos": "phr.",
+              "meaning": "筹集资金",
+              "note": "raise 在这里是“筹集”，不是“举起”"
+            },
+            {
+              "text": "IPO",
+              "pos": "n.",
+              "meaning": "首次公开募股",
+              "note": "initial public offering 的缩写"
+            },
+            {
+              "text": "the public",
+              "pos": "n.",
+              "meaning": "公众"
+            },
+            {
+              "text": "for the first time",
+              "pos": "phr.",
+              "meaning": "第一次"
+            }
+          ]
+        },
+        {
+          "en": "Bloomberg reported on Friday that SoftBank has now paused this plan.",
+          "zh": "彭博社周五报道称，软银现已暂停这一计划。",
+          "phrases": [
+            {
+              "text": "report",
+              "pos": "v.",
+              "meaning": "报道"
+            },
+            {
+              "text": "pause",
+              "pos": "v.",
+              "meaning": "暂停"
+            }
+          ]
+        },
+        {
+          "en": "Borrowing money has become more expensive, and investors are more careful about big AI projects.",
+          "zh": "借钱的成本变高了，投资者对大型 AI 项目也更加谨慎。",
+          "phrases": [
+            {
+              "text": "borrow",
+              "pos": "v.",
+              "meaning": "借（入）",
+              "note": "Borrowing money 是动名词短语作主语"
+            },
+            {
+              "text": "expensive",
+              "pos": "adj.",
+              "meaning": "昂贵的"
+            },
+            {
+              "text": "careful about",
+              "pos": "phr.",
+              "meaning": "对……谨慎"
+            }
+          ]
+        },
+        {
+          "en": "Nvidia promised up to $105 billion in credit support, but this help depends on the project's progress.",
+          "zh": "英伟达曾承诺提供最多 1050 亿美元的信贷支持，但这项帮助要看项目的进展。",
+          "phrases": [
+            {
+              "text": "promise",
+              "pos": "v.",
+              "meaning": "承诺"
+            },
+            {
+              "text": "credit support",
+              "pos": "n.",
+              "meaning": "信贷支持",
+              "note": "credit 在这里指“信贷”"
+            },
+            {
+              "text": "depend on",
+              "pos": "phr.",
+              "meaning": "取决于"
+            },
+            {
+              "text": "progress",
+              "pos": "n.",
+              "meaning": "进展",
+              "note": "不可数名词"
+            }
+          ]
+        },
+        {
+          "en": "SB Energy says building work has not stopped.",
+          "zh": "SB Energy 表示，建设工作并没有停止。",
+          "phrases": [
+            {
+              "text": "building work",
+              "pos": "n.",
+              "meaning": "建设工作，施工"
+            },
+            {
+              "text": "has not stopped",
+              "pos": "phr.",
+              "meaning": "没有停止",
+              "note": "现在完成时的否定"
+            }
+          ]
+        },
+        {
+          "en": "It still expects the first part to open in 2028.",
+          "zh": "该公司仍预计第一期将在 2028 年投入使用。",
+          "phrases": [
+            {
+              "text": "expect ... to",
+              "pos": "phr.",
+              "meaning": "预计……会"
+            },
+            {
+              "text": "still",
+              "pos": "adv.",
+              "meaning": "仍然"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "In India, the technology ministry published a paper about AI rules on December 24.",
+          "zh": "在印度，科技主管部门于 12 月 24 日发布了一份关于 AI 规则的文件。",
+          "phrases": [
+            {
+              "text": "ministry",
+              "pos": "n.",
+              "meaning": "（政府的）部"
+            },
+            {
+              "text": "publish",
+              "pos": "v.",
+              "meaning": "发布，公布"
+            },
+            {
+              "text": "paper",
+              "pos": "n.",
+              "meaning": "文件",
+              "note": "这里不是“纸”"
+            }
+          ]
+        },
+        {
+          "en": "One question is about AI agents, which are programs that can act for a user.",
+          "zh": "其中一个问题与 AI 智能体有关，它是能替用户办事的程序。",
+          "phrases": [
+            {
+              "text": "agent",
+              "pos": "n.",
+              "meaning": "智能体，代理",
+              "note": "AI agent 指能自己执行任务的 AI 程序"
+            },
+            {
+              "text": "program",
+              "pos": "n.",
+              "meaning": "程序"
+            },
+            {
+              "text": "act for",
+              "pos": "phr.",
+              "meaning": "代表……行动"
+            }
+          ]
+        },
+        {
+          "en": "Who is responsible if an agent goes beyond what the user allowed?",
+          "zh": "如果智能体做的事超出了用户允许的范围，由谁负责？",
+          "phrases": [
+            {
+              "text": "responsible",
+              "pos": "adj.",
+              "meaning": "负有责任的"
+            },
+            {
+              "text": "go beyond",
+              "pos": "phr.",
+              "meaning": "超出"
+            },
+            {
+              "text": "allow",
+              "pos": "v.",
+              "meaning": "允许"
+            }
+          ]
+        },
+        {
+          "en": "The paper also asks whether powerful AI models should pass safety tests before release.",
+          "zh": "文件还问，强大的 AI 模型在发布前是否应该通过安全测试。",
+          "phrases": [
+            {
+              "text": "whether",
+              "pos": "conj.",
+              "meaning": "是否"
+            },
+            {
+              "text": "pass",
+              "pos": "v.",
+              "meaning": "通过（测试）"
+            },
+            {
+              "text": "safety test",
+              "pos": "n.",
+              "meaning": "安全测试"
+            },
+            {
+              "text": "release",
+              "pos": "n.",
+              "meaning": "发布"
+            }
+          ]
+        },
+        {
+          "en": "India must also decide if it needs a special AI law.",
+          "zh": "印度还要决定是否需要一部专门的 AI 法律。",
+          "phrases": [
+            {
+              "text": "decide",
+              "pos": "v.",
+              "meaning": "决定"
+            },
+            {
+              "text": "special",
+              "pos": "adj.",
+              "meaning": "专门的"
+            },
+            {
+              "text": "law",
+              "pos": "n.",
+              "meaning": "法律"
+            }
+          ]
+        },
+        {
+          "en": "The paper is only a draft, so nothing has been decided yet.",
+          "zh": "这份文件只是草案，所以目前什么都还没有定下来。",
+          "phrases": [
+            {
+              "text": "draft",
+              "pos": "n.",
+              "meaning": "草案，草稿"
+            },
+            {
+              "text": "yet",
+              "pos": "adv.",
+              "meaning": "还（没有）",
+              "note": "用在否定句末尾"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "Meanwhile, by Friday afternoon President Trump had still not signed the chip bill.",
+          "zh": "与此同时，截至周五下午，特朗普总统仍未签署芯片法案。",
+          "phrases": [
+            {
+              "text": "meanwhile",
+              "pos": "adv.",
+              "meaning": "与此同时"
+            },
+            {
+              "text": "by",
+              "pos": "prep.",
+              "meaning": "到……为止",
+              "note": "by + 时间常和完成时连用"
+            },
+            {
+              "text": "sign",
+              "pos": "v.",
+              "meaning": "签署"
+            }
+          ]
+        },
+        {
+          "en": "The bill limits sales of advanced US chips to China.",
+          "zh": "该法案限制向中国出售美国的先进芯片。",
+          "phrases": [
+            {
+              "text": "limit",
+              "pos": "v.",
+              "meaning": "限制"
+            },
+            {
+              "text": "sales",
+              "pos": "n.",
+              "meaning": "销售"
+            },
+            {
+              "text": "advanced",
+              "pos": "adj.",
+              "meaning": "先进的"
+            }
+          ]
+        },
+        {
+          "en": "China's foreign ministry said again that it will answer with strong countermeasures.",
+          "zh": "中国外交部再次表示，将以有力的反制措施作出回应。",
+          "phrases": [
+            {
+              "text": "foreign ministry",
+              "pos": "n.",
+              "meaning": "外交部"
+            },
+            {
+              "text": "answer",
+              "pos": "v.",
+              "meaning": "回应",
+              "note": "这里不是“回答问题”"
+            },
+            {
+              "text": "countermeasure",
+              "pos": "n.",
+              "meaning": "反制措施"
+            }
+          ]
+        },
+        {
+          "en": "A countermeasure is an action that a country takes to answer another country's action.",
+          "zh": "反制措施是一个国家为回应另一个国家的行动而采取的行动。",
+          "phrases": [
+            {
+              "text": "take an action",
+              "pos": "phr.",
+              "meaning": "采取行动"
+            },
+            {
+              "text": "another",
+              "pos": "adj.",
+              "meaning": "另一个"
+            }
+          ]
+        },
+        {
+          "en": "So far, China has not said what these actions will be.",
+          "zh": "到目前为止，中国还没有说明这些行动具体是什么。",
+          "phrases": [
+            {
+              "text": "so far",
+              "pos": "phr.",
+              "meaning": "到目前为止",
+              "note": "常和现在完成时连用"
+            },
+            {
+              "text": "action",
+              "pos": "n.",
+              "meaning": "行动，措施"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "What should we watch next?",
+          "zh": "接下来要关注什么？",
+          "phrases": [
+            {
+              "text": "watch",
+              "pos": "v.",
+              "meaning": "关注，留意"
+            },
+            {
+              "text": "next",
+              "pos": "adv.",
+              "meaning": "接下来"
+            }
+          ]
+        },
+        {
+          "en": "The first question is whether Trump signs the bill, and how China answers.",
+          "zh": "首先要看特朗普是否签署法案，以及中国如何回应。",
+          "phrases": [
+            {
+              "text": "whether",
+              "pos": "conj.",
+              "meaning": "是否"
+            },
+            {
+              "text": "sign",
+              "pos": "v.",
+              "meaning": "签署"
+            }
+          ]
+        },
+        {
+          "en": "In India, people can send comments on the paper until January 31.",
+          "zh": "在印度，人们可以在 1 月 31 日之前就这份文件提交意见。",
+          "phrases": [
+            {
+              "text": "comment",
+              "pos": "n.",
+              "meaning": "意见，评论"
+            },
+            {
+              "text": "until",
+              "pos": "prep.",
+              "meaning": "直到"
+            }
+          ]
+        },
+        {
+          "en": "SoftBank has not given a new date for the share sale.",
+          "zh": "软银还没有给出股票发售的新日期。",
+          "phrases": [
+            {
+              "text": "give a date",
+              "pos": "phr.",
+              "meaning": "给出日期"
+            },
+            {
+              "text": "share sale",
+              "pos": "n.",
+              "meaning": "股票发售"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "put on hold",
+      "ipa": "/pʊt ɑːn hoʊld/",
+      "pos": "phr.",
+      "meaning": "暂停，搁置",
+      "collocation": "put a plan on hold",
+      "example": "We put our trip on hold because of the bad weather."
+    },
+    {
+      "word": "share",
+      "ipa": "/ʃer/",
+      "pos": "n.",
+      "meaning": "股票，股份",
+      "collocation": "buy shares; sell shares",
+      "example": "She bought some shares in a car company."
+    },
+    {
+      "word": "investor",
+      "ipa": "/ɪnˈvestər/",
+      "pos": "n.",
+      "meaning": "投资者",
+      "collocation": "a large investor; foreign investors",
+      "example": "The new shop is looking for investors."
+    },
+    {
+      "word": "raise",
+      "ipa": "/reɪz/",
+      "pos": "v.",
+      "meaning": "筹集（资金）",
+      "collocation": "raise money; raise funds",
+      "example": "The students raised money for the animal hospital."
+    },
+    {
+      "word": "borrow",
+      "ipa": "/ˈbɑːroʊ/",
+      "pos": "v.",
+      "meaning": "借（入）",
+      "collocation": "borrow money from a bank",
+      "example": "Can I borrow your pen for a minute?"
+    },
+    {
+      "word": "depend on",
+      "ipa": "/dɪˈpend ɑːn/",
+      "pos": "phr.",
+      "meaning": "取决于",
+      "collocation": "depend on the weather",
+      "example": "Our picnic depends on the weather."
+    },
+    {
+      "word": "progress",
+      "ipa": "/ˈprɑːɡres/",
+      "pos": "n.",
+      "meaning": "进展，进步",
+      "collocation": "make progress; slow progress",
+      "example": "He is making good progress in English."
+    },
+    {
+      "word": "ministry",
+      "ipa": "/ˈmɪnɪstri/",
+      "pos": "n.",
+      "meaning": "（政府的）部",
+      "collocation": "the foreign ministry; the health ministry",
+      "example": "The health ministry gave new advice about flu."
+    },
+    {
+      "word": "publish",
+      "ipa": "/ˈpʌblɪʃ/",
+      "pos": "v.",
+      "meaning": "发布，出版",
+      "collocation": "publish a paper; publish a book",
+      "example": "The school will publish the exam dates next week."
+    },
+    {
+      "word": "responsible",
+      "ipa": "/rɪˈspɑːnsəbl/",
+      "pos": "adj.",
+      "meaning": "负有责任的",
+      "collocation": "be responsible for",
+      "example": "Who is responsible for locking the door?"
+    },
+    {
+      "word": "draft",
+      "ipa": "/dræft/",
+      "pos": "n.",
+      "meaning": "草案，草稿",
+      "collocation": "a first draft; a draft plan",
+      "example": "This is only the first draft of my essay."
+    },
+    {
+      "word": "limit",
+      "ipa": "/ˈlɪmɪt/",
+      "pos": "v.",
+      "meaning": "限制",
+      "collocation": "limit sales; limit the number of",
+      "example": "The museum limits the number of visitors each day."
+    },
+    {
+      "word": "countermeasure",
+      "ipa": "/ˈkaʊntərmeʒər/",
+      "pos": "n.",
+      "meaning": "反制措施，对策",
+      "collocation": "take countermeasures",
+      "example": "The city took countermeasures after the flood."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What has SoftBank put on hold?",
+      "options": [
+        "The building work in Ohio",
+        "The share sale of SB Energy",
+        "Its work with OpenAI",
+        "A new AI law in Japan"
+      ],
+      "answer": 1,
+      "explanation": "文中说软银暂停的是 SB Energy 的股票发售（IPO）计划，而建设工作并没有停止。"
+    },
+    {
+      "question": "What does an IPO mean in the article?",
+      "options": [
+        "Borrowing money from a bank",
+        "Building a new data center",
+        "Selling shares to the public for the first time",
+        "Buying another company"
+      ],
+      "answer": 2,
+      "explanation": "文中解释 IPO 是首次向公众出售股票。"
+    },
+    {
+      "question": "When does SB Energy expect the first part of the campus to open?",
+      "options": [
+        "In 2028",
+        "In 2027",
+        "On January 31",
+        "It has not said."
+      ],
+      "answer": 0,
+      "explanation": "文中说该公司仍预计第一期在 2028 年投入使用。"
+    },
+    {
+      "question": "What does India's paper ask about AI agents?",
+      "options": [
+        "How much they should cost",
+        "Which company makes the best one",
+        "Whether students can use them",
+        "Who is responsible if they go beyond what the user allowed"
+      ],
+      "answer": 3,
+      "explanation": "文件提出的问题之一是：智能体超出用户允许的范围时，由谁负责。"
+    },
+    {
+      "question": "What do we know about China's countermeasures so far?",
+      "options": [
+        "China has already started them.",
+        "China has promised them but has not said what they will be.",
+        "China says it will not take any.",
+        "They will begin on January 31."
+      ],
+      "answer": 1,
+      "explanation": "文中说中国再次表示将采取反制措施，但到目前为止没有说明具体是什么。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Investing.com: Softbank puts AI data center IPO plans on hold amid funding questions - Bloomberg",
+      "url": "https://www.investing.com/news/stock-market-news/softbank-puts-ai-data-center-ipo-plans-on-hold-amid-funding-questions-bloomberg-5104060",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Dealroom: SoftBank's SB Energy IPO pause tests $500B Ohio data center plan",
+      "url": "https://dealroom.co/news/184874-softbank-s-sb-energy-ipo-pause-tests-500b-ohio-data-center-plan/",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "IBTimes: SoftBank Puts SB Energy IPO on Hold as Doubts Grow Over AI Megaproject",
+      "url": "https://mx.ibtimes.com/softbank-sb-energy-ipo-ohio-ai-project-8953",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "PPC Land: India asks who pays when an AI agent oversteps",
+      "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/",
+      "date": "2026-12-24"
+    },
+    {
+      "title": "Business Upturn: India considers pre-launch safety tests for powerful AI models under proposed regulatory framework",
+      "url": "https://businessupturn.com/technology/india-may-make-ai-companies-prove-safety-before-launch-meity-seeks-views-on-mandatory-tests-and-liability/",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Tech Times: AI Agent Liability: India Opens Consultation on Who Pays When Agents Exceed User Authority",
+      "url": "https://www.techtimes.com/articles/332985/20261225/ai-agent-liability-india-opens-consultation-who-pays-when-agents-exceed-user-authority.htm",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Al Jazeera: Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "UPI: China again threatens retaliation if Trump signs chip export bill",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/25/threatens-retaliation-Trump-signs-chip-export-bill/4261798231243",
+      "date": "2026-12-25"
+    }
+  ]
+}

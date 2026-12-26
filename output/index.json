@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-25T09:20:09",
+  "updated": "2026-12-26T12:20:22",
   "lessons": [
+    {
+      "id": "2026-12-26-news",
+      "date": "2026-12-26",
+      "level": "B1",
+      "topic": "News brief",
+      "category": "news",
+      "title": {
+        "en": "SoftBank Pauses Its Data Center Share Sale, and India Asks Who Pays for AI Mistakes",
+        "zh": "软银暂停数据中心业务上市，印度就 AI 出错谁担责征求意见"
+      },
+      "summary_en": "SoftBank has put the share sale of its data center company SB Energy on hold because of money worries. India is asking the public how to make rules for AI, and China again promised to answer the US chip bill, which President Trump has not signed yet.",
+      "word_count": 338,
+      "reading_minutes": 2,
+      "duration": 148.995
+    },
     {
       "id": "2026-12-25-news",
       "date": "2026-12-25",
