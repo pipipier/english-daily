@@ -1,0 +1,966 @@
+{
+  "id": "2026-12-28-news",
+  "date": "2026-12-28",
+  "level": "B1",
+  "topic": "News brief",
+  "category": "news",
+  "title": {
+    "en": "Trump Will Let the AI Chip Bill Become Law Without Signing It, and China Warns Bond Traders",
+    "zh": "特朗普将不签字而让 AI 芯片法案生效，中国央行向债市交易者发出警告"
+  },
+  "summary_en": "President Trump will not sign the AI chip bill, but he will let it become law in early January. China's central bank warned big bond investors, Mistral reported a break-in at its coding tools, and the Fed will publish its meeting notes on Wednesday.",
+  "word_count": 342,
+  "reading_minutes": 2,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 144.647,
+    "title": {
+      "start": 0.0,
+      "end": 5.824
+    }
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "President Trump says a new chip bill will become law, but he will not sign it.",
+          "zh": "特朗普总统表示，一项新的芯片法案将成为法律，但他不会签字。",
+          "phrases": [
+            {
+              "text": "bill",
+              "pos": "n.",
+              "meaning": "法案",
+              "note": "这里不是“账单”"
+            },
+            {
+              "text": "become law",
+              "pos": "phr.",
+              "meaning": "成为法律，生效"
+            },
+            {
+              "text": "sign",
+              "pos": "v.",
+              "meaning": "签署，签字"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 7.024,
+            "end": 11.461
+          }
+        },
+        {
+          "en": "China's central bank has also sent a warning to bond traders.",
+          "zh": "中国央行也向债券交易者发出了警告。",
+          "phrases": [
+            {
+              "text": "central bank",
+              "pos": "n.",
+              "meaning": "中央银行，央行"
+            },
+            {
+              "text": "send a warning",
+              "pos": "phr.",
+              "meaning": "发出警告"
+            },
+            {
+              "text": "bond trader",
+              "pos": "n.",
+              "meaning": "债券交易者"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 11.911,
+            "end": 15.837
+          }
+        },
+        {
+          "en": "And the French AI company Mistral told users about a security problem.",
+          "zh": "另外，法国 AI 公司 Mistral 向用户通报了一起安全问题。",
+          "phrases": [
+            {
+              "text": "security",
+              "pos": "n.",
+              "meaning": "安全（防止被入侵）"
+            },
+            {
+              "text": "tell ... about",
+              "pos": "phr.",
+              "meaning": "把……告诉某人"
+            }
+          ],
+          "id": "p1s3",
+          "audio": {
+            "start": 16.287,
+            "end": 21.108
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "sentences": [
+        {
+          "en": "On Sunday, Trump said he would not sign the bill, but he would not block it either.",
+          "zh": "周日，特朗普说他不会签署这项法案，但也不会阻止它。",
+          "phrases": [
+            {
+              "text": "block",
+              "pos": "v.",
+              "meaning": "阻止，否决",
+              "note": "这里不是“街区”"
+            },
+            {
+              "text": "either",
+              "pos": "adv.",
+              "meaning": "也（不）",
+              "note": "用在否定句末尾"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 22.208,
+            "end": 26.795
+          }
+        },
+        {
+          "en": "In the US, a bill can become law without the president's signature after ten days.",
+          "zh": "在美国，法案在十天后可以不经总统签字而成为法律。",
+          "phrases": [
+            {
+              "text": "signature",
+              "pos": "n.",
+              "meaning": "签名，签字",
+              "note": "sign 的名词形式"
+            },
+            {
+              "text": "without",
+              "pos": "prep.",
+              "meaning": "没有，不需要"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 27.245,
+            "end": 32.493
+          }
+        },
+        {
+          "en": "So the new rules should start at the beginning of January.",
+          "zh": "所以新规定应该会在 1 月初开始实施。",
+          "phrases": [
+            {
+              "text": "rule",
+              "pos": "n.",
+              "meaning": "规定，规则"
+            },
+            {
+              "text": "at the beginning of",
+              "pos": "phr.",
+              "meaning": "在……初"
+            },
+            {
+              "text": "should",
+              "pos": "v.",
+              "meaning": "应该会（表示推测）"
+            }
+          ],
+          "id": "p2s3",
+          "audio": {
+            "start": 32.943,
+            "end": 36.015
+          }
+        },
+        {
+          "en": "Nobody in Congress voted against the bill.",
+          "zh": "国会里没有人对这项法案投反对票。",
+          "phrases": [
+            {
+              "text": "Congress",
+              "pos": "n.",
+              "meaning": "（美国）国会"
+            },
+            {
+              "text": "vote against",
+              "pos": "phr.",
+              "meaning": "投票反对"
+            }
+          ],
+          "id": "p2s4",
+          "audio": {
+            "start": 36.465,
+            "end": 39.089
+          }
+        },
+        {
+          "en": "The law stops American companies from selling their most powerful AI chips to China.",
+          "zh": "这项法律禁止美国公司向中国出售它们最强大的 AI 芯片。",
+          "phrases": [
+            {
+              "text": "stop ... from doing",
+              "pos": "phr.",
+              "meaning": "阻止……做某事"
+            },
+            {
+              "text": "powerful",
+              "pos": "adj.",
+              "meaning": "性能强大的"
+            },
+            {
+              "text": "chip",
+              "pos": "n.",
+              "meaning": "芯片"
+            }
+          ],
+          "id": "p2s5",
+          "audio": {
+            "start": 39.539,
+            "end": 44.893
+          }
+        },
+        {
+          "en": "This includes Nvidia's Blackwell chips.",
+          "zh": "其中包括英伟达的 Blackwell 芯片。",
+          "phrases": [
+            {
+              "text": "include",
+              "pos": "v.",
+              "meaning": "包括"
+            },
+            {
+              "text": "Nvidia",
+              "pos": "n.",
+              "meaning": "英伟达（美国芯片公司）"
+            }
+          ],
+          "id": "p2s6",
+          "audio": {
+            "start": 45.343,
+            "end": 47.861
+          }
+        },
+        {
+          "en": "Three days earlier, Trump had promised to sign it.",
+          "zh": "三天前，特朗普还承诺要签署它。",
+          "phrases": [
+            {
+              "text": "promise to do",
+              "pos": "phr.",
+              "meaning": "承诺做某事"
+            },
+            {
+              "text": "three days earlier",
+              "pos": "phr.",
+              "meaning": "三天前",
+              "note": "had promised 是过去完成时，表示更早发生的事"
+            }
+          ],
+          "id": "p2s7",
+          "audio": {
+            "start": 48.311,
+            "end": 51.063
+          }
+        },
+        {
+          "en": "Now he says the law is not necessary and will hurt the relationship with China.",
+          "zh": "现在他说这项法律没有必要，而且会损害与中国的关系。",
+          "phrases": [
+            {
+              "text": "necessary",
+              "pos": "adj.",
+              "meaning": "必要的"
+            },
+            {
+              "text": "hurt",
+              "pos": "v.",
+              "meaning": "损害，伤害"
+            },
+            {
+              "text": "relationship",
+              "pos": "n.",
+              "meaning": "关系"
+            }
+          ],
+          "id": "p2s8",
+          "audio": {
+            "start": 51.513,
+            "end": 56.377
+          }
+        },
+        {
+          "en": "China has already promised to answer it.",
+          "zh": "中国已经表示会作出回应。",
+          "phrases": [
+            {
+              "text": "already",
+              "pos": "adv.",
+              "meaning": "已经"
+            },
+            {
+              "text": "answer",
+              "pos": "v.",
+              "meaning": "回应，反制",
+              "note": "这里不是“回答问题”"
+            }
+          ],
+          "id": "p2s9",
+          "audio": {
+            "start": 56.827,
+            "end": 59.131
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "sentences": [
+        {
+          "en": "In China, the central bank is worried about the bond market.",
+          "zh": "在中国，央行对债券市场感到担忧。",
+          "phrases": [
+            {
+              "text": "be worried about",
+              "pos": "phr.",
+              "meaning": "对……担忧"
+            },
+            {
+              "text": "bond market",
+              "pos": "n.",
+              "meaning": "债券市场"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 60.231,
+            "end": 63.815
+          }
+        },
+        {
+          "en": "A bond is a loan that investors give to a government or a company.",
+          "zh": "债券是投资者借给政府或公司的一笔贷款。",
+          "phrases": [
+            {
+              "text": "bond",
+              "pos": "n.",
+              "meaning": "债券"
+            },
+            {
+              "text": "loan",
+              "pos": "n.",
+              "meaning": "贷款，借款"
+            },
+            {
+              "text": "investor",
+              "pos": "n.",
+              "meaning": "投资者"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 64.265,
+            "end": 68.659
+          }
+        },
+        {
+          "en": "The yield is the money that investors earn from it each year.",
+          "zh": "收益率就是投资者每年从中赚到的钱。",
+          "phrases": [
+            {
+              "text": "yield",
+              "pos": "n.",
+              "meaning": "收益率"
+            },
+            {
+              "text": "earn",
+              "pos": "v.",
+              "meaning": "赚得"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 69.109,
+            "end": 72.757
+          }
+        },
+        {
+          "en": "Recently, the yield on China's ten-year government bond fell below 1.5% for the first time.",
+          "zh": "最近，中国十年期国债的收益率首次跌破 1.5%。",
+          "phrases": [
+            {
+              "text": "recently",
+              "pos": "adv.",
+              "meaning": "最近"
+            },
+            {
+              "text": "government bond",
+              "pos": "n.",
+              "meaning": "国债"
+            },
+            {
+              "text": "fall below",
+              "pos": "phr.",
+              "meaning": "跌破，降到……以下",
+              "note": "fell 是 fall 的过去式"
+            },
+            {
+              "text": "for the first time",
+              "pos": "phr.",
+              "meaning": "第一次"
+            }
+          ],
+          "id": "p3s4",
+          "audio": {
+            "start": 73.207,
+            "end": 80.333
+          }
+        },
+        {
+          "en": "On Friday, the People's Bank of China said it would watch for \"irrational trading\" by big investors.",
+          "zh": "周五，中国人民银行表示将密切留意大型投资者的“非理性交易”。",
+          "phrases": [
+            {
+              "text": "watch for",
+              "pos": "phr.",
+              "meaning": "留意，提防"
+            },
+            {
+              "text": "irrational",
+              "pos": "adj.",
+              "meaning": "不理性的"
+            },
+            {
+              "text": "trading",
+              "pos": "n.",
+              "meaning": "交易"
+            }
+          ],
+          "id": "p3s5",
+          "audio": {
+            "start": 80.783,
+            "end": 86.905
+          }
+        },
+        {
+          "en": "However, it did not announce any new rules.",
+          "zh": "不过，它没有宣布任何新规定。",
+          "phrases": [
+            {
+              "text": "however",
+              "pos": "adv.",
+              "meaning": "然而，不过"
+            },
+            {
+              "text": "announce",
+              "pos": "v.",
+              "meaning": "宣布"
+            }
+          ],
+          "id": "p3s6",
+          "audio": {
+            "start": 87.355,
+            "end": 89.873
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Mistral, a French AI company, spoke on Sunday about a break-in at its coding tools.",
+          "zh": "法国 AI 公司 Mistral 周日公开说明了旗下编程工具遭入侵一事。",
+          "phrases": [
+            {
+              "text": "break-in",
+              "pos": "n.",
+              "meaning": "非法闯入，入侵"
+            },
+            {
+              "text": "coding tool",
+              "pos": "n.",
+              "meaning": "编程工具"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 90.973,
+            "end": 96.626
+          }
+        },
+        {
+          "en": "Someone from outside got into some of its Vibe \"sandboxes\" on November 3 and 4.",
+          "zh": "11 月 3 日和 4 日，有外部人员进入了它的部分 Vibe“沙箱”。",
+          "phrases": [
+            {
+              "text": "get into",
+              "pos": "phr.",
+              "meaning": "进入，闯入"
+            },
+            {
+              "text": "sandbox",
+              "pos": "n.",
+              "meaning": "沙箱（隔离的运行环境）"
+            },
+            {
+              "text": "from outside",
+              "pos": "phr.",
+              "meaning": "来自外部的"
+            }
+          ],
+          "id": "p4s2",
+          "audio": {
+            "start": 97.076,
+            "end": 102.409
+          }
+        },
+        {
+          "en": "A sandbox is a closed space where a user's code can run safely.",
+          "zh": "沙箱是一个封闭的空间，用户的代码可以在里面安全地运行。",
+          "phrases": [
+            {
+              "text": "closed space",
+              "pos": "n.",
+              "meaning": "封闭的空间"
+            },
+            {
+              "text": "run",
+              "pos": "v.",
+              "meaning": "（程序）运行",
+              "note": "这里不是“跑步”"
+            },
+            {
+              "text": "safely",
+              "pos": "adv.",
+              "meaning": "安全地"
+            }
+          ],
+          "id": "p4s3",
+          "audio": {
+            "start": 102.859,
+            "end": 107.062
+          }
+        },
+        {
+          "en": "Mistral said only a limited number of sandboxes were affected.",
+          "zh": "Mistral 说只有数量有限的沙箱受到影响。",
+          "phrases": [
+            {
+              "text": "a limited number of",
+              "pos": "phr.",
+              "meaning": "数量有限的"
+            },
+            {
+              "text": "affect",
+              "pos": "v.",
+              "meaning": "影响",
+              "note": "were affected 是被动语态"
+            }
+          ],
+          "id": "p4s4",
+          "audio": {
+            "start": 107.512,
+            "end": 111.544
+          }
+        },
+        {
+          "en": "But the intruder may have seen users' code, files and chat history.",
+          "zh": "但入侵者可能看到了用户的代码、文件和聊天记录。",
+          "phrases": [
+            {
+              "text": "intruder",
+              "pos": "n.",
+              "meaning": "入侵者"
+            },
+            {
+              "text": "may have seen",
+              "pos": "phr.",
+              "meaning": "可能已经看到",
+              "note": "may have + 过去分词，表示对过去的推测"
+            },
+            {
+              "text": "chat history",
+              "pos": "n.",
+              "meaning": "聊天记录"
+            }
+          ],
+          "id": "p4s5",
+          "audio": {
+            "start": 111.994,
+            "end": 116.154
+          }
+        },
+        {
+          "en": "The company said it cannot be sure what was copied.",
+          "zh": "该公司说，它无法确定哪些内容被复制了。",
+          "phrases": [
+            {
+              "text": "be sure",
+              "pos": "phr.",
+              "meaning": "确定"
+            },
+            {
+              "text": "copy",
+              "pos": "v.",
+              "meaning": "复制"
+            }
+          ],
+          "id": "p4s6",
+          "audio": {
+            "start": 116.604,
+            "end": 119.399
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "sentences": [
+        {
+          "en": "What should we watch next?",
+          "zh": "接下来要关注什么？",
+          "phrases": [
+            {
+              "text": "watch",
+              "pos": "v.",
+              "meaning": "关注，留意"
+            },
+            {
+              "text": "next",
+              "pos": "adv.",
+              "meaning": "接下来"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 120.499,
+            "end": 121.992
+          }
+        },
+        {
+          "en": "On Wednesday, the US central bank, the Fed, will publish notes from its December meeting.",
+          "zh": "周三，美国的中央银行美联储将公布 12 月会议的纪要。",
+          "phrases": [
+            {
+              "text": "the Fed",
+              "pos": "n.",
+              "meaning": "美联储",
+              "note": "Federal Reserve 的简称"
+            },
+            {
+              "text": "publish",
+              "pos": "v.",
+              "meaning": "公布，发布"
+            },
+            {
+              "text": "notes",
+              "pos": "n.",
+              "meaning": "记录，纪要"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 122.442,
+            "end": 127.989
+          }
+        },
+        {
+          "en": "At that meeting, it raised its interest rate to between 4% and 4.25%.",
+          "zh": "在那次会议上，它把利率上调到了 4% 至 4.25% 之间。",
+          "phrases": [
+            {
+              "text": "raise",
+              "pos": "v.",
+              "meaning": "提高，上调"
+            },
+            {
+              "text": "interest rate",
+              "pos": "n.",
+              "meaning": "利率"
+            },
+            {
+              "text": "between ... and ...",
+              "pos": "phr.",
+              "meaning": "在……和……之间"
+            }
+          ],
+          "id": "p5s3",
+          "audio": {
+            "start": 128.439,
+            "end": 134.455
+          }
+        },
+        {
+          "en": "Investors want to know if more increases will come in 2027.",
+          "zh": "投资者想知道 2027 年是否还会继续加息。",
+          "phrases": [
+            {
+              "text": "increase",
+              "pos": "n.",
+              "meaning": "上调，增加",
+              "note": "这里是名词"
+            },
+            {
+              "text": "if",
+              "pos": "conj.",
+              "meaning": "是否",
+              "note": "这里不是“如果”"
+            }
+          ],
+          "id": "p5s4",
+          "audio": {
+            "start": 134.905,
+            "end": 139.619
+          }
+        },
+        {
+          "en": "We will also see how China answers the chip law when it starts.",
+          "zh": "我们还会看到，芯片法律生效时中国会如何回应。",
+          "phrases": [
+            {
+              "text": "law",
+              "pos": "n.",
+              "meaning": "法律"
+            },
+            {
+              "text": "when it starts",
+              "pos": "phr.",
+              "meaning": "当它开始实施时"
+            }
+          ],
+          "id": "p5s5",
+          "audio": {
+            "start": 140.069,
+            "end": 143.547
+          }
+        }
+      ],
+      "id": "p5"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "bill",
+      "ipa": "/bɪl/",
+      "pos": "n.",
+      "meaning": "法案",
+      "collocation": "pass a bill; sign a bill",
+      "example": "The government wants to pass a new bill about school meals."
+    },
+    {
+      "word": "signature",
+      "ipa": "/ˈsɪɡnətʃər/",
+      "pos": "n.",
+      "meaning": "签名，签字",
+      "collocation": "without a signature; put your signature on",
+      "example": "Please put your signature at the bottom of the form."
+    },
+    {
+      "word": "block",
+      "ipa": "/blɑːk/",
+      "pos": "v.",
+      "meaning": "阻止，挡住",
+      "collocation": "block a plan; block the road",
+      "example": "A fallen tree blocked the road this morning."
+    },
+    {
+      "word": "vote against",
+      "ipa": "/voʊt əˈɡenst/",
+      "pos": "phr.",
+      "meaning": "投票反对",
+      "collocation": "vote against a plan",
+      "example": "Only two members voted against the idea."
+    },
+    {
+      "word": "necessary",
+      "ipa": "/ˈnesəseri/",
+      "pos": "adj.",
+      "meaning": "必要的",
+      "collocation": "if necessary; it is necessary to",
+      "example": "It is not necessary to bring your own lunch."
+    },
+    {
+      "word": "relationship",
+      "ipa": "/rɪˈleɪʃnʃɪp/",
+      "pos": "n.",
+      "meaning": "关系",
+      "collocation": "a good relationship with",
+      "example": "She has a good relationship with her neighbors."
+    },
+    {
+      "word": "bond",
+      "ipa": "/bɑːnd/",
+      "pos": "n.",
+      "meaning": "债券",
+      "collocation": "government bond; buy bonds",
+      "example": "My uncle keeps some of his savings in government bonds."
+    },
+    {
+      "word": "loan",
+      "ipa": "/loʊn/",
+      "pos": "n.",
+      "meaning": "贷款",
+      "collocation": "take out a loan; pay back a loan",
+      "example": "They took out a loan to buy their first car."
+    },
+    {
+      "word": "yield",
+      "ipa": "/jiːld/",
+      "pos": "n.",
+      "meaning": "收益率",
+      "collocation": "bond yield; a low yield",
+      "example": "This savings plan has a yield of two percent a year."
+    },
+    {
+      "word": "announce",
+      "ipa": "/əˈnaʊns/",
+      "pos": "v.",
+      "meaning": "宣布",
+      "collocation": "announce a plan; announce that",
+      "example": "The school announced the exam dates yesterday."
+    },
+    {
+      "word": "break-in",
+      "ipa": "/ˈbreɪk ɪn/",
+      "pos": "n.",
+      "meaning": "非法闯入，入侵",
+      "collocation": "a break-in at",
+      "example": "There was a break-in at the shop last night."
+    },
+    {
+      "word": "affect",
+      "ipa": "/əˈfekt/",
+      "pos": "v.",
+      "meaning": "影响",
+      "collocation": "be affected by",
+      "example": "The bad weather affected all the flights."
+    },
+    {
+      "word": "interest rate",
+      "ipa": "/ˈɪntrəst reɪt/",
+      "pos": "n.",
+      "meaning": "利率",
+      "collocation": "raise interest rates",
+      "example": "When interest rates go up, loans cost more."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What will President Trump do with the chip bill?",
+      "options": [
+        "He will sign it this week.",
+        "He will block it.",
+        "He will not sign it, but he will let it become law.",
+        "He will send it back to Congress."
+      ],
+      "answer": 2,
+      "explanation": "文中说特朗普不会签字，但也不会阻止，法案将在不签字的情况下成为法律。"
+    },
+    {
+      "question": "What does the new law stop American companies from doing?",
+      "options": [
+        "Selling their most powerful AI chips to China",
+        "Buying chips from China",
+        "Building factories in the US",
+        "Selling any products to China"
+      ],
+      "answer": 0,
+      "explanation": "文中说这项法律禁止美国公司向中国出售最强大的 AI 芯片，包括英伟达的 Blackwell 芯片。"
+    },
+    {
+      "question": "What happened to the yield on China's ten-year government bond?",
+      "options": [
+        "It rose above 4%.",
+        "It fell below 1.5% for the first time.",
+        "It did not change.",
+        "It doubled."
+      ],
+      "answer": 1,
+      "explanation": "文中说中国十年期国债收益率首次跌破 1.5%。"
+    },
+    {
+      "question": "What did Mistral say about the break-in?",
+      "options": [
+        "All of its users were affected.",
+        "Nothing could have been seen.",
+        "It happened in December.",
+        "It cannot be sure what was copied."
+      ],
+      "answer": 3,
+      "explanation": "Mistral 说只有数量有限的沙箱受影响，事情发生在 11 月 3 日和 4 日，但它无法确定哪些内容被复制了。"
+    },
+    {
+      "question": "What will the Fed publish on Wednesday?",
+      "options": [
+        "A new interest rate",
+        "Notes from its December meeting",
+        "A report about AI chips",
+        "New rules for bond traders"
+      ],
+      "answer": 1,
+      "explanation": "最后一段说美联储周三将公布 12 月会议的纪要。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "CNBC: Trump says he will let export-control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "NBC News: In a reversal, Trump says he will not sign export control bill but will allow it to become law",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Reuters (via Investing.com): Trump won't sign China AI chip bill but will let it become law",
+      "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Business Today: Trump refuses to sign China chip export control bill but will let it become law without veto",
+      "url": "https://www.businesstoday.in/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "The News International: China central bank vows market stability and ample liquidity as bond yields slide",
+      "url": "https://thenews.com.pk/latest/1429040-china-central-bank-vows-market-stability-and-ample-liquidity-as-bond-yields-slide",
+      "date": "2026-12-25"
+    },
+    {
+      "title": "Business Upturn: China's central bank warns of bond-market risks after yields hit record lows",
+      "url": "https://businessupturn.com/usa/money/chinas-central-bank-warns-of-bond-market-risks-after-yields-hit-record-lows-what-is-worrying-beijing/",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Startup Fortune: China's central bank warns bond investors as yields sit near record lows",
+      "url": "https://startupfortune.com/chinas-central-bank-warns-bond-investors-as-yields-sit-near-record-lows/",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "The Hacker News: Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Startup Fortune: Mistral AI says an intruder got into some users' Vibe coding sandboxes",
+      "url": "https://startupfortune.com/mistral-ai-says-an-intruder-got-into-some-users-vibe-coding-sandboxes/",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "Business Recorder (Reuters): Wall Street Week Ahead: Investors eye Fed minutes to close out volatile US stocks year",
+      "url": "https://www.brecorder.com/news/40455582/wall-street-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year",
+      "date": "2026-12-27"
+    },
+    {
+      "title": "FX Empire: The Week Ahead: Fed Minutes Test Stock Market Recovery in Holiday-Shortened Week",
+      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-minutes-test-stock-market-recovery-in-holiday-shortened-week-1655502",
+      "date": "2026-12-27"
+    }
+  ]
+}

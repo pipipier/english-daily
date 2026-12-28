@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-27T12:12:08",
+  "updated": "2026-12-28T09:18:34",
   "lessons": [
+    {
+      "id": "2026-12-28-news",
+      "date": "2026-12-28",
+      "level": "B1",
+      "topic": "News brief",
+      "category": "news",
+      "title": {
+        "en": "Trump Will Let the AI Chip Bill Become Law Without Signing It, and China Warns Bond Traders",
+        "zh": "特朗普将不签字而让 AI 芯片法案生效，中国央行向债市交易者发出警告"
+      },
+      "summary_en": "President Trump will not sign the AI chip bill, but he will let it become law in early January. China's central bank warned big bond investors, Mistral reported a break-in at its coding tools, and the Fed will publish its meeting notes on Wednesday.",
+      "word_count": 342,
+      "reading_minutes": 2,
+      "duration": 144.647
+    },
     {
       "id": "2026-12-27-news",
       "date": "2026-12-27",
