@@ -94,17 +94,20 @@ body.lesson main { padding-bottom: calc(var(--bar-h) + var(--safe-b) + 40px); }
 .sources ul { margin: 0; padding-left: 1.2em; font-size: .85rem; line-height: 1.6; }
 .sources a { color: var(--pencil); word-break: break-word; }
 /* 荧光笔：正在播放的句子从左到右、逐行划过 */
-.sent .en {
+.sent .en, body.lang-zh .sent:not(.peek, .revealed) .zh-text {
   background: linear-gradient(transparent 52%, var(--marker) 52%, var(--marker) 94%, transparent 94%) no-repeat 0 0 / 0% 100%;
   transition: background-size .7s ease-out;
 }
-.sent.current .en { background-size: 100% 100%; }
+.sent.current .en, body.lang-zh .sent.current:not(.peek, .revealed) .zh-text { background-size: 100% 100%; }
 .phrase {
   text-decoration: underline dotted var(--pen); text-decoration-thickness: 2px;
   text-underline-offset: 4px; cursor: pointer;
 }
 .sent .zh { display: none; font-family: var(--sans); font-size: .95rem; line-height: 1.6; color: var(--pencil); margin: 4px 0 6px; }
-body.zh-on .sent .zh, .sent.zh-one .zh { display: block; }
+body.lang-both .sent .zh, body.lang-zh .sent .zh, .sent.peek .zh { display: block; }
+/* 只看中文：藏起英文和重点词句，长按某句（.peek）才显示；没有译文的句子照常显示英文 */
+body.lang-zh .sent.has-zh:not(.peek, .revealed) :is(.en, .zh-phrases) { display: none; }
+body.lang-zh .sent.has-zh:not(.peek, .revealed) .zh { font-size: 1.1rem; line-height: 1.75; color: var(--ink); margin: 0; }
 .zh-phrases { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: .82rem; }
 .zh-phrase { padding: 2px 9px; border-radius: 6px; background: var(--pen-soft); color: var(--ink); cursor: pointer; }
 .zh-phrase b { color: var(--pen); font-weight: 600; }
@@ -144,10 +147,10 @@ body.zh-on .sent .zh, .sent.zh-one .zh { display: block; }
   background: var(--pen-soft); color: var(--pen); font-weight: 600; cursor: pointer;
 }
 .playbar .play { width: 48px; height: 48px; border-radius: 24px; background: var(--pen); color: #fff; font-size: 1.05rem; }
-@media (prefers-color-scheme: dark) { .playbar .play, .playbar .zh-toggle[aria-pressed="true"] { color: var(--paper); } }
+@media (prefers-color-scheme: dark) { .playbar .play, .playbar .lang-toggle[aria-pressed="true"] { color: var(--paper); } }
 .playbar input[type="range"] { flex: 1; min-width: 0; accent-color: var(--pen); }
 .playbar .time { font-size: .75rem; color: var(--pencil); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.playbar .zh-toggle[aria-pressed="true"] { background: var(--pen); color: #fff; }
+.playbar .lang-toggle[aria-pressed="true"] { background: var(--pen); color: #fff; }
 
 /* 短语卡片：从底部滑出 */
 .sheet-backdrop { position: fixed; inset: 0; z-index: 20; background: rgba(12, 16, 22, .38); animation: fade .2s ease-out; }
@@ -184,7 +187,7 @@ body.zh-on .sent .zh, .sent.zh-one .zh { display: block; }
 .chip[aria-pressed="true"] { border-color: var(--pen); background: var(--pen-soft); color: var(--pen); }
 .practice .hint { font-size: .8rem; color: var(--pencil); }
 /* 盲听：英文换成横线占位，长按某句才显示 */
-body.blind .sent:not(.revealed) .en, body.blind .sent:not(.revealed) .zh { display: none; }
+body.blind .sent:not(.revealed) :is(.en, .zh) { display: none !important; }
 body.blind .sent:not(.revealed)::before {
   content: ""; display: block; height: .7em; margin: .55em 0; border-radius: 4px; background: var(--rule);
   transition: background-color .3s;
@@ -286,7 +289,7 @@ body.words-open .words { transform: none; visibility: visible; }
 
 @media (prefers-reduced-motion: reduce) {
   .words { transition: none; }
-  .sent .en { transition: none; }
+  .sent .en, body.lang-zh .sent .zh-text { transition: none !important; }
   .sheet, .sheet-backdrop { animation: none; }
 }
 
@@ -307,8 +310,8 @@ body.words-open .words { transform: none; visibility: visible; }
   .article { font-size: 12pt; line-height: 1.7; }
   .para { margin-bottom: 4mm; }
   .sent { padding: 0; break-inside: avoid; }
-  .sent .en, .sent.current .en { background: none; }
-  body.blind .sent:not(.revealed) .en { display: inline; }
+  .sent .en, .sent .zh-text { background: none !important; }
+  body.blind .sent:not(.revealed) .en, body.print-en .sent .en { display: inline !important; }
   body.blind .sent:not(.revealed)::before { content: none; }
   .phrase { text-decoration: none; }
   body.print-en .sent .zh { display: none !important; }

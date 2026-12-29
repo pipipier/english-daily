@@ -39,7 +39,7 @@ test('损坏或类型不对的数据返回默认值', () => {
   }));
   assert.deepEqual(store.allProgress(), {});
   assert.deepEqual(store.getWords(), []);
-  assert.deepEqual(store.getPrefs(), { showZh: false, rate: 1, blind: false, loop: false, repeat: 'off' });
+  assert.deepEqual(store.getPrefs(), { lang: 'en', rate: 1, blind: false, loop: false, repeat: 'off' });
 });
 
 test('storage 为 null 时仅在本次会话内存中保存', () => {
@@ -52,9 +52,9 @@ test('storage 为 null 时仅在本次会话内存中保存', () => {
 
 test('storage 为 null：偏好可开可关，测验能算分，收藏可取消', () => {
   const store = createStore(null, { now: fixedNow });
-  store.setPrefs({ showZh: true });
-  store.setPrefs({ showZh: false });
-  assert.equal(store.getPrefs().showZh, false);
+  store.setPrefs({ lang: 'zh' });
+  store.setPrefs({ lang: 'en' });
+  assert.equal(store.getPrefs().lang, 'en');
   store.saveAnswer('d1', 0, 1, KEY);
   store.saveAnswer('d1', 1, 0, KEY);
   const rec = store.saveAnswer('d1', 2, 0, KEY);
@@ -79,7 +79,7 @@ test('setItem 抛错时静默忽略', () => {
   const storage = memoryStorage();
   storage.setItem = () => { throw new Error('QuotaExceeded'); };
   const store = createStore(storage);
-  assert.doesNotThrow(() => store.setPrefs({ showZh: true }));
+  assert.doesNotThrow(() => store.setPrefs({ lang: 'zh' }));
 });
 
 test('收藏生词按 word + lessonId 去重，可取消', () => {
@@ -96,6 +96,14 @@ test('收藏生词按 word + lessonId 去重，可取消', () => {
 
 test('偏好与默认值合并', () => {
   const store = createStore(memoryStorage());
-  assert.deepEqual(store.setPrefs({ showZh: true }), { showZh: true, rate: 1, blind: false, loop: false, repeat: 'off' });
-  assert.deepEqual(store.getPrefs(), { showZh: true, rate: 1, blind: false, loop: false, repeat: 'off' });
+  assert.deepEqual(store.setPrefs({ lang: 'zh' }), { lang: 'zh', rate: 1, blind: false, loop: false, repeat: 'off' });
+  assert.deepEqual(store.getPrefs(), { lang: 'zh', rate: 1, blind: false, loop: false, repeat: 'off' });
+});
+
+test('旧的「显示中文」设置换成中英文；不认识的语言回到英文', () => {
+  const lang = (prefs) => createStore(memoryStorage({ 'ed:prefs': JSON.stringify(prefs) })).getPrefs().lang;
+  assert.equal(lang({ showZh: true }), 'both');
+  assert.equal(lang({ showZh: false }), 'en');
+  assert.equal(lang({ showZh: true, lang: 'zh' }), 'zh');
+  assert.equal(lang({ lang: 'fr' }), 'en');
 });

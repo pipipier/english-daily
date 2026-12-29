@@ -109,6 +109,12 @@ function renderPracticeBar() {
     el('span', { class: 'hint', id: 'practice-hint', role: 'status' }, '点句子播放这一句'));
 }
 
+const NO_AUDIO_HINT = {
+  en: '长按句子看这一句的中文，点划线词看释义',
+  both: '点划线词看释义',
+  zh: '长按句子看这一句的英文',
+};
+
 function applyPractice() {
   const prefs = store.getPrefs();
   const blind = prefs.blind && hasAudio; // 没有音频就没有盲听
@@ -129,7 +135,7 @@ function applyPractice() {
   playback.player.setRepeatOne(mode === 'one');
   // 按钮只有图标，所以提示里写出开着的功能叫什么
   const hints = [blind ? '盲听：先听，长按句子看原文' : null, REPEAT[mode].hint].filter(Boolean);
-  document.getElementById('practice-hint').textContent = !hasAudio ? '长按句子看这一句的中文，点划线词看释义'
+  document.getElementById('practice-hint').textContent = !hasAudio ? NO_AUDIO_HINT[prefs.lang]
     : hints.join('；') || '点句子播放这一句';
 }
 
@@ -155,8 +161,9 @@ function renderSentence(s) {
     ? el('ul', { class: 'zh-phrases' }, s.phrases.map((p, i) => el('li', { class: 'zh-phrase', 'data-phrase': i },
       el('b', {}, p.text), p.pos ? ` ${p.pos} ` : ' ', p.meaning ?? '')))
     : null;
-  const zh = s.zh || phrases ? el('div', { class: 'zh' }, s.zh ? el('div', {}, s.zh) : null, phrases) : null;
-  return el('div', { class: s.audio ? 'sent' : 'sent no-audio', 'data-id': s.id }, en, zh);
+  const zh = s.zh || phrases ? el('div', { class: 'zh' }, s.zh ? el('span', { class: 'zh-text' }, s.zh) : null, phrases) : null;
+  const cls = ['sent', s.audio ? null : 'no-audio', s.zh ? 'has-zh' : null].filter(Boolean).join(' ');
+  return el('div', { class: cls, 'data-id': s.id }, en, zh);
 }
 
 function renderArticle(a) {
@@ -166,7 +173,7 @@ function renderArticle(a) {
       p.sentences.map(renderSentence))));
   const byId = new Map(a.paragraphs.flatMap((p) => p.sentences).map((s) => [s.id, s]));
 
-  // 长按（≥500ms）：只显示/隐藏这一句的中文；长按后的那次 click 被忽略
+  // 长按（≥500ms）：只显示/隐藏这一句的另一种语言；长按后的那次 click 被忽略
   let timer = null;
   let suppressClick = false;
   let startX = 0;
@@ -182,7 +189,7 @@ function renderArticle(a) {
       timer = null;
       suppressClick = true;
       if (document.body.classList.contains('blind') && !sentEl.classList.contains('revealed')) sentEl.classList.add('revealed');
-      else sentEl.classList.toggle('zh-one');
+      else sentEl.classList.toggle('peek');
     }, 500);
   });
   wrap.addEventListener('pointermove', (e) => {
@@ -207,14 +214,33 @@ function renderArticle(a) {
   return wrap;
 }
 
-function setupZh() {
-  const btn = document.getElementById('btn-zh');
-  const apply = (on) => {
-    document.body.classList.toggle('zh-on', on);
-    btn.setAttribute('aria-pressed', String(on));
-  };
-  apply(store.getPrefs().showZh);
-  btn.addEventListener('click', () => apply(store.setPrefs({ showZh: !store.getPrefs().showZh }).showZh));
+// 正文显示什么语言：点一下换一种，英文 → 中英文 → 中文
+const LANG = {
+  en: { icon: 'lang-en', label: '显示：英文' },
+  both: { icon: 'lang-both', label: '显示：中英文' },
+  zh: { icon: 'lang-zh', label: '显示：中文' },
+};
+const LANG_ORDER = Object.keys(LANG);
+
+function applyLang() {
+  const { lang } = store.getPrefs();
+  const btn = document.getElementById('btn-lang');
+  for (const l of LANG_ORDER) document.body.classList.toggle(`lang-${l}`, l === lang);
+  document.querySelectorAll('.sent.peek').forEach((n) => n.classList.remove('peek'));
+  btn.setAttribute('aria-pressed', String(lang !== 'en'));
+  btn.setAttribute('aria-label', LANG[lang].label);
+  btn.title = `${LANG[lang].label}（点一下切换）`;
+  btn.replaceChildren(icon(LANG[lang].icon));
+}
+
+function setupLang() {
+  applyLang();
+  document.getElementById('btn-lang').addEventListener('click', () => {
+    const { lang } = store.getPrefs();
+    store.setPrefs({ lang: LANG_ORDER[(LANG_ORDER.indexOf(lang) + 1) % LANG_ORDER.length] });
+    applyLang();
+    applyPractice();
+  });
 }
 
 // 导出 PDF：用浏览器的打印功能，选「存储为 PDF」；打印样式见 style.css 的 @media print
@@ -281,7 +307,7 @@ function setupSheet() {
 }
 
 // 只绑定一次的控件
-setupZh();
+setupLang();
 setupSheet();
 setupExport();
 document.getElementById('playbar').hidden = false;

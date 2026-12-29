@@ -3,7 +3,8 @@
 import { localDate, nextReview, isDue } from './study.js';
 
 const PREFIX = 'ed:';
-const DEFAULT_PREFS = { showZh: false, rate: 1, blind: false, loop: false, repeat: 'off' };
+const LANGS = ['en', 'both', 'zh']; // 正文显示：英文 / 中英文 / 中文
+const DEFAULT_PREFS = { lang: 'en', rate: 1, blind: false, loop: false, repeat: 'off' };
 
 export function defaultStorage() {
   try {
@@ -46,7 +47,13 @@ export function createStore(storage, { now = () => new Date().toISOString(), tod
 
   const readProgress = () => read('progress', isPlainObject, {});
   const readWords = () => read('words', Array.isArray, []);
-  const getPrefs = () => ({ ...DEFAULT_PREFS, ...read('prefs', isPlainObject, {}) });
+  function getPrefs() {
+    // 旧版只有「显示中文」开关 showZh：开着的换成中英文
+    const { showZh, ...saved } = read('prefs', isPlainObject, {});
+    const prefs = { ...DEFAULT_PREFS, ...(showZh === true ? { lang: 'both' } : {}), ...saved };
+    if (!LANGS.includes(prefs.lang)) prefs.lang = DEFAULT_PREFS.lang;
+    return prefs;
+  }
 
   function updateLesson(id, fn) {
     const all = readProgress();
