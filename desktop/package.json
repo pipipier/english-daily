@@ -1,0 +1,22 @@
+{
+  "name": "english-daily-desktop",
+  "productName": "English Daily",
+  "version": "0.1.0",
+  "description": "English Daily 桌面版：在线课程 + 悬浮字幕",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --mac --arm64"
+  },
+  "build": {
+    "appId": "io.github.pipipier.english-daily",
+    "productName": "English Daily",
+    "files": ["main.js", "site-preload.js", "overlay-preload.js", "overlay.html", "overlay.css", "overlay.js", "offline.html", "settings-preload.js", "settings.html", "settings.css", "settings.js", "trayTemplate.png", "trayTemplate@2x.png"],
+    "mac": { "target": ["dmg"], "category": "public.app-category.education" }
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}

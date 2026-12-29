@@ -1,0 +1,46 @@
+/* 颜色、字号、字体都由设置窗口决定，overlay.js 把它们写进这些变量 */
+:root {
+  --size: 28px;
+  --weight: 600;
+  --font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --text: #ffffff;
+  --read: #ffe066;
+  --zh: #e5e7ea;
+  --bg: transparent;
+  --align: center;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: transparent; overflow: hidden; user-select: none; }
+body { font-family: var(--font); color: var(--text); }
+
+/* 没锁定时整块可以拖；锁定后鼠标穿透 */
+.panel {
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: var(--bg);
+  text-align: var(--align);
+  -webkit-app-region: drag;
+}
+
+.en { font-size: var(--size); font-weight: var(--weight); line-height: 1.35; text-wrap: balance; }
+.en .w { color: var(--text); transition: color .12s linear; }
+.en .w.read { color: var(--read); }
+.en.idle { font-weight: 400; font-size: calc(var(--size) * .7); opacity: .8; }
+.zh { margin-top: 4px; font-size: calc(var(--size) * .62); line-height: 1.4; color: var(--zh); text-wrap: balance; }
+
+/* 重点短语：和网页一样用虚线标出来 */
+.en .ph { text-decoration: underline dotted var(--read); text-decoration-thickness: .07em; text-underline-offset: .2em; }
+/* 短语释义：跟着中文一起显示 */
+.phrases { display: flex; flex-wrap: wrap; justify-content: var(--justify, center); gap: 2px 18px; margin-top: 6px; font-size: calc(var(--size) * .5); line-height: 1.4; color: var(--zh); }
+.phrases:empty { display: none; }
+.phrases b { color: var(--read); font-weight: 600; margin-right: .4em; }
+
+body.lang-en .zh, body.lang-en .phrases { display: none; }
+body.lang-zh .en:not(.idle) { display: none; }
+body.lang-zh .zh { margin-top: 0; font-size: calc(var(--size) * .9); font-weight: var(--weight); }
+
+/* 可选的描边：没有背景时，让文字在任何壁纸上都看得清 */
+body.outline .en, body.outline .zh, body.outline .phrases {
+  text-shadow: 0 0 2px #000, 0 0 4px rgba(0, 0, 0, .9), 0 1px 6px rgba(0, 0, 0, .7);
+}

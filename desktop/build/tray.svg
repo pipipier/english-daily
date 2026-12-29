@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="1024" height="1024">
+  <!-- 菜单栏模板图标：只用黑色和透明度，系统会按深浅色菜单栏自动反色 -->
+  <text x="18" y="22.5" text-anchor="middle" font-family="Charter, Georgia, serif" font-weight="700" font-size="25" fill="#000">E</text>
+  <rect x="5" y="26.5" width="26" height="3.4" rx="1.7" fill="#000" fill-opacity=".45"/>
+  <rect x="5" y="26.5" width="15" height="3.4" rx="1.7" fill="#000"/>
+</svg>

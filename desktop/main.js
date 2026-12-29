@@ -1,0 +1,444 @@
+// English Daily 桌面版：主窗口直接打开线上站点，另开一个置顶的透明悬浮窗显示当前朗读的句子
+const { app, BrowserWindow, Menu, Tray, globalShortcut, ipcMain, nativeImage, screen, shell, systemPreferences } = require('electron');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const SITE = 'https://pipipier.github.io/english-daily/';
+const LANGS = ['both', 'en', 'zh'];
+
+let mainWin = null;
+let overlayWin = null;
+let settingsWin = null;
+let tray = null;
+let quitting = false;
+let lastState = null;
+
+// ---------- 设置：存在 userData/settings.json，设置窗口改、悬浮窗用 ----------
+const DEFAULTS = {
+  visible: true,
+  locked: false,
+  lang: 'both',        // 悬浮窗显示：中英 / 英文 / 中文
+  fontSize: 28,
+  font: 'system',
+  bold: true,
+  align: 'center',
+  textColor: '#ffffff',
+  readColor: '#ffe066', // 已经读过的词
+  zhColor: '#e5e7ea',
+  bgColor: '#13171c',
+  bgOpacity: 0,
+  outline: false,       // 文字描边
+  karaoke: true,        // 按朗读进度逐词变色
+};
+
+const bool = (v) => typeof v === 'boolean';
+const oneOf = (...list) => (v) => list.includes(v);
+const between = (min, max) => (v) => typeof v === 'number' && v >= min && v <= max;
+const hex = (v) => typeof v === 'string' && /^#[0-9a-f]{6}$/i.test(v);
+const VALID = {
+  visible: bool,
+  locked: bool,
+  lang: oneOf(...LANGS),
+  fontSize: between(14, 72),
+  font: oneOf('system', 'serif', 'rounded', 'mono'),
+  bold: bool,
+  align: oneOf('left', 'center', 'right'),
+  textColor: hex,
+  readColor: hex,
+  zhColor: hex,
+  bgColor: hex,
+  bgOpacity: between(0, 1),
+  outline: bool,
+  karaoke: bool,
+};
+
+const settingsFile = () => path.join(app.getPath('userData'), 'settings.json');
+const settings = { ...DEFAULTS, bounds: null };
+
+// 只接受认识的、合法的值；返回有没有改动
+function patchSettings(patch) {
+  let changed = false;
+  for (const [key, value] of Object.entries(patch ?? {})) {
+    if (VALID[key]?.(value) && settings[key] !== value) {
+      settings[key] = value;
+      changed = true;
+    }
+  }
+  return changed;
+}
+
+function loadSettings() {
+  try {
+    const saved = JSON.parse(fs.readFileSync(settingsFile(), 'utf8'));
+    patchSettings(saved);
+    const b = saved.bounds;
+    if (b && ['x', 'y', 'width', 'height'].every((k) => Number.isFinite(b[k]))) settings.bounds = b;
+  } catch { /* 第一次运行没有文件 */ }
+}
+
+let saveTimer = null;
+function saveSettings() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    fs.promises.writeFile(settingsFile(), JSON.stringify(settings, null, 2)).catch((err) => console.error(err));
+  }, 300);
+}
+
+// ---------- 主窗口 ----------
+const inSite = (url) => url.startsWith(SITE);
+
+function createMainWindow() {
+  mainWin = new BrowserWindow({
+    width: 1100,
+    height: 820,
+    minWidth: 380,
+    minHeight: 480,
+    title: 'English Daily',
+    webPreferences: {
+      preload: path.join(__dirname, 'site-preload.js'),
+      backgroundThrottling: false, // 窗口藏起来时照常播放、照常报告进度
+      autoplayPolicy: 'no-user-gesture-required', // 全局快捷键不算页面内的点击
+    },
+  });
+  mainWin.loadURL(SITE);
+
+  const wc = mainWin.webContents;
+  // 站外链接（新闻来源等）交给系统浏览器
+  wc.setWindowOpenHandler(({ url }) => {
+    if (/^https?:\/\//.test(url)) shell.openExternal(url);
+    return { action: 'deny' };
+  });
+  wc.on('will-navigate', (e, url) => {
+    if (inSite(url) || url.startsWith('file://')) return;
+    e.preventDefault();
+    if (/^https?:\/\//.test(url)) shell.openExternal(url);
+  });
+  wc.on('did-fail-load', (_e, code, _desc, url, isMainFrame) => {
+    if (isMainFrame && code !== -3 && inSite(url)) mainWin.loadFile(path.join(__dirname, 'offline.html'));
+  });
+  // 离开课程页（回首页、生词本）时清空悬浮窗
+  wc.on('did-start-navigation', (_e, _url, isInPlace, isMainFrame) => {
+    if (isMainFrame && !isInPlace) pushState(null);
+  });
+
+  // 关窗口只是藏起来：音频和悬浮窗继续工作
+  mainWin.on('close', (e) => {
+    if (quitting) return;
+    e.preventDefault();
+    mainWin.hide();
+  });
+}
+
+function showMain() {
+  if (!mainWin) return;
+  mainWin.show();
+  mainWin.focus();
+}
+
+// ---------- 悬浮窗 ----------
+function defaultOverlayBounds() {
+  const { workArea } = screen.getPrimaryDisplay();
+  const width = Math.min(960, workArea.width - 80);
+  const height = 110;
+  return { x: Math.round(workArea.x + (workArea.width - width) / 2), y: workArea.y + workArea.height - height - 40, width, height };
+}
+
+// 存下来的位置如果已经不在任何屏幕上（拔了外接显示器），回到默认位置
+function overlayBounds() {
+  const b = settings.bounds;
+  if (!b) return defaultOverlayBounds();
+  const visible = screen.getAllDisplays().some(({ workArea: a }) =>
+    b.x < a.x + a.width - 60 && b.x + b.width > a.x + 60 && b.y < a.y + a.height - 30 && b.y + 30 > a.y);
+  return visible ? b : defaultOverlayBounds();
+}
+
+function createOverlay() {
+  overlayWin = new BrowserWindow({
+    ...overlayBounds(),
+    minWidth: 320,
+    minHeight: 40,
+    type: 'panel', // macOS 的浮动面板：不抢焦点，能显示在全屏应用上面
+    frame: false,
+    transparent: true,
+    hasShadow: false,
+    resizable: true,
+    maximizable: false,
+    minimizable: false,
+    fullscreenable: false,
+    skipTaskbar: true,
+    focusable: false, // 点悬浮窗不抢走正在用的软件的焦点
+    show: false,
+    webPreferences: { preload: path.join(__dirname, 'overlay-preload.js'), backgroundThrottling: false },
+  });
+  overlayWin.setAlwaysOnTop(true, 'screen-saver');
+  // skipTransformProcessType：默认做法会把应用临时变成「无 Dock 图标」的后台程序，
+  // 之后 Dock 图标就不正常了（不显示，或者右键没有「退出」）。面板窗口不需要这一步也能盖在全屏应用上。
+  overlayWin.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true, skipTransformProcessType: true });
+  overlayWin.loadFile(path.join(__dirname, 'overlay.html'));
+  overlayWin.once('ready-to-show', applySettings);
+
+  const remember = () => {
+    settings.bounds = overlayWin.getBounds();
+    saveSettings();
+  };
+  overlayWin.on('moved', remember);
+  overlayWin.on('resized', remember);
+  overlayWin.on('closed', () => { overlayWin = null; });
+}
+
+function resetOverlayPosition() {
+  settings.bounds = null;
+  overlayWin?.setBounds(defaultOverlayBounds());
+  saveSettings();
+}
+
+const send = (win, channel, payload) => {
+  if (win && !win.isDestroyed()) win.webContents.send(channel, payload);
+};
+
+const config = () => {
+  const { bounds, ...rest } = settings;
+  return rest;
+};
+
+// 设置变了：悬浮窗、设置窗口、菜单一起更新
+function applySettings() {
+  if (overlayWin) {
+    overlayWin.setIgnoreMouseEvents(settings.locked); // 锁定后鼠标穿透到下面的窗口
+    if (settings.visible) overlayWin.showInactive();
+    else overlayWin.hide();
+  }
+  send(overlayWin, 'config', config());
+  send(settingsWin, 'config', config());
+  buildMenus();
+  saveSettings();
+}
+
+function pushState(state) {
+  const modesChanged = state?.repeat !== lastState?.repeat || state?.pageLang !== lastState?.pageLang || state?.title !== lastState?.title;
+  lastState = state;
+  send(overlayWin, 'state', state);
+  if (modesChanged) buildMenus(); // 菜单里的循环方式、正文语言跟着页面走
+}
+
+// ---------- 设置窗口 ----------
+function openSettings() {
+  if (settingsWin) {
+    settingsWin.show();
+    settingsWin.focus();
+    return;
+  }
+  settingsWin = new BrowserWindow({
+    width: 440,
+    height: 720,
+    resizable: false,
+    maximizable: false,
+    minimizable: false,
+    fullscreenable: false,
+    title: '悬浮字幕设置',
+    webPreferences: { preload: path.join(__dirname, 'settings-preload.js') },
+  });
+  settingsWin.loadFile(path.join(__dirname, 'settings.html'));
+  settingsWin.on('closed', () => { settingsWin = null; });
+}
+
+// ---------- 命令：快捷键和菜单都走这里 ----------
+const playerCommand = (name) => () => send(mainWin, 'command', name);
+const setRepeat = (mode) => mainWin?.webContents.send('command', 'repeat', mode);
+const setPageLang = (lang) => mainWin?.webContents.send('command', 'pageLang', lang);
+const setOverlayLang = (lang) => { if (patchSettings({ lang })) applySettings(); };
+
+const COMMANDS = {
+  toggle: playerCommand('toggle'),
+  prev: playerCommand('prev'),
+  next: playerCommand('next'),
+  replay: playerCommand('replay'),
+  overlay() { settings.visible = !settings.visible; applySettings(); },
+  lock() {
+    settings.locked = !settings.locked;
+    if (settings.locked) settings.visible = true; // 锁定一个看不见的窗口没有意义
+    applySettings();
+  },
+  lang() { settings.lang = LANGS[(LANGS.indexOf(settings.lang) + 1) % LANGS.length]; applySettings(); },
+};
+
+const run = (name) => COMMANDS[name]?.();
+
+// 全局快捷键：在别的软件里也生效
+const SHORTCUTS = [
+  ['Alt+CommandOrControl+Space', 'toggle', '播放 / 暂停'],
+  ['Alt+CommandOrControl+Left', 'prev', '上一句'],
+  ['Alt+CommandOrControl+Right', 'next', '下一句'],
+  ['Alt+CommandOrControl+R', 'replay', '重听当前句'],
+  ['Alt+CommandOrControl+L', 'overlay', '显示悬浮字幕'],
+  ['Alt+CommandOrControl+K', 'lock', '锁定悬浮字幕（鼠标穿透）'],
+  ['Alt+CommandOrControl+J', 'lang', '悬浮字幕：中英 / 英文 / 中文'],
+];
+
+const failedShortcuts = [];
+function registerShortcuts() {
+  for (const [accelerator, name] of SHORTCUTS) {
+    if (!globalShortcut.register(accelerator, () => run(name))) failedShortcuts.push(accelerator);
+  }
+  if (failedShortcuts.length) console.warn('快捷键被其他软件占用：', failedShortcuts.join(', '));
+}
+
+function buildMenus() {
+  // registerAccelerator: false —— 只在菜单里显示按键，实际由 globalShortcut 响应，免得触发两次
+  const item = ([accelerator, name, label], extra = {}) => ({
+    label: failedShortcuts.includes(accelerator) ? `${label}（快捷键被占用）` : label,
+    accelerator,
+    registerAccelerator: false,
+    click: () => run(name),
+    ...extra,
+  });
+  const [toggle, prev, next, replay, overlay, lock, lang] = SHORTCUTS;
+  const header = (label) => ({ label, enabled: false });
+  const radios = (options, current, pick, enabled = true) => options.map(([value, label]) => (
+    { label, type: 'radio', checked: current === value, enabled, click: () => pick(value) }));
+
+  // 没开着课程页时（首页、生词本）没有播放器：相关菜单灰掉
+  const repeat = lastState?.repeat ?? null;
+  const pageLang = lastState?.pageLang ?? null;
+  const playItems = [item(toggle), item(prev), item(next), item(replay)];
+  const repeatItems = radios(
+    [['off', '不循环'], ['sentence', '单句循环'], ['one', '单篇循环'], ['list', '列表循环']],
+    repeat, setRepeat, repeat !== null);
+  const pageLangItems = radios([['en', '英文'], ['both', '中英文'], ['zh', '中文']], pageLang, setPageLang, pageLang !== null);
+  const overlayLangItems = radios([['both', '中英文'], ['en', '英文'], ['zh', '中文']], settings.lang, setOverlayLang);
+  const overlayItems = [
+    item(overlay, { type: 'checkbox', checked: settings.visible }),
+    item(lock, { type: 'checkbox', checked: settings.locked }),
+  ];
+  const settingsItem = { label: '悬浮字幕设置…', accelerator: 'CommandOrControl+,', click: openSettings };
+  const resetItem = { label: '悬浮字幕回到默认位置', click: resetOverlayPosition };
+
+  Menu.setApplicationMenu(Menu.buildFromTemplate([
+    {
+      label: app.name,
+      submenu: [
+        { role: 'about' }, { type: 'separator' }, settingsItem, { type: 'separator' },
+        { role: 'hide' }, { role: 'hideOthers' }, { role: 'unhide' }, { type: 'separator' }, { role: 'quit' },
+      ],
+    },
+    { role: 'editMenu' },
+    {
+      label: '播放',
+      submenu: [...playItems, { type: 'separator' }, header('循环方式'), ...repeatItems,
+        { type: 'separator' }, header('正文显示'), ...pageLangItems],
+    },
+    {
+      label: '悬浮字幕',
+      submenu: [...overlayItems, item(lang), { type: 'separator' }, header('显示内容'), ...overlayLangItems,
+        { type: 'separator' }, resetItem, settingsItem],
+    },
+    {
+      label: '显示',
+      submenu: [
+        { label: '打开主窗口', accelerator: 'CommandOrControl+1', click: showMain },
+        { role: 'reload' },
+        { role: 'toggleDevTools' },
+        { type: 'separator' },
+        { role: 'resetZoom' }, { role: 'zoomIn' }, { role: 'zoomOut' },
+        { type: 'separator' },
+        { role: 'togglefullscreen' },
+      ],
+    },
+    { role: 'windowMenu' },
+  ]));
+
+  // 菜单栏图标：点开直接切换各项设置；主窗口藏着、悬浮窗锁着时也能操作
+  const quickMenu = [
+    header(lastState?.title || 'English Daily'),
+    { label: '打开主窗口', click: showMain },
+    { type: 'separator' },
+    ...playItems,
+    { type: 'separator' },
+    header('循环方式'),
+    ...repeatItems,
+    { type: 'separator' },
+    header('正文显示'),
+    ...pageLangItems,
+    { type: 'separator' },
+    header('悬浮字幕'),
+    ...overlayItems,
+    ...overlayLangItems,
+    { type: 'separator' },
+    { label: '悬浮字幕设置…', click: openSettings },
+    resetItem,
+  ];
+  tray?.setContextMenu(Menu.buildFromTemplate([...quickMenu, { type: 'separator' }, { role: 'quit', label: '退出 English Daily' }]));
+  // 右键 Dock 图标也是同一份菜单（菜单栏图标被刘海或其他图标挤掉时用）；「退出」Dock 自己会加
+  app.dock?.setMenu(Menu.buildFromTemplate(quickMenu));
+}
+
+// 新的菜单栏图标默认排在最左边，图标一多就被挤到刘海后面看不见。
+// 系统把每个图标的位置（离屏幕右边多远）记在应用的偏好里：第一次运行时给一个靠右的位置。
+const TRAY_POSITION_KEY = 'NSStatusItem Preferred Position Item-0';
+
+function createTray() {
+  if (process.platform === 'darwin' && !systemPreferences.getUserDefault(TRAY_POSITION_KEY, 'float')) {
+    systemPreferences.setUserDefault(TRAY_POSITION_KEY, 'float', 320);
+  }
+  // 文件名以 Template 结尾：系统按深色/浅色菜单栏自动反色，@2x 版本自动选用
+  tray = new Tray(nativeImage.createFromPath(path.join(__dirname, 'trayTemplate.png')));
+  tray.setToolTip('English Daily');
+}
+
+// ---------- IPC ----------
+ipcMain.on('player-state', (e, state) => {
+  if (e.sender === mainWin?.webContents) pushState(state);
+});
+ipcMain.on('overlay-ready', (e) => {
+  if (e.sender !== overlayWin?.webContents) return;
+  send(overlayWin, 'config', config());
+  send(overlayWin, 'state', lastState);
+});
+// 悬浮窗按文字多少自己调高度（宽度和位置由用户拖）
+ipcMain.on('overlay-height', (e, height) => {
+  if (e.sender !== overlayWin?.webContents || !Number.isFinite(height)) return;
+  const b = overlayWin.getBounds();
+  const h = Math.max(40, Math.min(600, Math.ceil(height)));
+  if (h !== b.height) overlayWin.setBounds({ ...b, height: h });
+});
+
+const fromSettings = (e) => e.sender === settingsWin?.webContents;
+ipcMain.handle('settings-get', (e) => (fromSettings(e) ? { config: config(), shortcuts: SHORTCUTS.map(([keys, , label]) => ({ keys, label, failed: failedShortcuts.includes(keys) })) } : null));
+ipcMain.on('settings-set', (e, patch) => {
+  if (fromSettings(e) && patchSettings(patch)) applySettings();
+});
+ipcMain.on('settings-reset', (e) => {
+  if (!fromSettings(e)) return;
+  Object.assign(settings, DEFAULTS);
+  applySettings();
+});
+ipcMain.on('settings-reset-position', (e) => {
+  if (fromSettings(e)) resetOverlayPosition();
+});
+
+// ---------- 启动 ----------
+if (!app.requestSingleInstanceLock()) {
+  app.quit();
+} else {
+  app.on('second-instance', showMain);
+  app.whenReady().then(() => {
+    // 开发时（npm start）Dock 里也用自己的图标；打包后图标在 .app 里
+    if (!app.isPackaged) app.dock?.setIcon(path.join(__dirname, 'build', 'icon.png'));
+    loadSettings();
+    registerShortcuts();
+    createTray();
+    buildMenus();
+    createMainWindow();
+    createOverlay();
+    if (process.argv.includes('--settings')) openSettings();
+    app.on('activate', showMain);
+  });
+  app.on('before-quit', () => {
+    quitting = true;
+    // 悬浮窗和设置窗口不参与「要不要退出」，直接关掉
+    overlayWin?.destroy();
+    settingsWin?.destroy();
+  });
+  app.on('will-quit', () => globalShortcut.unregisterAll());
+  app.on('window-all-closed', () => app.quit());
+}

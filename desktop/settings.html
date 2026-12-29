@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'">
+  <title>悬浮字幕设置</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <main>
+    <section>
+      <h2>显示</h2>
+      <label class="row"><span>显示悬浮字幕</span><input type="checkbox" data-key="visible"></label>
+      <label class="row"><span>锁定位置<small>锁定后鼠标穿透，不能拖动</small></span><input type="checkbox" data-key="locked"></label>
+      <div class="row"><span>内容</span>
+        <div class="seg" data-key="lang">
+          <button type="button" value="both">中英</button><button type="button" value="en">英文</button><button type="button" value="zh">中文</button>
+        </div>
+      </div>
+      <div class="row"><span>位置</span><button type="button" class="plain" id="reset-position">回到默认位置</button></div>
+    </section>
+
+    <section>
+      <h2>文字</h2>
+      <label class="row"><span>字号</span>
+        <span class="slider"><input type="range" data-key="fontSize" min="14" max="72" step="1"><output id="fontSize-out"></output></span>
+      </label>
+      <label class="row"><span>字体</span>
+        <select data-key="font">
+          <option value="system">系统默认</option>
+          <option value="serif">衬线</option>
+          <option value="rounded">圆体</option>
+          <option value="mono">等宽</option>
+        </select>
+      </label>
+      <label class="row"><span>加粗</span><input type="checkbox" data-key="bold"></label>
+      <div class="row"><span>对齐</span>
+        <div class="seg" data-key="align">
+          <button type="button" value="left">靠左</button><button type="button" value="center">居中</button><button type="button" value="right">靠右</button>
+        </div>
+      </div>
+      <label class="row"><span>文字描边<small>没有背景时更容易看清</small></span><input type="checkbox" data-key="outline"></label>
+    </section>
+
+    <section>
+      <h2>配色</h2>
+      <div class="row"><span>方案</span><div class="presets" id="presets"></div></div>
+      <label class="row"><span>英文</span><input type="color" data-key="textColor"></label>
+      <label class="row"><span>逐词高亮<small>按朗读进度把读过的词变色</small></span><input type="checkbox" data-key="karaoke"></label>
+      <label class="row"><span>读过的词</span><input type="color" data-key="readColor"></label>
+      <label class="row"><span>中文</span><input type="color" data-key="zhColor"></label>
+      <label class="row"><span>背景</span><input type="color" data-key="bgColor"></label>
+      <label class="row"><span>背景不透明度</span>
+        <span class="slider"><input type="range" data-key="bgOpacity" min="0" max="1" step="0.05"><output id="bgOpacity-out"></output></span>
+      </label>
+    </section>
+
+    <section>
+      <h2>全局快捷键</h2>
+      <dl id="shortcuts"></dl>
+    </section>
+
+    <footer><button type="button" class="plain" id="reset">恢复默认设置</button></footer>
+  </main>
+  <script src="settings.js"></script>
+</body>
+</html>
