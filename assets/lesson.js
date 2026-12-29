@@ -91,59 +91,59 @@ function renderSources(a) {
       s.date ? el('span', { class: 'muted small' }, ` · ${s.date}`) : null))));
 }
 
-// 练听力：盲听（藏起英文）、单句循环（跟读）、单篇循环、列表循环；三种循环同时只开一种，都不开就播完停止
+// 练听力：盲听（藏起英文）；循环按钮点一下换一种：不循环 → 单句 → 单篇 → 列表
+const REPEAT = {
+  off: { icon: 'repeat-list', label: '循环：关' },
+  sentence: { icon: 'loop-sentence', label: '单句循环', hint: '单句循环：点一句会一直重复' },
+  one: { icon: 'repeat-one', label: '单篇循环', hint: '单篇循环：放完从头再放' },
+  list: { icon: 'repeat-list', label: '列表循环', hint: '列表循环：放完接着放下一课' },
+};
+const REPEAT_ORDER = Object.keys(REPEAT);
+
+const repeatMode = ({ loop, repeat }) => (loop ? 'sentence' : REPEAT[repeat] ? repeat : 'off');
 
 function renderPracticeBar() {
   return el('div', { class: 'practice' },
-    [['btn-blind', 'blind', '盲听'], ['btn-loop', 'loop-sentence', '单句循环'],
-      ['btn-repeat-one', 'repeat-one', '单篇循环'], ['btn-repeat-list', 'repeat-list', '列表循环']]
-      .map(([id, name, label]) => el('button', {
-        type: 'button', class: 'chip', id, 'aria-pressed': 'false', 'aria-label': label, title: label,
-      }, icon(name))),
-    el('span', { class: 'hint', id: 'practice-hint' }, '点句子播放这一句'));
+    el('button', { type: 'button', class: 'chip', id: 'btn-blind', 'aria-pressed': 'false', 'aria-label': '盲听', title: '盲听' }, icon('blind')),
+    el('button', { type: 'button', class: 'chip', id: 'btn-repeat' }),
+    el('span', { class: 'hint', id: 'practice-hint', role: 'status' }, '点句子播放这一句'));
 }
 
 function applyPractice() {
   const prefs = store.getPrefs();
-  const { loop, repeat } = prefs;
   const blind = prefs.blind && hasAudio; // 没有音频就没有盲听
-  const mode = loop ? 'off' : repeat;
+  const mode = repeatMode(prefs);
   document.body.classList.toggle('blind', blind);
   if (!blind) document.querySelectorAll('.sent.revealed').forEach((n) => n.classList.remove('revealed'));
   const blindBtn = document.getElementById('btn-blind');
-  const loopBtn = document.getElementById('btn-loop');
-  const oneBtn = document.getElementById('btn-repeat-one');
-  const listBtn = document.getElementById('btn-repeat-list');
+  const repeatBtn = document.getElementById('btn-repeat');
   if (!blindBtn) return;
   blindBtn.setAttribute('aria-pressed', String(blind));
-  loopBtn.setAttribute('aria-pressed', String(loop));
-  oneBtn.setAttribute('aria-pressed', String(mode === 'one'));
-  listBtn.setAttribute('aria-pressed', String(mode === 'list'));
+  repeatBtn.setAttribute('aria-pressed', String(mode !== 'off'));
+  repeatBtn.setAttribute('aria-label', REPEAT[mode].label);
+  repeatBtn.title = `${REPEAT[mode].label}（点一下切换）`;
+  repeatBtn.replaceChildren(icon(REPEAT[mode].icon));
   blindBtn.hidden = !hasAudio;
-  loopBtn.hidden = !hasAudio;
-  oneBtn.hidden = !hasAudio;
-  listBtn.hidden = !hasAudio;
-  playback.player.setLoop(loop);
+  repeatBtn.hidden = !hasAudio;
+  playback.player.setLoop(mode === 'sentence');
   playback.player.setRepeatOne(mode === 'one');
   // 按钮只有图标，所以提示里写出开着的功能叫什么
-  const hints = [
-    blind ? '盲听：先听，长按句子看原文' : null,
-    loop ? '单句循环：点一句会一直重复'
-      : mode === 'one' ? '单篇循环：放完从头再放'
-        : mode === 'list' ? '列表循环：放完接着放下一课' : null,
-  ].filter(Boolean);
+  const hints = [blind ? '盲听：先听，长按句子看原文' : null, REPEAT[mode].hint].filter(Boolean);
   document.getElementById('practice-hint').textContent = !hasAudio ? '长按句子看这一句的中文，点划线词看释义'
     : hints.join('；') || '点句子播放这一句';
 }
 
 // 练习按钮每次换课都会重建，所以在 #app 上统一监听
 app.addEventListener('click', (e) => {
-  const btn = e.target.closest('#btn-blind, #btn-loop, #btn-repeat-one, #btn-repeat-list');
+  const btn = e.target.closest('#btn-blind, #btn-repeat');
   if (!btn) return;
-  const on = btn.getAttribute('aria-pressed') !== 'true';
-  if (btn.id === 'btn-blind') store.setPrefs({ blind: on });
-  else if (btn.id === 'btn-loop') store.setPrefs({ loop: on, repeat: 'off' });
-  else store.setPrefs({ loop: false, repeat: !on ? 'off' : btn.id === 'btn-repeat-one' ? 'one' : 'list' });
+  const prefs = store.getPrefs();
+  if (btn.id === 'btn-blind') store.setPrefs({ blind: !prefs.blind });
+  else {
+    const next = REPEAT_ORDER[(REPEAT_ORDER.indexOf(repeatMode(prefs)) + 1) % REPEAT_ORDER.length];
+    store.setPrefs({ loop: next === 'sentence', repeat: next === 'sentence' ? 'off' : next });
+    if (next === 'one' || next === 'list') playback.player.playThrough();
+  }
   applyPractice();
 });
 

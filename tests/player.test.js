@@ -102,6 +102,18 @@ test('单篇循环：audio.loop 打开；关掉后恢复', () => {
   assert.equal(audio.loop, false);
 });
 
+test('playThrough：单句循环中改放整篇，句尾不停也不跳回', () => {
+  const audio = new FakeAudio();
+  const player = new AudioController(audio, timeline);
+  player.setLoop(true);
+  player.playSentence('a');
+  player.setLoop(false);
+  player.playThrough();
+  audio.tick(8.05);
+  assert.equal(audio.paused, false);
+  assert.equal(audio.currentTime, 8.05);
+});
+
 test('播完触发 onEnded；load 换成新课的时间轴', () => {
   const audio = new FakeAudio();
   let ended = 0;

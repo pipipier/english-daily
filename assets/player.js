@@ -73,6 +73,9 @@ export class AudioController {
   // 单篇循环：交给 <audio loop>，锁屏后台也能一直放
   setRepeatOne(on) { this.#audio.loop = Boolean(on); }
 
+  // 正在放某一句时改成放整篇：不在这句末尾停下
+  playThrough() { this.#stopAt = null; }
+
   setRate(r) {
     this.#audio.playbackRate = r;
     this.#audio.defaultPlaybackRate = r;
