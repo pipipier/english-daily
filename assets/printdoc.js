@@ -48,11 +48,11 @@ export function buildPrintDoc(a) {
   const words = (a.vocabulary ?? []).map((v) => v.word).filter(Boolean);
   const seen = new Set();
   const english = a.paragraphs.map((p) =>
-    el('p', {}, render(markVocab(p.sentences.map((s) => s.en).join(' '), words, seen))));
+    el('p', {}, p.speaker ? `${p.speaker}: ` : null, render(markVocab(p.sentences.map((s) => s.en).join(' '), words, seen))));
 
   let n = 0;
   const detail = a.paragraphs.map((p, pi) => [
-    el('h3', {}, `第 ${pi + 1} 段`),
+    el('h3', {}, p.speaker ?? `第 ${pi + 1} 段`),
     p.sentences.map((s) => {
       n += 1;
       return el('div', { class: 'pd-sent' },

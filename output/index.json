@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:17:33",
+  "updated": "2026-12-29T09:32:52",
   "lessons": [
     {
       "id": "2026-12-29-news",
@@ -15,6 +15,21 @@
       "word_count": 350,
       "reading_minutes": 2,
       "duration": 154.611
+    },
+    {
+      "id": "2026-12-29-dialogue",
+      "date": "2026-12-29",
+      "level": "B1",
+      "topic": "Business dialogue",
+      "category": "article",
+      "title": {
+        "en": "Asking a Client for Two More Weeks",
+        "zh": "向客户多要两周时间"
+      },
+      "summary_en": "Lily, a project manager, tells her client David that part of his new app will be late. Together they find a plan that keeps the launch date.",
+      "word_count": 298,
+      "reading_minutes": 2,
+      "duration": 118.918
     },
     {
       "id": "2026-12-28-news",

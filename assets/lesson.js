@@ -158,7 +158,9 @@ function renderSentence(s) {
 
 function renderArticle(a) {
   const wrap = el('section', { class: 'article' },
-    a.paragraphs.map((p) => el('div', { class: 'para' }, p.sentences.map(renderSentence))));
+    a.paragraphs.map((p) => el('div', { class: p.speaker ? 'para turn' : 'para' },
+      p.speaker ? el('div', { class: 'speaker' }, p.speaker) : null, // 对话：每段是一个人说的话
+      p.sentences.map(renderSentence))));
   const byId = new Map(a.paragraphs.flatMap((p) => p.sentences).map((s) => [s.id, s]));
 
   // 长按（≥500ms）：只显示/隐藏这一句的中文；长按后的那次 click 被忽略

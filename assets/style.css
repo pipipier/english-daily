@@ -82,6 +82,8 @@ body.lesson main { padding-bottom: calc(var(--bar-h) + var(--safe-b) + 40px); }
   display: block; padding: 3px 0; cursor: pointer;
   -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
 }
+.turn { margin-bottom: .8em; }
+.speaker { font-family: var(--sans); font-size: .82rem; font-weight: 600; line-height: 1.5; color: var(--pen); }
 .sent.no-audio { cursor: default; }
 .sources { margin-top: 2em; border-top: 1px solid var(--rule); padding-top: .4em; }
 .sources h2 { font-size: 1rem; margin: .6em 0 .4em; }

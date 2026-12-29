@@ -1,0 +1,1020 @@
+{
+  "id": "2026-12-29-dialogue",
+  "date": "2026-12-29",
+  "level": "B1",
+  "topic": "Business dialogue",
+  "category": "article",
+  "title": {
+    "en": "Asking a Client for Two More Weeks",
+    "zh": "向客户多要两周时间"
+  },
+  "summary_en": "Lily, a project manager, tells her client David that part of his new app will be late. Together they find a plan that keeps the launch date.",
+  "word_count": 298,
+  "reading_minutes": 2,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 118.918,
+    "title": {
+      "start": 0.0,
+      "end": 1.963
+    }
+  },
+  "paragraphs": [
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "Hi David, thanks for joining the call.",
+          "zh": "嗨，David，感谢你参加这次通话。",
+          "phrases": [
+            {
+              "text": "thanks for joining",
+              "pos": "phr.",
+              "meaning": "感谢参加",
+              "note": "会议开场的常用语；for 后面接 -ing"
+            },
+            {
+              "text": "call",
+              "pos": "n.",
+              "meaning": "通话，电话会议"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 3.163,
+            "end": 5.616
+          }
+        },
+        {
+          "en": "Can you hear me clearly?",
+          "zh": "你能听清我说话吗？",
+          "phrases": [
+            {
+              "text": "hear me clearly",
+              "pos": "phr.",
+              "meaning": "听清我说话"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 6.066,
+            "end": 7.431
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "Yes, loud and clear.",
+          "zh": "能，听得很清楚。",
+          "phrases": [
+            {
+              "text": "loud and clear",
+              "pos": "phr.",
+              "meaning": "听得很清楚",
+              "note": "固定说法，常用来回答 Can you hear me?"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 8.131,
+            "end": 9.71
+          }
+        },
+        {
+          "en": "So, how is the new app coming along?",
+          "zh": "那么，新应用进展得怎么样了？",
+          "phrases": [
+            {
+              "text": "coming along",
+              "pos": "phr.",
+              "meaning": "进展",
+              "note": "How is ... coming along? 用来询问进度"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 10.16,
+            "end": 12.507
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "Most of it is going well.",
+          "zh": "大部分都很顺利。",
+          "phrases": [
+            {
+              "text": "going well",
+              "pos": "phr.",
+              "meaning": "进展顺利"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 13.207,
+            "end": 14.764
+          }
+        },
+        {
+          "en": "The design is finished, and the main features are ready.",
+          "zh": "设计已经完成，主要功能也准备好了。",
+          "phrases": [
+            {
+              "text": "main features",
+              "pos": "n.",
+              "meaning": "主要功能"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 15.214,
+            "end": 18.435
+          }
+        },
+        {
+          "en": "But I'd like to be open with you about one problem.",
+          "zh": "不过，有一个问题我想坦诚地告诉你。",
+          "phrases": [
+            {
+              "text": "I'd like to",
+              "pos": "phr.",
+              "meaning": "我想要",
+              "note": "= I would like to，比 I want to 更礼貌"
+            },
+            {
+              "text": "be open with",
+              "pos": "phr.",
+              "meaning": "对……坦诚",
+              "note": "be open with sb about sth：就某事对某人坦诚"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 18.885,
+            "end": 21.893
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "OK. What's going on?",
+          "zh": "好的。出什么事了？",
+          "phrases": [
+            {
+              "text": "What's going on",
+              "pos": "phr.",
+              "meaning": "发生什么事了"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 22.593,
+            "end": 24.407
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "The payment system is taking longer than we expected.",
+          "zh": "支付系统花的时间比我们预计的长。",
+          "phrases": [
+            {
+              "text": "payment system",
+              "pos": "n.",
+              "meaning": "支付系统"
+            },
+            {
+              "text": "taking longer than we expected",
+              "pos": "phr.",
+              "meaning": "花的时间比预计的长",
+              "note": "说明延期时很常用，语气比 we are late 委婉"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 25.107,
+            "end": 28.392
+          }
+        },
+        {
+          "en": "We ran some tests last week, and a few payments failed.",
+          "zh": "我们上周做了一些测试，有几笔付款失败了。",
+          "phrases": [
+            {
+              "text": "ran some tests",
+              "pos": "phr.",
+              "meaning": "做了一些测试",
+              "note": "ran 是 run 的过去式；run a test 做测试"
+            },
+            {
+              "text": "failed",
+              "pos": "v.",
+              "meaning": "失败"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 28.842,
+            "end": 32.127
+          }
+        },
+        {
+          "en": "We need two more weeks to fix it.",
+          "zh": "我们还需要两周来修复它。",
+          "phrases": [
+            {
+              "text": "two more weeks",
+              "pos": "phr.",
+              "meaning": "再多两周",
+              "note": "数字 + more + 名词"
+            },
+            {
+              "text": "fix",
+              "pos": "v.",
+              "meaning": "修复，解决"
+            }
+          ],
+          "id": "p5s3",
+          "audio": {
+            "start": 32.577,
+            "end": 34.561
+          }
+        }
+      ],
+      "id": "p5"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "Two weeks? That's a bit of a problem.",
+          "zh": "两周？这有点麻烦。",
+          "phrases": [
+            {
+              "text": "a bit of a problem",
+              "pos": "phr.",
+              "meaning": "有点麻烦",
+              "note": "委婉地表达不满或困难"
+            }
+          ],
+          "id": "p6s1",
+          "audio": {
+            "start": 35.261,
+            "end": 37.8
+          }
+        },
+        {
+          "en": "We have already told our customers that the app will launch on March 1.",
+          "zh": "我们已经告诉客户，应用会在 3 月 1 日上线。",
+          "phrases": [
+            {
+              "text": "customers",
+              "pos": "n.",
+              "meaning": "顾客，客户"
+            },
+            {
+              "text": "launch",
+              "pos": "v.",
+              "meaning": "上线，发布"
+            }
+          ],
+          "id": "p6s2",
+          "audio": {
+            "start": 38.25,
+            "end": 42.986
+          }
+        }
+      ],
+      "id": "p6"
+    },
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "I understand, and I'm sorry for the trouble.",
+          "zh": "我理解，给你们添麻烦了，很抱歉。",
+          "phrases": [
+            {
+              "text": "sorry for the trouble",
+              "pos": "phr.",
+              "meaning": "抱歉添了麻烦"
+            }
+          ],
+          "id": "p7s1",
+          "audio": {
+            "start": 43.686,
+            "end": 46.481
+          }
+        },
+        {
+          "en": "But we don't want to launch something that isn't safe.",
+          "zh": "但我们不想上线不安全的东西。",
+          "phrases": [
+            {
+              "text": "something that isn't safe",
+              "pos": "phr.",
+              "meaning": "不安全的东西",
+              "note": "that 引导定语从句，修饰 something"
+            }
+          ],
+          "id": "p7s2",
+          "audio": {
+            "start": 46.931,
+            "end": 49.363
+          }
+        }
+      ],
+      "id": "p7"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "I agree with that.",
+          "zh": "这一点我同意。",
+          "phrases": [
+            {
+              "text": "agree with",
+              "pos": "phr.",
+              "meaning": "同意"
+            }
+          ],
+          "id": "p8s1",
+          "audio": {
+            "start": 50.063,
+            "end": 51.556
+          }
+        },
+        {
+          "en": "Is there any way to speed things up?",
+          "zh": "有没有什么办法可以加快进度？",
+          "phrases": [
+            {
+              "text": "Is there any way to",
+              "pos": "phr.",
+              "meaning": "有没有办法做……",
+              "note": "礼貌地询问可能性"
+            },
+            {
+              "text": "speed things up",
+              "pos": "phr.",
+              "meaning": "加快进度",
+              "note": "speed up 加速，宾语 things 放在中间"
+            }
+          ],
+          "id": "p8s2",
+          "audio": {
+            "start": 52.006,
+            "end": 54.31
+          }
+        }
+      ],
+      "id": "p8"
+    },
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "Let me suggest something.",
+          "zh": "我来提个建议。",
+          "phrases": [
+            {
+              "text": "suggest",
+              "pos": "v.",
+              "meaning": "建议，提议"
+            }
+          ],
+          "id": "p9s1",
+          "audio": {
+            "start": 55.01,
+            "end": 56.439
+          }
+        },
+        {
+          "en": "We could launch the app on March 1 without the payment part.",
+          "zh": "我们可以在 3 月 1 日先上线应用，但不包含支付部分。",
+          "phrases": [
+            {
+              "text": "We could",
+              "pos": "phr.",
+              "meaning": "我们可以……",
+              "note": "could 用来提建议，语气比 can 更委婉"
+            },
+            {
+              "text": "without",
+              "pos": "prep.",
+              "meaning": "没有，不包含"
+            }
+          ],
+          "id": "p9s2",
+          "audio": {
+            "start": 56.889,
+            "end": 60.239
+          }
+        },
+        {
+          "en": "Then we would add payments two weeks later.",
+          "zh": "然后两周后再加上支付功能。",
+          "phrases": [
+            {
+              "text": "two weeks later",
+              "pos": "phr.",
+              "meaning": "两周后"
+            }
+          ],
+          "id": "p9s3",
+          "audio": {
+            "start": 60.689,
+            "end": 62.907
+          }
+        }
+      ],
+      "id": "p9"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "That could work.",
+          "zh": "这也许可行。",
+          "phrases": [
+            {
+              "text": "That could work",
+              "pos": "phr.",
+              "meaning": "这也许可行",
+              "note": "表示初步认可某个方案"
+            }
+          ],
+          "id": "p10s1",
+          "audio": {
+            "start": 63.607,
+            "end": 64.823
+          }
+        },
+        {
+          "en": "But what will customers do if they want to buy something?",
+          "zh": "但是客户想买东西的话怎么办？",
+          "phrases": [
+            {
+              "text": "if they want to",
+              "pos": "phr.",
+              "meaning": "如果他们想要",
+              "note": "if 从句用一般现在时表示将来"
+            }
+          ],
+          "id": "p10s2",
+          "audio": {
+            "start": 65.273,
+            "end": 68.601
+          }
+        }
+      ],
+      "id": "p10"
+    },
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "They can place an order in the app and pay by bank transfer for now.",
+          "zh": "他们可以在应用里下单，暂时用银行转账付款。",
+          "phrases": [
+            {
+              "text": "place an order",
+              "pos": "phr.",
+              "meaning": "下单"
+            },
+            {
+              "text": "bank transfer",
+              "pos": "n.",
+              "meaning": "银行转账"
+            },
+            {
+              "text": "for now",
+              "pos": "phr.",
+              "meaning": "暂时，目前"
+            }
+          ],
+          "id": "p11s1",
+          "audio": {
+            "start": 69.301,
+            "end": 73.205
+          }
+        },
+        {
+          "en": "It isn't perfect, but it keeps your launch date.",
+          "zh": "这不算完美，但能保住你们的上线日期。",
+          "phrases": [
+            {
+              "text": "launch date",
+              "pos": "n.",
+              "meaning": "上线日期"
+            }
+          ],
+          "id": "p11s2",
+          "audio": {
+            "start": 73.655,
+            "end": 76.279
+          }
+        }
+      ],
+      "id": "p11"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "I like that idea.",
+          "zh": "我喜欢这个主意。",
+          "phrases": [],
+          "id": "p12s1",
+          "audio": {
+            "start": 76.979,
+            "end": 78.601
+          }
+        },
+        {
+          "en": "Would there be any extra cost?",
+          "zh": "会有额外费用吗？",
+          "phrases": [
+            {
+              "text": "extra cost",
+              "pos": "n.",
+              "meaning": "额外费用"
+            }
+          ],
+          "id": "p12s2",
+          "audio": {
+            "start": 79.051,
+            "end": 81.12
+          }
+        }
+      ],
+      "id": "p12"
+    },
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "No, we'll cover it.",
+          "zh": "不会，费用由我们承担。",
+          "phrases": [
+            {
+              "text": "cover",
+              "pos": "v.",
+              "meaning": "承担（费用）",
+              "note": "这里不是“覆盖”；cover the cost 承担费用"
+            }
+          ],
+          "id": "p13s1",
+          "audio": {
+            "start": 81.82,
+            "end": 83.143
+          }
+        },
+        {
+          "en": "The delay is on our side.",
+          "zh": "延期是我们这边的责任。",
+          "phrases": [
+            {
+              "text": "delay",
+              "pos": "n.",
+              "meaning": "延误，延期"
+            },
+            {
+              "text": "on our side",
+              "pos": "phr.",
+              "meaning": "在我们这边"
+            }
+          ],
+          "id": "p13s2",
+          "audio": {
+            "start": 83.593,
+            "end": 85.214
+          }
+        }
+      ],
+      "id": "p13"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "I appreciate that.",
+          "zh": "非常感谢。",
+          "phrases": [
+            {
+              "text": "appreciate",
+              "pos": "v.",
+              "meaning": "感激，感谢",
+              "note": "比 thank you 更正式；后面要有宾语"
+            }
+          ],
+          "id": "p14s1",
+          "audio": {
+            "start": 85.914,
+            "end": 87.599
+          }
+        },
+        {
+          "en": "I still need to run it by my boss, but I think she'll be fine with it.",
+          "zh": "我还需要问问老板的意见，不过我想她会同意的。",
+          "phrases": [
+            {
+              "text": "run it by",
+              "pos": "phr.",
+              "meaning": "征求……的意见",
+              "note": "run sth by sb：把某事说给某人听，看他是否同意"
+            },
+            {
+              "text": "be fine with",
+              "pos": "phr.",
+              "meaning": "对……没意见"
+            }
+          ],
+          "id": "p14s2",
+          "audio": {
+            "start": 88.049,
+            "end": 92.465
+          }
+        }
+      ],
+      "id": "p14"
+    },
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "Great. I'll send you a new schedule by the end of today.",
+          "zh": "太好了。我今天下班前把新的时间表发给你。",
+          "phrases": [
+            {
+              "text": "schedule",
+              "pos": "n.",
+              "meaning": "时间表，日程"
+            },
+            {
+              "text": "by the end of today",
+              "pos": "phr.",
+              "meaning": "在今天结束前",
+              "note": "by 表示“不晚于”"
+            }
+          ],
+          "id": "p15s1",
+          "audio": {
+            "start": 93.165,
+            "end": 96.259
+          }
+        },
+        {
+          "en": "Could you get back to me by Thursday?",
+          "zh": "你能在周四之前回复我吗？",
+          "phrases": [
+            {
+              "text": "get back to",
+              "pos": "phr.",
+              "meaning": "（稍后）回复",
+              "note": "get back to sb：给某人答复"
+            }
+          ],
+          "id": "p15s2",
+          "audio": {
+            "start": 96.709,
+            "end": 98.629
+          }
+        }
+      ],
+      "id": "p15"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "Thursday works for me.",
+          "zh": "周四我可以。",
+          "phrases": [
+            {
+              "text": "works for me",
+              "pos": "phr.",
+              "meaning": "对我来说合适",
+              "note": "确认时间时常用"
+            }
+          ],
+          "id": "p16s1",
+          "audio": {
+            "start": 99.329,
+            "end": 100.971
+          }
+        },
+        {
+          "en": "And please keep me posted on the tests.",
+          "zh": "另外，测试有进展请随时告诉我。",
+          "phrases": [
+            {
+              "text": "keep me posted",
+              "pos": "phr.",
+              "meaning": "随时告诉我最新情况",
+              "note": "keep sb posted on sth"
+            }
+          ],
+          "id": "p16s2",
+          "audio": {
+            "start": 101.421,
+            "end": 104.067
+          }
+        }
+      ],
+      "id": "p16"
+    },
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "Of course. I'll send you a short update every Friday.",
+          "zh": "当然。我每周五给你发一份简短的进展。",
+          "phrases": [
+            {
+              "text": "update",
+              "pos": "n.",
+              "meaning": "最新进展，更新"
+            }
+          ],
+          "id": "p17s1",
+          "audio": {
+            "start": 104.767,
+            "end": 107.86
+          }
+        }
+      ],
+      "id": "p17"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "Perfect. Thanks for being honest about this, Lily.",
+          "zh": "太好了。谢谢你这么坦诚，Lily。",
+          "phrases": [
+            {
+              "text": "being honest about",
+              "pos": "phr.",
+              "meaning": "对……坦诚"
+            }
+          ],
+          "id": "p18s1",
+          "audio": {
+            "start": 108.56,
+            "end": 111.952
+          }
+        }
+      ],
+      "id": "p18"
+    },
+    {
+      "speaker": "Lily",
+      "sentences": [
+        {
+          "en": "Thank you for being so flexible.",
+          "zh": "谢谢你这么灵活变通。",
+          "phrases": [
+            {
+              "text": "flexible",
+              "pos": "adj.",
+              "meaning": "灵活的，愿意变通的"
+            }
+          ],
+          "id": "p19s1",
+          "audio": {
+            "start": 112.652,
+            "end": 114.593
+          }
+        },
+        {
+          "en": "Talk to you soon!",
+          "zh": "回头再聊！",
+          "phrases": [
+            {
+              "text": "Talk to you soon",
+              "pos": "phr.",
+              "meaning": "回头再聊",
+              "note": "通话结束时的常用语"
+            }
+          ],
+          "id": "p19s2",
+          "audio": {
+            "start": 115.043,
+            "end": 116.174
+          }
+        }
+      ],
+      "id": "p19"
+    },
+    {
+      "speaker": "David",
+      "sentences": [
+        {
+          "en": "Talk soon. Bye!",
+          "zh": "回头聊。再见！",
+          "phrases": [],
+          "id": "p20s1",
+          "audio": {
+            "start": 116.874,
+            "end": 118.218
+          }
+        }
+      ],
+      "id": "p20"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "client",
+      "ipa": "/ˈklaɪənt/",
+      "pos": "n.",
+      "meaning": "客户，委托人",
+      "collocation": "meet a client",
+      "example": "She has a meeting with a new client this afternoon."
+    },
+    {
+      "word": "feature",
+      "ipa": "/ˈfiːtʃər/",
+      "pos": "n.",
+      "meaning": "功能，特点",
+      "collocation": "a new feature",
+      "example": "This phone has a useful new feature."
+    },
+    {
+      "word": "payment",
+      "ipa": "/ˈpeɪmənt/",
+      "pos": "n.",
+      "meaning": "付款，支付",
+      "collocation": "make a payment",
+      "example": "You can make the payment online."
+    },
+    {
+      "word": "launch",
+      "ipa": "/lɔːntʃ/",
+      "pos": "v.",
+      "meaning": "上线，发布",
+      "collocation": "launch a product",
+      "example": "They will launch the website next month."
+    },
+    {
+      "word": "suggest",
+      "ipa": "/səɡˈdʒest/",
+      "pos": "v.",
+      "meaning": "建议，提议",
+      "collocation": "suggest a plan",
+      "example": "Can you suggest a good time to meet?"
+    },
+    {
+      "word": "delay",
+      "ipa": "/dɪˈleɪ/",
+      "pos": "n.",
+      "meaning": "延误，延期",
+      "collocation": "a short delay",
+      "example": "There was a delay because of the snow."
+    },
+    {
+      "word": "cover",
+      "ipa": "/ˈkʌvər/",
+      "pos": "v.",
+      "meaning": "承担（费用）",
+      "collocation": "cover the cost",
+      "example": "The company will cover your travel costs."
+    },
+    {
+      "word": "appreciate",
+      "ipa": "/əˈpriːʃieɪt/",
+      "pos": "v.",
+      "meaning": "感激，感谢",
+      "collocation": "appreciate your help",
+      "example": "I really appreciate your help with this report."
+    },
+    {
+      "word": "schedule",
+      "ipa": "/ˈskedʒuːl/",
+      "pos": "n.",
+      "meaning": "时间表，日程",
+      "collocation": "a busy schedule",
+      "example": "Let me check my schedule first."
+    },
+    {
+      "word": "update",
+      "ipa": "/ˈʌpdeɪt/",
+      "pos": "n.",
+      "meaning": "最新进展，更新",
+      "collocation": "give an update",
+      "example": "Please give us an update at the meeting."
+    },
+    {
+      "word": "flexible",
+      "ipa": "/ˈfleksəbl/",
+      "pos": "adj.",
+      "meaning": "灵活的，愿意变通的",
+      "collocation": "flexible working hours",
+      "example": "My boss is flexible about working from home."
+    },
+    {
+      "word": "bank transfer",
+      "ipa": "/ˈbæŋk ˌtrænsfɜːr/",
+      "pos": "n.",
+      "meaning": "银行转账",
+      "collocation": "pay by bank transfer",
+      "example": "I paid the rent by bank transfer."
+    },
+    {
+      "word": "get back to",
+      "ipa": "/ɡet ˈbæk tuː/",
+      "pos": "phr.",
+      "meaning": "（稍后）回复",
+      "collocation": "get back to you soon",
+      "example": "I will check and get back to you tomorrow."
+    },
+    {
+      "word": "keep me posted",
+      "ipa": "/kiːp mi ˈpoʊstɪd/",
+      "pos": "phr.",
+      "meaning": "随时告诉我最新情况",
+      "collocation": "keep me posted on the project",
+      "example": "Keep me posted if anything changes."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why does Lily need more time?",
+      "options": [
+        "The design is not finished.",
+        "The payment system has problems.",
+        "Her team is on holiday.",
+        "David changed the plan."
+      ],
+      "answer": 1,
+      "explanation": "测试时有几笔付款失败，支付系统还需要两周修复。"
+    },
+    {
+      "question": "Why are two more weeks a problem for David?",
+      "options": [
+        "He is leaving the company.",
+        "He has no money left.",
+        "He has already told customers the launch date.",
+        "He does not like the design."
+      ],
+      "answer": 2,
+      "explanation": "他们已经告诉客户应用 3 月 1 日上线。"
+    },
+    {
+      "question": "What does Lily suggest?",
+      "options": [
+        "Cancelling the app.",
+        "Launching in April.",
+        "Launching on time and adding payments later.",
+        "Hiring another company."
+      ],
+      "answer": 2,
+      "explanation": "先按时上线，两周后再加支付功能。"
+    },
+    {
+      "question": "Who will pay for the extra cost?",
+      "options": [
+        "Lily's company.",
+        "David's company.",
+        "The customers.",
+        "The bank."
+      ],
+      "answer": 0,
+      "explanation": "Lily 说 we'll cover it，费用由她这边承担。"
+    },
+    {
+      "question": "What will David do before he says yes?",
+      "options": [
+        "Test the app.",
+        "Talk to his boss.",
+        "Call the bank.",
+        "Write a new schedule."
+      ],
+      "answer": 1,
+      "explanation": "run it by my boss 意思是征求老板的意见。"
+    }
+  ]
+}
