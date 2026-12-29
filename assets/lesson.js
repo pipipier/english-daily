@@ -91,15 +91,14 @@ function renderSources(a) {
       s.date ? el('span', { class: 'muted small' }, ` · ${s.date}`) : null))));
 }
 
-// 练听力：盲听（藏起英文）、单句循环（跟读）、播放方式（播完停止 / 单篇循环 / 列表循环）
-const REPEAT_MODES = ['off', 'one', 'list'];
-const REPEAT_LABELS = { off: '播完停止', one: '单篇循环', list: '列表循环' };
+// 练听力：盲听（藏起英文）、单句循环（跟读）、单篇循环、列表循环；三种循环同时只开一种，都不开就播完停止
 
 function renderPracticeBar() {
   return el('div', { class: 'practice' },
     el('button', { type: 'button', class: 'chip', id: 'btn-blind', 'aria-pressed': 'false' }, '盲听'),
     el('button', { type: 'button', class: 'chip', id: 'btn-loop', 'aria-pressed': 'false' }, '单句循环'),
-    el('button', { type: 'button', class: 'chip', id: 'btn-repeat', 'aria-pressed': 'false' }, '播完停止'),
+    el('button', { type: 'button', class: 'chip', id: 'btn-repeat-one', 'aria-pressed': 'false' }, '单篇循环'),
+    el('button', { type: 'button', class: 'chip', id: 'btn-repeat-list', 'aria-pressed': 'false' }, '列表循环'),
     el('span', { class: 'hint', id: 'practice-hint' }, '点句子播放这一句'));
 }
 
@@ -107,20 +106,22 @@ function applyPractice() {
   const prefs = store.getPrefs();
   const { loop, repeat } = prefs;
   const blind = prefs.blind && hasAudio; // 没有音频就没有盲听
-  const mode = REPEAT_MODES.includes(repeat) ? repeat : 'off';
+  const mode = loop ? 'off' : repeat;
   document.body.classList.toggle('blind', blind);
   if (!blind) document.querySelectorAll('.sent.revealed').forEach((n) => n.classList.remove('revealed'));
   const blindBtn = document.getElementById('btn-blind');
   const loopBtn = document.getElementById('btn-loop');
-  const repeatBtn = document.getElementById('btn-repeat');
+  const oneBtn = document.getElementById('btn-repeat-one');
+  const listBtn = document.getElementById('btn-repeat-list');
   if (!blindBtn) return;
   blindBtn.setAttribute('aria-pressed', String(blind));
   loopBtn.setAttribute('aria-pressed', String(loop));
-  repeatBtn.setAttribute('aria-pressed', String(mode !== 'off'));
-  repeatBtn.textContent = REPEAT_LABELS[mode];
+  oneBtn.setAttribute('aria-pressed', String(mode === 'one'));
+  listBtn.setAttribute('aria-pressed', String(mode === 'list'));
   blindBtn.hidden = !hasAudio;
   loopBtn.hidden = !hasAudio;
-  repeatBtn.hidden = !hasAudio;
+  oneBtn.hidden = !hasAudio;
+  listBtn.hidden = !hasAudio;
   playback.player.setLoop(loop);
   playback.player.setRepeatOne(mode === 'one');
   document.getElementById('practice-hint').textContent = !hasAudio ? '长按句子看这一句的中文，点划线词看释义'
@@ -132,15 +133,12 @@ function applyPractice() {
 
 // 练习按钮每次换课都会重建，所以在 #app 上统一监听
 app.addEventListener('click', (e) => {
-  const btn = e.target.closest('#btn-blind, #btn-loop, #btn-repeat');
+  const btn = e.target.closest('#btn-blind, #btn-loop, #btn-repeat-one, #btn-repeat-list');
   if (!btn) return;
-  const prefs = store.getPrefs();
-  if (btn.id === 'btn-blind') store.setPrefs({ blind: !prefs.blind });
-  else if (btn.id === 'btn-loop') store.setPrefs({ loop: !prefs.loop });
-  else {
-    const i = REPEAT_MODES.indexOf(prefs.repeat);
-    store.setPrefs({ repeat: REPEAT_MODES[(i + 1) % REPEAT_MODES.length] });
-  }
+  const on = btn.getAttribute('aria-pressed') !== 'true';
+  if (btn.id === 'btn-blind') store.setPrefs({ blind: on });
+  else if (btn.id === 'btn-loop') store.setPrefs({ loop: on, repeat: 'off' });
+  else store.setPrefs({ loop: false, repeat: !on ? 'off' : btn.id === 'btn-repeat-one' ? 'one' : 'list' });
   applyPractice();
 });
 
