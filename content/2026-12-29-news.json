@@ -1,0 +1,853 @@
+{
+  "title": {
+    "en": "Singapore Charges Megaspeed Over Nvidia Servers, and China Starts Work on an AI Law",
+    "zh": "新加坡就英伟达服务器起诉 Megaspeed，中国开始审议人工智能法草案"
+  },
+  "topic": "News brief",
+  "category": "news",
+  "level": "B1",
+  "summary_en": "Singapore charged the company Megaspeed over 576 servers with Nvidia chips. China's top lawmakers began to study a draft AI law, and the US government had to pay higher interest when it sold $139 billion of notes.",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "Singapore has charged a company over servers that contain Nvidia chips.",
+          "zh": "新加坡就一批装有英伟达芯片的服务器起诉了一家公司。",
+          "phrases": [
+            {
+              "text": "charge",
+              "pos": "v.",
+              "meaning": "起诉，指控",
+              "note": "这里不是“收费”或“充电”"
+            },
+            {
+              "text": "server",
+              "pos": "n.",
+              "meaning": "服务器"
+            },
+            {
+              "text": "contain",
+              "pos": "v.",
+              "meaning": "装有，包含"
+            }
+          ]
+        },
+        {
+          "en": "China's top lawmakers have started to study the country's first AI law.",
+          "zh": "中国最高立法机关已开始审议该国第一部人工智能法。",
+          "phrases": [
+            {
+              "text": "lawmaker",
+              "pos": "n.",
+              "meaning": "立法者，立法机关成员"
+            },
+            {
+              "text": "top",
+              "pos": "adj.",
+              "meaning": "最高级别的"
+            },
+            {
+              "text": "study",
+              "pos": "v.",
+              "meaning": "研究，审议",
+              "note": "这里不是“学习”"
+            }
+          ]
+        },
+        {
+          "en": "And in the US, investors asked for more interest before they lent money to the government.",
+          "zh": "而在美国，投资者要求更高的利息才肯把钱借给政府。",
+          "phrases": [
+            {
+              "text": "investor",
+              "pos": "n.",
+              "meaning": "投资者"
+            },
+            {
+              "text": "interest",
+              "pos": "n.",
+              "meaning": "利息",
+              "note": "这里不是“兴趣”"
+            },
+            {
+              "text": "lend money to",
+              "pos": "phr.",
+              "meaning": "把钱借给……",
+              "note": "lent 是 lend 的过去式"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "On Monday, Singapore police charged Megaspeed, a company based in the city.",
+          "zh": "周一，新加坡警方起诉了总部设在当地的 Megaspeed 公司。",
+          "phrases": [
+            {
+              "text": "police",
+              "pos": "n.",
+              "meaning": "警方"
+            },
+            {
+              "text": "based in",
+              "pos": "phr.",
+              "meaning": "总部位于……"
+            }
+          ]
+        },
+        {
+          "en": "Police say it worked with another firm to move 576 servers illegally.",
+          "zh": "警方称，它与另一家公司合作，非法转移了 576 台服务器。",
+          "phrases": [
+            {
+              "text": "firm",
+              "pos": "n.",
+              "meaning": "公司",
+              "note": "这里是名词，不是形容词“坚固的”"
+            },
+            {
+              "text": "work with",
+              "pos": "phr.",
+              "meaning": "与……合作"
+            },
+            {
+              "text": "illegally",
+              "pos": "adv.",
+              "meaning": "非法地"
+            }
+          ]
+        },
+        {
+          "en": "The servers contain Nvidia chips and are worth about $162 million.",
+          "zh": "这些服务器装有英伟达芯片，价值约 1.62 亿美元。",
+          "phrases": [
+            {
+              "text": "chip",
+              "pos": "n.",
+              "meaning": "芯片"
+            },
+            {
+              "text": "be worth",
+              "pos": "phr.",
+              "meaning": "价值……"
+            }
+          ]
+        },
+        {
+          "en": "Singapore is the first country to bring criminal charges against Megaspeed.",
+          "zh": "新加坡是第一个对 Megaspeed 提起刑事指控的国家。",
+          "phrases": [
+            {
+              "text": "bring charges against",
+              "pos": "phr.",
+              "meaning": "对……提起指控"
+            },
+            {
+              "text": "criminal",
+              "pos": "adj.",
+              "meaning": "刑事的"
+            }
+          ]
+        },
+        {
+          "en": "The company says it did nothing wrong.",
+          "zh": "该公司表示自己没有任何不当行为。",
+          "phrases": [
+            {
+              "text": "do nothing wrong",
+              "pos": "phr.",
+              "meaning": "没有做错任何事"
+            },
+            {
+              "text": "company",
+              "pos": "n.",
+              "meaning": "公司"
+            }
+          ]
+        },
+        {
+          "en": "Reports do not say if the servers ended up in China.",
+          "zh": "报道没有说明这些服务器最终是否到了中国。",
+          "phrases": [
+            {
+              "text": "report",
+              "pos": "n.",
+              "meaning": "报道"
+            },
+            {
+              "text": "end up in",
+              "pos": "phr.",
+              "meaning": "最终到了（某地）"
+            },
+            {
+              "text": "if",
+              "pos": "conj.",
+              "meaning": "是否",
+              "note": "这里不是“如果”"
+            }
+          ]
+        },
+        {
+          "en": "The US limits sales of advanced AI chips to China, so many people are watching this case.",
+          "zh": "美国限制向中国出售先进 AI 芯片，所以很多人都在关注这起案件。",
+          "phrases": [
+            {
+              "text": "limit",
+              "pos": "v.",
+              "meaning": "限制"
+            },
+            {
+              "text": "advanced",
+              "pos": "adj.",
+              "meaning": "先进的"
+            },
+            {
+              "text": "case",
+              "pos": "n.",
+              "meaning": "案件",
+              "note": "这里不是“箱子”或“情况”"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "Also on Monday, China's government sent a draft AI law to the country's top lawmakers.",
+          "zh": "同样在周一，中国政府把人工智能法草案提交给了最高立法机关。",
+          "phrases": [
+            {
+              "text": "draft",
+              "pos": "n.",
+              "meaning": "草案，草稿"
+            },
+            {
+              "text": "government",
+              "pos": "n.",
+              "meaning": "政府"
+            },
+            {
+              "text": "send ... to",
+              "pos": "phr.",
+              "meaning": "把……提交给"
+            }
+          ]
+        },
+        {
+          "en": "A draft is an early version that can still change.",
+          "zh": "草案是一个早期版本，内容还可以修改。",
+          "phrases": [
+            {
+              "text": "early version",
+              "pos": "n.",
+              "meaning": "早期版本"
+            },
+            {
+              "text": "still",
+              "pos": "adv.",
+              "meaning": "仍然，还"
+            }
+          ]
+        },
+        {
+          "en": "It has 81 articles in six chapters.",
+          "zh": "它共六章 81 条。",
+          "phrases": [
+            {
+              "text": "article",
+              "pos": "n.",
+              "meaning": "（法律的）条，条款",
+              "note": "这里不是“文章”"
+            },
+            {
+              "text": "chapter",
+              "pos": "n.",
+              "meaning": "章"
+            }
+          ]
+        },
+        {
+          "en": "According to reports, it sets different rules for different kinds of AI.",
+          "zh": "据报道，它为不同类型的 AI 制定了不同的规则。",
+          "phrases": [
+            {
+              "text": "according to",
+              "pos": "prep.",
+              "meaning": "根据，据"
+            },
+            {
+              "text": "set rules",
+              "pos": "phr.",
+              "meaning": "制定规则"
+            },
+            {
+              "text": "kind",
+              "pos": "n.",
+              "meaning": "种类"
+            }
+          ]
+        },
+        {
+          "en": "Companies could face punishment if they do not follow the safety rules.",
+          "zh": "如果公司不遵守安全规定，就可能受到处罚。",
+          "phrases": [
+            {
+              "text": "face",
+              "pos": "v.",
+              "meaning": "面临",
+              "note": "这里是动词"
+            },
+            {
+              "text": "punishment",
+              "pos": "n.",
+              "meaning": "处罚"
+            },
+            {
+              "text": "follow the rules",
+              "pos": "phr.",
+              "meaning": "遵守规定"
+            }
+          ]
+        },
+        {
+          "en": "The lawmakers' meeting ends on Thursday.",
+          "zh": "这次立法会议将于周四结束。",
+          "phrases": [
+            {
+              "text": "meeting",
+              "pos": "n.",
+              "meaning": "会议"
+            },
+            {
+              "text": "end",
+              "pos": "v.",
+              "meaning": "结束"
+            }
+          ]
+        },
+        {
+          "en": "In China, lawmakers usually read a draft more than once, so the law is not final yet.",
+          "zh": "在中国，立法机关通常要对草案审议不止一次，所以这部法律还没有最终确定。",
+          "phrases": [
+            {
+              "text": "more than once",
+              "pos": "phr.",
+              "meaning": "不止一次"
+            },
+            {
+              "text": "final",
+              "pos": "adj.",
+              "meaning": "最终的，确定的"
+            },
+            {
+              "text": "not ... yet",
+              "pos": "phr.",
+              "meaning": "还没有"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "In the US, the government sold $139 billion of two-year and five-year notes on Monday.",
+          "zh": "在美国，政府周一发售了 1390 亿美元的两年期和五年期国债。",
+          "phrases": [
+            {
+              "text": "note",
+              "pos": "n.",
+              "meaning": "中期国债",
+              "note": "这里不是“笔记”"
+            },
+            {
+              "text": "billion",
+              "pos": "n.",
+              "meaning": "十亿"
+            },
+            {
+              "text": "two-year",
+              "pos": "adj.",
+              "meaning": "两年期的"
+            }
+          ]
+        },
+        {
+          "en": "A note is a kind of bond, which is a loan to the government.",
+          "zh": "这种国债是债券的一种，而债券就是借给政府的一笔贷款。",
+          "phrases": [
+            {
+              "text": "bond",
+              "pos": "n.",
+              "meaning": "债券"
+            },
+            {
+              "text": "loan",
+              "pos": "n.",
+              "meaning": "贷款，借款"
+            },
+            {
+              "text": "a kind of",
+              "pos": "phr.",
+              "meaning": "一种"
+            }
+          ]
+        },
+        {
+          "en": "Demand was weaker than usual, so the government had to pay higher interest.",
+          "zh": "需求比平时弱，所以政府不得不支付更高的利息。",
+          "phrases": [
+            {
+              "text": "demand",
+              "pos": "n.",
+              "meaning": "需求"
+            },
+            {
+              "text": "weaker than usual",
+              "pos": "phr.",
+              "meaning": "比平时弱"
+            },
+            {
+              "text": "have to",
+              "pos": "phr.",
+              "meaning": "不得不"
+            }
+          ]
+        },
+        {
+          "en": "It will pay about 4.86% a year on the two-year notes.",
+          "zh": "两年期国债的年利率约为 4.86%。",
+          "phrases": [
+            {
+              "text": "a year",
+              "pos": "phr.",
+              "meaning": "每年"
+            },
+            {
+              "text": "pay ... on",
+              "pos": "phr.",
+              "meaning": "为……支付（利息）"
+            }
+          ]
+        },
+        {
+          "en": "One analyst said holidays in Canada and the UK kept some buyers away.",
+          "zh": "一位分析师说，加拿大和英国放假，让一些买家没有参与。",
+          "phrases": [
+            {
+              "text": "analyst",
+              "pos": "n.",
+              "meaning": "分析师"
+            },
+            {
+              "text": "keep ... away",
+              "pos": "phr.",
+              "meaning": "使……不来，使……远离"
+            },
+            {
+              "text": "buyer",
+              "pos": "n.",
+              "meaning": "买家"
+            }
+          ]
+        },
+        {
+          "en": "He said investors also worry that the government will borrow a lot early next year.",
+          "zh": "他说，投资者还担心政府明年年初会大量借钱。",
+          "phrases": [
+            {
+              "text": "worry",
+              "pos": "v.",
+              "meaning": "担心"
+            },
+            {
+              "text": "borrow",
+              "pos": "v.",
+              "meaning": "借入",
+              "note": "borrow 是借进来，lend 是借出去"
+            },
+            {
+              "text": "early next year",
+              "pos": "phr.",
+              "meaning": "明年年初"
+            }
+          ]
+        },
+        {
+          "en": "US stocks also fell a little on Monday after US military strikes on Cuba.",
+          "zh": "美国对古巴发动军事打击后，美股周一也小幅下跌。",
+          "phrases": [
+            {
+              "text": "stock",
+              "pos": "n.",
+              "meaning": "股票"
+            },
+            {
+              "text": "military",
+              "pos": "adj.",
+              "meaning": "军事的"
+            },
+            {
+              "text": "strike",
+              "pos": "n.",
+              "meaning": "打击，袭击",
+              "note": "这里不是“罢工”"
+            },
+            {
+              "text": "fall a little",
+              "pos": "phr.",
+              "meaning": "小幅下跌",
+              "note": "fell 是 fall 的过去式"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "en": "What should we watch next?",
+          "zh": "接下来要关注什么？",
+          "phrases": [
+            {
+              "text": "watch",
+              "pos": "v.",
+              "meaning": "关注，留意"
+            },
+            {
+              "text": "next",
+              "pos": "adv.",
+              "meaning": "接下来"
+            }
+          ]
+        },
+        {
+          "en": "On Wednesday, the US central bank, the Fed, will publish notes from its December meeting.",
+          "zh": "周三，美国的中央银行美联储将公布 12 月会议的纪要。",
+          "phrases": [
+            {
+              "text": "central bank",
+              "pos": "n.",
+              "meaning": "中央银行，央行"
+            },
+            {
+              "text": "the Fed",
+              "pos": "n.",
+              "meaning": "美联储",
+              "note": "Federal Reserve 的简称"
+            },
+            {
+              "text": "publish",
+              "pos": "v.",
+              "meaning": "公布，发布"
+            },
+            {
+              "text": "notes",
+              "pos": "n.",
+              "meaning": "记录，纪要",
+              "note": "和上一段的 note（国债）意思不同"
+            }
+          ]
+        },
+        {
+          "en": "The Fed raised its interest rate at that meeting.",
+          "zh": "美联储在那次会议上提高了利率。",
+          "phrases": [
+            {
+              "text": "raise",
+              "pos": "v.",
+              "meaning": "提高，上调"
+            },
+            {
+              "text": "interest rate",
+              "pos": "n.",
+              "meaning": "利率"
+            }
+          ]
+        },
+        {
+          "en": "Investors hope the notes will show if more increases are coming in 2027.",
+          "zh": "投资者希望纪要能透露 2027 年是否还会继续加息。",
+          "phrases": [
+            {
+              "text": "increase",
+              "pos": "n.",
+              "meaning": "上调，增加",
+              "note": "这里是名词"
+            },
+            {
+              "text": "show",
+              "pos": "v.",
+              "meaning": "显示，透露"
+            }
+          ]
+        },
+        {
+          "en": "China's lawmakers finish their meeting on Thursday.",
+          "zh": "中国的立法会议将于周四结束。",
+          "phrases": [
+            {
+              "text": "finish",
+              "pos": "v.",
+              "meaning": "结束，完成"
+            },
+            {
+              "text": "on Thursday",
+              "pos": "phr.",
+              "meaning": "在周四"
+            }
+          ]
+        },
+        {
+          "en": "And the new US chip law should start at the beginning of January.",
+          "zh": "而美国新的芯片法律应该会在 1 月初开始实施。",
+          "phrases": [
+            {
+              "text": "law",
+              "pos": "n.",
+              "meaning": "法律"
+            },
+            {
+              "text": "at the beginning of",
+              "pos": "phr.",
+              "meaning": "在……初"
+            },
+            {
+              "text": "should",
+              "pos": "v.",
+              "meaning": "应该会（表示推测）"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "charge",
+      "ipa": "/tʃɑːrdʒ/",
+      "pos": "v.",
+      "meaning": "起诉，指控",
+      "collocation": "charge someone with; bring charges against",
+      "example": "The police charged two men after the robbery."
+    },
+    {
+      "word": "server",
+      "ipa": "/ˈsɜːrvər/",
+      "pos": "n.",
+      "meaning": "服务器",
+      "collocation": "a web server; the server is down",
+      "example": "The website was slow because the server had a problem."
+    },
+    {
+      "word": "illegally",
+      "ipa": "/ɪˈliːɡəli/",
+      "pos": "adv.",
+      "meaning": "非法地",
+      "collocation": "park illegally; sell something illegally",
+      "example": "He had to pay because he parked illegally."
+    },
+    {
+      "word": "be worth",
+      "ipa": "/bi wɜːrθ/",
+      "pos": "phr.",
+      "meaning": "价值……；值得",
+      "collocation": "be worth a lot; be worth doing",
+      "example": "This old painting is worth a lot of money."
+    },
+    {
+      "word": "criminal",
+      "ipa": "/ˈkrɪmɪnl/",
+      "pos": "adj.",
+      "meaning": "刑事的，犯罪的",
+      "collocation": "criminal charges; a criminal case",
+      "example": "Stealing a car is a criminal act."
+    },
+    {
+      "word": "end up",
+      "ipa": "/end ʌp/",
+      "pos": "phr.",
+      "meaning": "最终到了，结果成为",
+      "collocation": "end up in; end up doing",
+      "example": "We took the wrong bus and ended up in another town."
+    },
+    {
+      "word": "limit",
+      "ipa": "/ˈlɪmɪt/",
+      "pos": "v.",
+      "meaning": "限制",
+      "collocation": "limit sales; limit the number of",
+      "example": "The museum limits the number of visitors each day."
+    },
+    {
+      "word": "draft",
+      "ipa": "/dræft/",
+      "pos": "n.",
+      "meaning": "草案，草稿",
+      "collocation": "a first draft; a draft law",
+      "example": "I wrote a first draft of my essay last night."
+    },
+    {
+      "word": "lawmaker",
+      "ipa": "/ˈlɔːmeɪkər/",
+      "pos": "n.",
+      "meaning": "立法者",
+      "collocation": "top lawmakers; lawmakers vote on",
+      "example": "Lawmakers will vote on the new plan next week."
+    },
+    {
+      "word": "punishment",
+      "ipa": "/ˈpʌnɪʃmənt/",
+      "pos": "n.",
+      "meaning": "处罚，惩罚",
+      "collocation": "face punishment; a heavy punishment",
+      "example": "Drivers who go too fast can face punishment."
+    },
+    {
+      "word": "demand",
+      "ipa": "/dɪˈmænd/",
+      "pos": "n.",
+      "meaning": "需求",
+      "collocation": "weak demand; demand for",
+      "example": "Demand for ice cream goes up in summer."
+    },
+    {
+      "word": "borrow",
+      "ipa": "/ˈbɑːroʊ/",
+      "pos": "v.",
+      "meaning": "借入",
+      "collocation": "borrow money from",
+      "example": "Can I borrow your pen for a minute?"
+    },
+    {
+      "word": "interest",
+      "ipa": "/ˈɪntrəst/",
+      "pos": "n.",
+      "meaning": "利息",
+      "collocation": "pay interest on; high interest",
+      "example": "The bank pays a little interest on my savings."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What do Singapore police say Megaspeed did?",
+      "options": [
+        "It made its own AI chips.",
+        "It worked with another firm to move 576 servers illegally.",
+        "It refused to pay its taxes.",
+        "It sold Nvidia to another company."
+      ],
+      "answer": 1,
+      "explanation": "文中说，警方称 Megaspeed 与另一家公司合作，非法转移了 576 台服务器。"
+    },
+    {
+      "question": "What do the reports say about where the servers went?",
+      "options": [
+        "They all reached China.",
+        "They are still in Singapore.",
+        "They do not say if the servers ended up in China.",
+        "They were sent back to the US."
+      ],
+      "answer": 2,
+      "explanation": "文中说报道没有说明这些服务器最终是否到了中国。"
+    },
+    {
+      "question": "What is true about China's AI law?",
+      "options": [
+        "It is a draft, so it can still change.",
+        "It started on Monday.",
+        "It has only six articles.",
+        "It is about the price of AI chips."
+      ],
+      "answer": 0,
+      "explanation": "文中说这是一份草案，还可以修改，而且通常要审议不止一次，所以还不是最终版本。"
+    },
+    {
+      "question": "Why did the US government have to pay higher interest on its notes?",
+      "options": [
+        "Because the Fed cut its interest rate",
+        "Because it sold too few notes",
+        "Because Singapore stopped buying them",
+        "Because demand was weaker than usual"
+      ],
+      "answer": 3,
+      "explanation": "文中说需求比平时弱，所以政府不得不支付更高的利息。"
+    },
+    {
+      "question": "What will happen on Wednesday?",
+      "options": [
+        "China's lawmakers will finish their meeting.",
+        "The Fed will publish notes from its December meeting.",
+        "The US chip law will start.",
+        "Megaspeed will go to court."
+      ],
+      "answer": 1,
+      "explanation": "最后一段说美联储周三将公布 12 月会议的纪要；中国的立法会议是周四结束。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Al Jazeera: Singapore charges Megaspeed with illegally transferring Nvidia chips",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "UPI: Singapore charges Megaspeed in Nvidia chip investigation",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/28/singapore-Megaspeed-charged/1301798433389",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Quartz: Singapore charges Megaspeed over $161.8 million in Nvidia servers",
+      "url": "https://qz.com/singapore-megaspeed-charges-nvidia-servers-122826",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "The Jerusalem Post: Singapore brings first criminal charges against Megaspeed over Nvidia chip smuggling to China",
+      "url": "https://www.jpost.com/business-and-innovation/article-919621",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Resultsense: China's draft AI law reaches top legislature for review",
+      "url": "https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "PANews: Draft Artificial Intelligence Law Submitted for First Review at NPC Standing Committee Session",
+      "url": "https://panews.io/articles/01a2ba6a-d90c-7320-89d1-133fe54c0814",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "ai.info: China sends draft AI law to legislature for first review",
+      "url": "https://ai.info/news/china-draft-ai-law-first-legislative-review",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Finimize: US Treasury Yields Rise After Weak Auction Demand",
+      "url": "https://finimize.com/content/us-treasury-yields-rise-after-weak-auction-demand",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Nasdaq: Two-Year, Five-Year Note Auctions Attract Mixed Demand",
+      "url": "https://www.nasdaq.com/articles/two-year-five-year-note-auctions-attract-mixed-demand",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Futu News: U.S. Treasury Market: Weak Demand in Bond Auctions; Treasuries Edge Lower in Thin Trading",
+      "url": "https://news.futunn.com/en/post/1008413835/us-treasury-market-weak-demand-in-bond-auctions-treasuries-edge",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "CBS News: Stock market sinks after U.S. airstrikes against Cuba",
+      "url": "https://cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "The Korea Times: Wall St falls as China chip bill, Cuba strikes rattle markets",
+      "url": "https://www.koreatimes.co.kr/world/20261229/wall-st-falls-as-china-chip-bill-cuba-strikes-rattle-markets",
+      "date": "2026-12-29"
+    }
+  ]
+}

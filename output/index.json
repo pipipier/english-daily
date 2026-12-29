@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-28T09:18:34",
+  "updated": "2026-12-29T09:17:33",
   "lessons": [
+    {
+      "id": "2026-12-29-news",
+      "date": "2026-12-29",
+      "level": "B1",
+      "topic": "News brief",
+      "category": "news",
+      "title": {
+        "en": "Singapore Charges Megaspeed Over Nvidia Servers, and China Starts Work on an AI Law",
+        "zh": "新加坡就英伟达服务器起诉 Megaspeed，中国开始审议人工智能法草案"
+      },
+      "summary_en": "Singapore charged the company Megaspeed over 576 servers with Nvidia chips. China's top lawmakers began to study a draft AI law, and the US government had to pay higher interest when it sold $139 billion of notes.",
+      "word_count": 350,
+      "reading_minutes": 2,
+      "duration": 154.611
+    },
     {
       "id": "2026-12-28-news",
       "date": "2026-12-28",
