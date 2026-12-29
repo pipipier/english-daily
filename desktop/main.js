@@ -170,7 +170,9 @@ function createOverlay() {
     show: false,
     webPreferences: { preload: path.join(__dirname, 'overlay-preload.js'), backgroundThrottling: false },
   });
-  overlayWin.setAlwaysOnTop(true, 'screen-saver');
+  // 层级用 floating：在普通窗口上面，但在 Dock 和各种菜单下面。
+  // 再高（比如 screen-saver）的话，这个透明窗口会盖在右键菜单上把点击吃掉——Dock 菜单里的「退出」就点不动了。
+  overlayWin.setAlwaysOnTop(true, 'floating');
   // skipTransformProcessType：默认做法会把应用临时变成「无 Dock 图标」的后台程序，
   // 之后 Dock 图标就不正常了（不显示，或者右键没有「退出」）。面板窗口不需要这一步也能盖在全屏应用上。
   overlayWin.setVisibleOnAllWorkspaces(true, { visibleOnFullScreen: true, skipTransformProcessType: true });
@@ -435,9 +437,10 @@ if (!app.requestSingleInstanceLock()) {
   });
   app.on('before-quit', () => {
     quitting = true;
-    // 悬浮窗和设置窗口不参与「要不要退出」，直接关掉
-    overlayWin?.destroy();
-    settingsWin?.destroy();
+    // 退出就是退出：所有窗口直接销毁，不走「能不能关」的询问（页面、打印窗口等都拦不住）
+    for (const win of BrowserWindow.getAllWindows()) win.destroy();
+    // 万一正常流程还是被什么卡住，半秒后强制结束进程
+    setTimeout(() => app.exit(0), 500);
   });
   app.on('will-quit', () => globalShortcut.unregisterAll());
   app.on('window-all-closed', () => app.quit());
