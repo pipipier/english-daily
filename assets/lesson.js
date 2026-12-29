@@ -102,11 +102,15 @@ const REPEAT_ORDER = Object.keys(REPEAT);
 
 const repeatMode = ({ loop, repeat }) => (loop ? 'sentence' : REPEAT[repeat] ? repeat : 'off');
 
+// 有鼠标的设备一般也有键盘，顺便提示快捷键
+const DEFAULT_HINT = matchMedia('(hover: hover)').matches
+  ? '点句子播放；← 上一句，→ 下一句，空格重听' : '点句子播放这一句';
+
 function renderPracticeBar() {
   return el('div', { class: 'practice' },
     el('button', { type: 'button', class: 'chip', id: 'btn-blind', 'aria-pressed': 'false', 'aria-label': '盲听', title: '盲听' }, icon('blind')),
     el('button', { type: 'button', class: 'chip', id: 'btn-repeat' }),
-    el('span', { class: 'hint', id: 'practice-hint', role: 'status' }, '点句子播放这一句'));
+    el('span', { class: 'hint', id: 'practice-hint', role: 'status' }, DEFAULT_HINT));
 }
 
 const NO_AUDIO_HINT = {
@@ -136,7 +140,7 @@ function applyPractice() {
   // 按钮只有图标，所以提示里写出开着的功能叫什么
   const hints = [blind ? '盲听：先听，长按句子看原文' : null, REPEAT[mode].hint].filter(Boolean);
   document.getElementById('practice-hint').textContent = !hasAudio ? NO_AUDIO_HINT[prefs.lang]
-    : hints.join('；') || '点句子播放这一句';
+    : hints.join('；') || DEFAULT_HINT;
 }
 
 // 练习按钮每次换课都会重建，所以在 #app 上统一监听
@@ -306,9 +310,30 @@ function setupSheet() {
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
 }
 
+// 快捷键：← 上一句，→ 下一句，空格重放当前句
+const KEY_OFFSET = { ArrowLeft: -1, ArrowRight: 1, ' ': 0 };
+
+function setupKeys() {
+  // 鼠标点过的按钮不留焦点，否则接着按空格会再触发一次那个按钮
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest?.('button');
+    if (e.detail > 0 && btn && btn === document.activeElement) btn.blur();
+  });
+  document.addEventListener('keydown', (e) => {
+    const offset = KEY_OFFSET[e.key];
+    if (offset === undefined || !hasAudio || e.defaultPrevented) return;
+    if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+    if (!sheet.hidden || document.body.classList.contains('words-open')) return; // 开着卡片或生词栏
+    if (e.key === ' ' && e.target.closest?.('button')) return; // 用 Tab 选中的按钮，空格照常是按下它
+    e.preventDefault(); // 空格不滚动页面，方向键不拖进度条
+    if (!e.repeat) playback.player.playNear(offset);
+  });
+}
+
 // 只绑定一次的控件
 setupLang();
 setupSheet();
 setupExport();
+setupKeys();
 document.getElementById('playbar').hidden = false;
 show(id);

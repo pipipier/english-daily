@@ -9,6 +9,7 @@ export class AudioController {
   #loop = false;
   #loopStart = 0;
   #current = null;
+  #picked = null; // 单独点播的那句；放整篇时为 null，按播放位置判断当前句
   #raf = 0;
   #onSentence;
   #onTime;
@@ -29,6 +30,7 @@ export class AudioController {
   load(timeline) {
     this.#setTimeline(timeline);
     this.#stopAt = null;
+    this.#picked = null;
     this.#current = null;
     this.#onSentence(null);
   }
@@ -43,14 +45,24 @@ export class AudioController {
   playSentence(id) {
     const s = this.#byId.get(id);
     if (!s) return;
+    this.#picked = id;
     this.#stopAt = s.end;
     this.#loopStart = s.start;
     this.#seekTo(s.start);
     this.#play();
   }
 
+  // 上一句 -1 / 重放当前句 0 / 下一句 1；还没开始放时都从第一句开始
+  playNear(offset) {
+    const id = this.#picked ?? findSentenceAt(this.#timeline, this.#audio.currentTime);
+    const i = this.#timeline.findIndex((s) => s.id === id);
+    const target = this.#timeline[i < 0 ? 0 : Math.max(0, i + offset)];
+    if (target) this.playSentence(target.id); // 最后一句之后没有下一句：不动
+  }
+
   playAll() {
     this.#stopAt = null;
+    this.#picked = null;
     this.#play();
   }
 
@@ -63,6 +75,7 @@ export class AudioController {
 
   seek(t) {
     this.#stopAt = null;
+    this.#picked = null;
     this.#seekTo(t);
     this.#update();
   }
@@ -74,7 +87,7 @@ export class AudioController {
   setRepeatOne(on) { this.#audio.loop = Boolean(on); }
 
   // 正在放某一句时改成放整篇：不在这句末尾停下
-  playThrough() { this.#stopAt = null; }
+  playThrough() { this.#stopAt = null; this.#picked = null; }
 
   setRate(r) {
     this.#audio.playbackRate = r;

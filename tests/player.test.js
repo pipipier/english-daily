@@ -127,3 +127,44 @@ test('播完触发 onEnded；load 换成新课的时间轴', () => {
   audio.tick(1.5);
   assert.deepEqual(seen, [null, 'x']);
 });
+
+test('playNear：上一句 / 重放 / 下一句，首尾不越界', () => {
+  const audio = new FakeAudio();
+  const player = new AudioController(audio, timeline);
+  player.playNear(1); // 还没开始：从第一句放
+  assert.equal(audio.currentTime, 6);
+  player.playNear(1);
+  assert.equal(audio.currentTime, 8.5);
+  audio.tick(9);
+  player.playNear(1); // 最后一句：不动
+  assert.equal(audio.currentTime, 9);
+  player.playNear(0);
+  assert.equal(audio.currentTime, 8.5);
+  player.playNear(-1);
+  assert.equal(audio.currentTime, 6);
+  player.playNear(-1); // 第一句：重放第一句
+  assert.equal(audio.currentTime, 6);
+});
+
+test('playNear：句尾略微越过下一句开头时，仍以刚放的那句为准', () => {
+  const audio = new FakeAudio();
+  const player = new AudioController(audio, [{ id: 'a', start: 0, end: 2 }, { id: 'b', start: 2, end: 4 }, { id: 'c', start: 4, end: 6 }]);
+  player.playSentence('a');
+  audio.tick(2.02);
+  assert.equal(audio.paused, true);
+  player.playNear(1);
+  assert.equal(audio.currentTime, 2);
+});
+
+test('playNear：放整篇或拖进度后，按播放位置判断当前句', () => {
+  const audio = new FakeAudio();
+  const player = new AudioController(audio, timeline);
+  player.playSentence('a');
+  player.playAll();
+  audio.tick(9);
+  player.playNear(0);
+  assert.equal(audio.currentTime, 8.5);
+  player.seek(7);
+  player.playNear(0);
+  assert.equal(audio.currentTime, 6);
+});
