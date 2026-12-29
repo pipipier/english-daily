@@ -1,6 +1,7 @@
 import { AudioController } from './player.js';
 import { buildTimeline, formatTime } from './timeline.js';
 import { audioUrl } from './data.js';
+import { icon } from './dom.js';
 
 const RATES = [0.75, 1, 1.25];
 const AUTO_SCROLL_PAUSE_MS = 3000;
@@ -40,7 +41,7 @@ export function createPlayback({ store, onEnded }) {
     },
     onTime: showTime,
     onState(playing) {
-      playBtn.textContent = playing ? '⏸' : '▶';
+      playBtn.replaceChildren(icon(playing ? 'pause' : 'play'));
       playBtn.setAttribute('aria-label', playing ? '暂停' : '播放');
     },
     onEnded,

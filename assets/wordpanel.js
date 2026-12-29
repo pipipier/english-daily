@@ -1,4 +1,4 @@
-import { el, setContent } from './dom.js';
+import { el, setContent, icon } from './dom.js';
 import { collectWords, pickRound, makeQuestion } from './drill.js';
 import { localDate } from './study.js';
 
@@ -37,7 +37,7 @@ export function createWordPanel({ store }) {
 
   const head = (text, ...extra) => el('div', { class: 'words-head' },
     el('h2', {}, text), ...extra,
-    el('button', { type: 'button', class: 'words-close', 'aria-label': '关闭生词栏', onclick: () => setOpen(false) }, '✕'));
+    el('button', { type: 'button', class: 'words-close', 'aria-label': '关闭生词栏', onclick: () => setOpen(false) }, icon('close')));
 
   function saveStar(item) {
     const btn = el('button', { type: 'button', class: 'star' });
@@ -52,8 +52,8 @@ export function createWordPanel({ store }) {
   }
 
   const easyBtn = (item, onclick) => el('button', {
-    type: 'button', class: 'easy', 'aria-label': `标为 easy，以后不再出现：${item.word}`, title: '以后不再出现', onclick,
-  }, 'easy');
+    type: 'button', class: 'easy mark', 'aria-label': `标为 easy，以后不再出现：${item.word}`, title: '标为 easy，以后不再出现', onclick,
+  }, icon('check'));
 
   function markEasy(item) {
     // 标记后这一行会消失，把焦点交给「撤销」

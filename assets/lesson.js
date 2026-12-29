@@ -1,5 +1,5 @@
 import { loadLesson, loadIndex, isValidId, lessonUrl, HttpError, categoryOf, homeUrl } from './data.js';
-import { el, setContent, showError, showLoading } from './dom.js';
+import { el, setContent, showError, showLoading, icon } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { segmentSentence } from './text.js';
 import { createPlayback } from './playbar.js';
@@ -95,10 +95,11 @@ function renderSources(a) {
 
 function renderPracticeBar() {
   return el('div', { class: 'practice' },
-    el('button', { type: 'button', class: 'chip', id: 'btn-blind', 'aria-pressed': 'false' }, '盲听'),
-    el('button', { type: 'button', class: 'chip', id: 'btn-loop', 'aria-pressed': 'false' }, '单句循环'),
-    el('button', { type: 'button', class: 'chip', id: 'btn-repeat-one', 'aria-pressed': 'false' }, '单篇循环'),
-    el('button', { type: 'button', class: 'chip', id: 'btn-repeat-list', 'aria-pressed': 'false' }, '列表循环'),
+    [['btn-blind', 'blind', '盲听'], ['btn-loop', 'loop-sentence', '单句循环'],
+      ['btn-repeat-one', 'repeat-one', '单篇循环'], ['btn-repeat-list', 'repeat-list', '列表循环']]
+      .map(([id, name, label]) => el('button', {
+        type: 'button', class: 'chip', id, 'aria-pressed': 'false', 'aria-label': label, title: label,
+      }, icon(name))),
     el('span', { class: 'hint', id: 'practice-hint' }, '点句子播放这一句'));
 }
 
@@ -124,11 +125,15 @@ function applyPractice() {
   listBtn.hidden = !hasAudio;
   playback.player.setLoop(loop);
   playback.player.setRepeatOne(mode === 'one');
+  // 按钮只有图标，所以提示里写出开着的功能叫什么
+  const hints = [
+    blind ? '盲听：先听，长按句子看原文' : null,
+    loop ? '单句循环：点一句会一直重复'
+      : mode === 'one' ? '单篇循环：放完从头再放'
+        : mode === 'list' ? '列表循环：放完接着放下一课' : null,
+  ].filter(Boolean);
   document.getElementById('practice-hint').textContent = !hasAudio ? '长按句子看这一句的中文，点划线词看释义'
-    : blind ? '先听，长按句子看原文'
-    : loop ? '点一句会一直重复，暂停即停'
-      : mode === 'list' ? '放完自动接着放下一课'
-        : mode === 'one' ? '这一课放完从头再放' : '点句子播放这一句';
+    : hints.join('；') || '点句子播放这一句';
 }
 
 // 练习按钮每次换课都会重建，所以在 #app 上统一监听
