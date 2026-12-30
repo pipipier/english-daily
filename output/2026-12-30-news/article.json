@@ -1,0 +1,909 @@
+{
+  "id": "2026-12-30-news",
+  "date": "2026-12-30",
+  "level": "B1",
+  "topic": "News brief",
+  "category": "news",
+  "title": {
+    "en": "UK Watchdog Says Keep Bank Passwords Away From AI Agents, and Anthropic Removes a Hidden Test",
+    "zh": "英国监管机构提醒别把银行密码交给 AI 智能体，Anthropic 移除一项隐藏测试"
+  },
+  "summary_en": "The UK's financial watchdog told people not to share bank passwords with AI agents. Anthropic turned off a hidden test in its Claude apps, and company deals around the world reached $5.2 trillion in 2026.",
+  "word_count": 328,
+  "reading_minutes": 2,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 0.9,
+    "duration": 151.19,
+    "title": {
+      "start": 0.0,
+      "end": 6.891
+    }
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "en": "Today's news is about how much we can trust AI tools.",
+          "zh": "今天的新闻讲的是我们能在多大程度上信任 AI 工具。",
+          "phrases": [
+            {
+              "text": "trust",
+              "pos": "v.",
+              "meaning": "信任"
+            },
+            {
+              "text": "tool",
+              "pos": "n.",
+              "meaning": "工具"
+            },
+            {
+              "text": "how much",
+              "pos": "phr.",
+              "meaning": "多大程度上，多少"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 8.091,
+            "end": 11.632
+          }
+        },
+        {
+          "en": "Britain's financial watchdog told people to keep their bank passwords away from AI agents.",
+          "zh": "英国金融监管机构提醒人们，不要把银行密码交给 AI 智能体。",
+          "phrases": [
+            {
+              "text": "watchdog",
+              "pos": "n.",
+              "meaning": "监管机构",
+              "note": "本义是“看门狗”，新闻里常指监督某个行业的机构"
+            },
+            {
+              "text": "financial",
+              "pos": "adj.",
+              "meaning": "金融的"
+            },
+            {
+              "text": "keep ... away from",
+              "pos": "phr.",
+              "meaning": "不让……接触，使……远离"
+            },
+            {
+              "text": "AI agent",
+              "pos": "n.",
+              "meaning": "AI 智能体，AI 代理"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 12.082,
+            "end": 18.098
+          }
+        },
+        {
+          "en": "Anthropic turned off a hidden test in its Claude apps.",
+          "zh": "Anthropic 关闭了 Claude 应用里的一项隐藏测试。",
+          "phrases": [
+            {
+              "text": "turn off",
+              "pos": "phr.",
+              "meaning": "关闭，关掉"
+            },
+            {
+              "text": "hidden",
+              "pos": "adj.",
+              "meaning": "隐藏的"
+            }
+          ],
+          "id": "p1s3",
+          "audio": {
+            "start": 18.548,
+            "end": 21.556
+          }
+        },
+        {
+          "en": "And new data shows that companies made very big deals this year.",
+          "zh": "另外，新数据显示，今年企业之间达成了规模非常大的交易。",
+          "phrases": [
+            {
+              "text": "data",
+              "pos": "n.",
+              "meaning": "数据"
+            },
+            {
+              "text": "make a deal",
+              "pos": "phr.",
+              "meaning": "达成交易"
+            }
+          ],
+          "id": "p1s4",
+          "audio": {
+            "start": 22.006,
+            "end": 25.825
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "sentences": [
+        {
+          "en": "On Tuesday, the UK's Financial Conduct Authority, or FCA, gave a warning about AI agents.",
+          "zh": "周二，英国金融行为监管局（FCA）就 AI 智能体发出了警告。",
+          "phrases": [
+            {
+              "text": "Financial Conduct Authority",
+              "pos": "n.",
+              "meaning": "（英国）金融行为监管局",
+              "note": "简称 FCA"
+            },
+            {
+              "text": "give a warning",
+              "pos": "phr.",
+              "meaning": "发出警告"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 26.925,
+            "end": 34.071
+          }
+        },
+        {
+          "en": "An AI agent is a program that can do tasks for you by itself.",
+          "zh": "AI 智能体是一种可以自己替你完成任务的程序。",
+          "phrases": [
+            {
+              "text": "program",
+              "pos": "n.",
+              "meaning": "程序"
+            },
+            {
+              "text": "task",
+              "pos": "n.",
+              "meaning": "任务"
+            },
+            {
+              "text": "by itself",
+              "pos": "phr.",
+              "meaning": "自己，独立地"
+            }
+          ],
+          "id": "p2s2",
+          "audio": {
+            "start": 34.521,
+            "end": 39.023
+          }
+        },
+        {
+          "en": "The FCA said people should not share bank passwords or login details with these agents.",
+          "zh": "FCA 表示，人们不应该把银行密码或登录信息告诉这些智能体。",
+          "phrases": [
+            {
+              "text": "share ... with",
+              "pos": "phr.",
+              "meaning": "把……告诉，与……分享"
+            },
+            {
+              "text": "login details",
+              "pos": "n.",
+              "meaning": "登录信息"
+            }
+          ],
+          "id": "p2s3",
+          "audio": {
+            "start": 39.473,
+            "end": 45.126
+          }
+        },
+        {
+          "en": "Before you let an agent act, you should check what it can reach and set clear limits.",
+          "zh": "在让智能体替你行动之前，你应该先查清它能接触到什么，并设好明确的限制。",
+          "phrases": [
+            {
+              "text": "act",
+              "pos": "v.",
+              "meaning": "行动，采取行动"
+            },
+            {
+              "text": "reach",
+              "pos": "v.",
+              "meaning": "接触到，访问到",
+              "note": "这里不是“到达”"
+            },
+            {
+              "text": "set limits",
+              "pos": "phr.",
+              "meaning": "设定限制"
+            }
+          ],
+          "id": "p2s4",
+          "audio": {
+            "start": 45.576,
+            "end": 50.141
+          }
+        },
+        {
+          "en": "Some banks, such as HSBC, already ban AI agents from customer accounts.",
+          "zh": "一些银行，比如汇丰银行，已经禁止 AI 智能体进入客户账户。",
+          "phrases": [
+            {
+              "text": "ban ... from",
+              "pos": "phr.",
+              "meaning": "禁止……进入／做"
+            },
+            {
+              "text": "such as",
+              "pos": "phr.",
+              "meaning": "比如"
+            },
+            {
+              "text": "account",
+              "pos": "n.",
+              "meaning": "账户"
+            }
+          ],
+          "id": "p2s5",
+          "audio": {
+            "start": 50.591,
+            "end": 56.138
+          }
+        },
+        {
+          "en": "The FCA did not say that anyone has lost money so far.",
+          "zh": "FCA 没有说到目前为止已有人因此损失了钱。",
+          "phrases": [
+            {
+              "text": "lose money",
+              "pos": "phr.",
+              "meaning": "损失钱",
+              "note": "lost 是 lose 的过去分词"
+            },
+            {
+              "text": "so far",
+              "pos": "phr.",
+              "meaning": "到目前为止"
+            }
+          ],
+          "id": "p2s6",
+          "audio": {
+            "start": 56.588,
+            "end": 60.321
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Anthropic is the company behind the Claude chatbot.",
+          "zh": "Anthropic 是开发 Claude 聊天机器人的公司。",
+          "phrases": [
+            {
+              "text": "the company behind",
+              "pos": "phr.",
+              "meaning": "……背后的公司，开发……的公司"
+            },
+            {
+              "text": "chatbot",
+              "pos": "n.",
+              "meaning": "聊天机器人"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 61.421,
+            "end": 64.707
+          }
+        },
+        {
+          "en": "A developer found a hidden test inside its desktop app.",
+          "zh": "一位开发者在它的桌面应用里发现了一项隐藏测试。",
+          "phrases": [
+            {
+              "text": "developer",
+              "pos": "n.",
+              "meaning": "开发者，程序员"
+            },
+            {
+              "text": "desktop app",
+              "pos": "n.",
+              "meaning": "桌面应用"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 65.157,
+            "end": 68.741
+          }
+        },
+        {
+          "en": "The test could collect 136 pieces of information about a user's computer.",
+          "zh": "这项测试可以收集用户电脑的 136 项信息。",
+          "phrases": [
+            {
+              "text": "collect",
+              "pos": "v.",
+              "meaning": "收集"
+            },
+            {
+              "text": "a piece of information",
+              "pos": "phr.",
+              "meaning": "一条信息",
+              "note": "information 不可数，要用 piece 来计数"
+            }
+          ],
+          "id": "p3s3",
+          "audio": {
+            "start": 69.191,
+            "end": 74.844
+          }
+        },
+        {
+          "en": "Anthropic said it wanted to catch people who resell access to Claude, which breaks its rules.",
+          "zh": "Anthropic 说，它是想抓出转卖 Claude 使用权的人，这种做法违反了它的规定。",
+          "phrases": [
+            {
+              "text": "resell",
+              "pos": "v.",
+              "meaning": "转卖"
+            },
+            {
+              "text": "access to",
+              "pos": "phr.",
+              "meaning": "……的使用权"
+            },
+            {
+              "text": "break the rules",
+              "pos": "phr.",
+              "meaning": "违反规定"
+            }
+          ],
+          "id": "p3s4",
+          "audio": {
+            "start": 75.294,
+            "end": 80.713
+          }
+        },
+        {
+          "en": "It said the test reached fewer than 10% of personal accounts and did not read chats.",
+          "zh": "它说，这项测试涉及不到 10% 的个人账户，也没有读取聊天内容。",
+          "phrases": [
+            {
+              "text": "fewer than",
+              "pos": "phr.",
+              "meaning": "少于，不到"
+            },
+            {
+              "text": "personal",
+              "pos": "adj.",
+              "meaning": "个人的"
+            },
+            {
+              "text": "reach",
+              "pos": "v.",
+              "meaning": "涉及，覆盖到"
+            }
+          ],
+          "id": "p3s5",
+          "audio": {
+            "start": 81.163,
+            "end": 86.347
+          }
+        },
+        {
+          "en": "The company apologized and is now deleting the data.",
+          "zh": "该公司已经道歉，目前正在删除这些数据。",
+          "phrases": [
+            {
+              "text": "apologize",
+              "pos": "v.",
+              "meaning": "道歉"
+            },
+            {
+              "text": "delete",
+              "pos": "v.",
+              "meaning": "删除"
+            }
+          ],
+          "id": "p3s6",
+          "audio": {
+            "start": 86.797,
+            "end": 90.381
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "sentences": [
+        {
+          "en": "Companies also spent a lot on buying other companies in 2026.",
+          "zh": "2026 年，企业在收购其他公司上也花了很多钱。",
+          "phrases": [
+            {
+              "text": "spend ... on",
+              "pos": "phr.",
+              "meaning": "在……上花（钱）",
+              "note": "spent 是 spend 的过去式"
+            },
+            {
+              "text": "a lot",
+              "pos": "phr.",
+              "meaning": "很多"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 91.481,
+            "end": 96.857
+          }
+        },
+        {
+          "en": "The value of these deals rose 15% to $5.2 trillion, according to the data firm LSEG.",
+          "zh": "据数据公司 LSEG 统计，这些交易的总额增长了 15%，达到 5.2 万亿美元。",
+          "phrases": [
+            {
+              "text": "value",
+              "pos": "n.",
+              "meaning": "金额，价值"
+            },
+            {
+              "text": "trillion",
+              "pos": "n.",
+              "meaning": "万亿"
+            },
+            {
+              "text": "rise ... to",
+              "pos": "phr.",
+              "meaning": "增长……，达到……",
+              "note": "rose 是 rise 的过去式"
+            },
+            {
+              "text": "according to",
+              "pos": "prep.",
+              "meaning": "根据，据"
+            }
+          ],
+          "id": "p4s2",
+          "audio": {
+            "start": 97.307,
+            "end": 104.709
+          }
+        },
+        {
+          "en": "SpaceX bought the AI company xAI for $250 billion, the largest deal on record.",
+          "zh": "SpaceX 以 2500 亿美元收购了 AI 公司 xAI，这是有记录以来最大的一笔交易。",
+          "phrases": [
+            {
+              "text": "on record",
+              "pos": "phr.",
+              "meaning": "有记录以来"
+            },
+            {
+              "text": "billion",
+              "pos": "n.",
+              "meaning": "十亿"
+            },
+            {
+              "text": "buy ... for",
+              "pos": "phr.",
+              "meaning": "以……（价格）买下",
+              "note": "bought 是 buy 的过去式"
+            }
+          ],
+          "id": "p4s3",
+          "audio": {
+            "start": 105.159,
+            "end": 112.327
+          }
+        },
+        {
+          "en": "Bankers told Reuters that they expect another strong year in 2027.",
+          "zh": "银行家们对路透社表示，他们预计 2027 年又会是强劲的一年。",
+          "phrases": [
+            {
+              "text": "banker",
+              "pos": "n.",
+              "meaning": "银行家"
+            },
+            {
+              "text": "expect",
+              "pos": "v.",
+              "meaning": "预计，预期"
+            },
+            {
+              "text": "Reuters",
+              "pos": "n.",
+              "meaning": "路透社"
+            }
+          ],
+          "id": "p4s4",
+          "audio": {
+            "start": 112.777,
+            "end": 118.175
+          }
+        },
+        {
+          "en": "But they said falling tech shares and higher interest rates could slow things down.",
+          "zh": "但他们说，科技股下跌和利率上升可能会让交易放缓。",
+          "phrases": [
+            {
+              "text": "share",
+              "pos": "n.",
+              "meaning": "股票",
+              "note": "这里是名词，不是“分享”"
+            },
+            {
+              "text": "interest rate",
+              "pos": "n.",
+              "meaning": "利率"
+            },
+            {
+              "text": "slow down",
+              "pos": "phr.",
+              "meaning": "使放缓"
+            }
+          ],
+          "id": "p4s5",
+          "audio": {
+            "start": 118.625,
+            "end": 123.211
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "sentences": [
+        {
+          "en": "What should we watch next?",
+          "zh": "接下来要关注什么？",
+          "phrases": [
+            {
+              "text": "watch",
+              "pos": "v.",
+              "meaning": "关注，留意"
+            },
+            {
+              "text": "next",
+              "pos": "adv.",
+              "meaning": "接下来"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 124.311,
+            "end": 125.805
+          }
+        },
+        {
+          "en": "Later on Wednesday, the US central bank, the Fed, will publish notes from its December meeting.",
+          "zh": "周三晚些时候，美国的中央银行美联储将公布 12 月会议的纪要。",
+          "phrases": [
+            {
+              "text": "central bank",
+              "pos": "n.",
+              "meaning": "中央银行，央行"
+            },
+            {
+              "text": "the Fed",
+              "pos": "n.",
+              "meaning": "美联储",
+              "note": "Federal Reserve 的简称"
+            },
+            {
+              "text": "publish",
+              "pos": "v.",
+              "meaning": "公布，发布"
+            },
+            {
+              "text": "notes",
+              "pos": "n.",
+              "meaning": "记录，纪要"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 126.255,
+            "end": 132.143
+          }
+        },
+        {
+          "en": "The Fed raised its interest rate at that meeting, so investors want to know its plans for 2027.",
+          "zh": "美联储在那次会议上提高了利率，所以投资者想知道它 2027 年的打算。",
+          "phrases": [
+            {
+              "text": "raise",
+              "pos": "v.",
+              "meaning": "提高，上调"
+            },
+            {
+              "text": "investor",
+              "pos": "n.",
+              "meaning": "投资者"
+            },
+            {
+              "text": "plan",
+              "pos": "n.",
+              "meaning": "打算，计划"
+            }
+          ],
+          "id": "p5s3",
+          "audio": {
+            "start": 132.593,
+            "end": 139.526
+          }
+        },
+        {
+          "en": "The new US law on AI chip sales to China should start at the beginning of January.",
+          "zh": "美国限制向中国出售 AI 芯片的新法律应该会在 1 月初开始实施。",
+          "phrases": [
+            {
+              "text": "chip",
+              "pos": "n.",
+              "meaning": "芯片"
+            },
+            {
+              "text": "sales",
+              "pos": "n.",
+              "meaning": "销售"
+            },
+            {
+              "text": "at the beginning of",
+              "pos": "phr.",
+              "meaning": "在……初"
+            }
+          ],
+          "id": "p5s4",
+          "audio": {
+            "start": 139.976,
+            "end": 145.651
+          }
+        },
+        {
+          "en": "And people will watch how tech companies answer the FCA's warning.",
+          "zh": "人们也会关注科技公司如何回应 FCA 的警告。",
+          "phrases": [
+            {
+              "text": "answer",
+              "pos": "v.",
+              "meaning": "回应",
+              "note": "这里不是“回答问题”"
+            },
+            {
+              "text": "warning",
+              "pos": "n.",
+              "meaning": "警告"
+            }
+          ],
+          "id": "p5s5",
+          "audio": {
+            "start": 146.101,
+            "end": 150.09
+          }
+        }
+      ],
+      "id": "p5"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "watchdog",
+      "ipa": "/ˈwɑːtʃdɔːɡ/",
+      "pos": "n.",
+      "meaning": "监管机构",
+      "collocation": "a financial watchdog; a consumer watchdog",
+      "example": "The food watchdog checks restaurants in the city."
+    },
+    {
+      "word": "password",
+      "ipa": "/ˈpæswɜːrd/",
+      "pos": "n.",
+      "meaning": "密码",
+      "collocation": "change your password; a strong password",
+      "example": "I forgot my password, so I could not open my email."
+    },
+    {
+      "word": "warning",
+      "ipa": "/ˈwɔːrnɪŋ/",
+      "pos": "n.",
+      "meaning": "警告",
+      "collocation": "give a warning; a weather warning",
+      "example": "There is a storm warning for tonight."
+    },
+    {
+      "word": "ban",
+      "ipa": "/bæn/",
+      "pos": "v.",
+      "meaning": "禁止",
+      "collocation": "ban someone from; ban smoking",
+      "example": "The school banned phones in class."
+    },
+    {
+      "word": "account",
+      "ipa": "/əˈkaʊnt/",
+      "pos": "n.",
+      "meaning": "账户",
+      "collocation": "a bank account; open an account",
+      "example": "She opened a bank account when she got her first job."
+    },
+    {
+      "word": "limit",
+      "ipa": "/ˈlɪmɪt/",
+      "pos": "n.",
+      "meaning": "限制，限度",
+      "collocation": "set a limit; a speed limit",
+      "example": "My parents set a limit on my screen time."
+    },
+    {
+      "word": "hidden",
+      "ipa": "/ˈhɪdn/",
+      "pos": "adj.",
+      "meaning": "隐藏的",
+      "collocation": "a hidden camera; hidden costs",
+      "example": "The cheap ticket had some hidden costs."
+    },
+    {
+      "word": "collect",
+      "ipa": "/kəˈlekt/",
+      "pos": "v.",
+      "meaning": "收集",
+      "collocation": "collect data; collect information",
+      "example": "The app collects data about how far you walk."
+    },
+    {
+      "word": "resell",
+      "ipa": "/ˌriːˈsel/",
+      "pos": "v.",
+      "meaning": "转卖",
+      "collocation": "resell tickets; resell at a higher price",
+      "example": "He bought concert tickets and tried to resell them."
+    },
+    {
+      "word": "apologize",
+      "ipa": "/əˈpɑːlədʒaɪz/",
+      "pos": "v.",
+      "meaning": "道歉",
+      "collocation": "apologize for; apologize to someone",
+      "example": "He apologized for being late."
+    },
+    {
+      "word": "delete",
+      "ipa": "/dɪˈliːt/",
+      "pos": "v.",
+      "meaning": "删除",
+      "collocation": "delete a file; delete a message",
+      "example": "I deleted the old photos from my phone."
+    },
+    {
+      "word": "deal",
+      "ipa": "/diːl/",
+      "pos": "n.",
+      "meaning": "交易，协议",
+      "collocation": "make a deal; a big deal",
+      "example": "The two companies made a deal last week."
+    },
+    {
+      "word": "on record",
+      "ipa": "/ɑːn ˈrekərd/",
+      "pos": "phr.",
+      "meaning": "有记录以来",
+      "collocation": "the largest on record; the hottest day on record",
+      "example": "Last summer was the hottest on record."
+    },
+    {
+      "word": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pos": "v.",
+      "meaning": "预计，预期",
+      "collocation": "expect to do; expect a strong year",
+      "example": "We expect rain this afternoon."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the FCA tell people?",
+      "options": [
+        "To stop using online banking",
+        "Not to share bank passwords with AI agents",
+        "To move their money to HSBC",
+        "To buy shares in AI companies"
+      ],
+      "answer": 1,
+      "explanation": "文中说 FCA 表示人们不应该把银行密码或登录信息告诉 AI 智能体。"
+    },
+    {
+      "question": "What does the article say about HSBC?",
+      "options": [
+        "It already bans AI agents from customer accounts.",
+        "It made its own AI agent.",
+        "It lost money because of AI agents.",
+        "It asked the FCA to give the warning."
+      ],
+      "answer": 0,
+      "explanation": "文中说汇丰等一些银行已经禁止 AI 智能体进入客户账户。"
+    },
+    {
+      "question": "Why did Anthropic say it ran the hidden test?",
+      "options": [
+        "To read users' chats",
+        "To make the app faster",
+        "To catch people who resell access to Claude",
+        "To sell data to other companies"
+      ],
+      "answer": 2,
+      "explanation": "文中说 Anthropic 是想抓出转卖 Claude 使用权的人，并表示测试没有读取聊天内容。"
+    },
+    {
+      "question": "What was the largest deal on record?",
+      "options": [
+        "LSEG bought Reuters.",
+        "HSBC bought an AI company.",
+        "Anthropic bought xAI.",
+        "SpaceX bought xAI for $250 billion."
+      ],
+      "answer": 3,
+      "explanation": "文中说 SpaceX 以 2500 亿美元收购 xAI，是有记录以来最大的一笔交易。"
+    },
+    {
+      "question": "What will the Fed do later on Wednesday?",
+      "options": [
+        "Raise its interest rate again",
+        "Publish notes from its December meeting",
+        "Start the new chip law",
+        "Answer the FCA's warning"
+      ],
+      "answer": 1,
+      "explanation": "最后一段说美联储周三晚些时候将公布 12 月会议的纪要；加息是在 12 月那次会议上发生的。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Al Jazeera: UK watchdog warns consumers against sharing bank logins with AI agents",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "IBTimes UK: FCA Warns Consumers Against Sharing Bank Logins as One in Eight Would Let AI Invest £100",
+      "url": "https://www.ibtimes.co.uk/fca-warns-against-sharing-bank-details-ai-agents-1841734",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Engadget: Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Forbes: What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool",
+      "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/29/anthropic-shuts-down-claude-tracking-tool-after-users-cancel-subscriptions/",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Investing.com (Reuters): Megadeals to drive global M&A surge into 2027, bankers say",
+      "url": "https://www.investing.com/news/economy-news/megadeals-to-drive-global-ma-surge-into-2027-bankers-say-5106155",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "TimesLIVE (Reuters): Data indicates 2027 to be a banner year for M&A, say bankers",
+      "url": "https://timeslive.co.za/news/business/2026-12-29-data-indicates-2027-to-be-a-banner-year-for-ma-say-bankers",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "The Inference: The Fed releases its December meeting minutes on Wednesday",
+      "url": "https://theinference.org/article/fed-minutes-land-wednesday-december-30-and-they-decide-whether-the-january-hike-is-a-done-deal",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "QUE.com: No Signature, Still Law: Chip Export Curbs Take Effect Jan. 1 as Asian Markets Slide",
+      "url": "https://que.com/no-signature-still-law-chip-export-curbs-take-effect-jan-1-as-asian-markets-slide/",
+      "date": "2026-12-28"
+    }
+  ]
+}

@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-29T09:36:09",
+  "updated": "2026-12-30T09:19:01",
   "lessons": [
+    {
+      "id": "2026-12-30-news",
+      "date": "2026-12-30",
+      "level": "B1",
+      "topic": "News brief",
+      "category": "news",
+      "title": {
+        "en": "UK Watchdog Says Keep Bank Passwords Away From AI Agents, and Anthropic Removes a Hidden Test",
+        "zh": "英国监管机构提醒别把银行密码交给 AI 智能体，Anthropic 移除一项隐藏测试"
+      },
+      "summary_en": "The UK's financial watchdog told people not to share bank passwords with AI agents. Anthropic turned off a hidden test in its Claude apps, and company deals around the world reached $5.2 trillion in 2026.",
+      "word_count": 328,
+      "reading_minutes": 2,
+      "duration": 151.19
+    },
     {
       "id": "2026-12-29-news",
       "date": "2026-12-29",
