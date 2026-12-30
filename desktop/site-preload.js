@@ -104,7 +104,22 @@ ipcRenderer.on('command', (_e, name, arg) => {
   else if (KEYS[name]) document.dispatchEvent(new KeyboardEvent('keydown', { key: KEYS[name], bubbles: true, cancelable: true }));
 });
 
+// 首页右上角加一个入口，在线上课程和本机课程库之间切换（本地课程的地址是 站点/local/）
+function addLibrarySwitch() {
+  const nav = document.querySelector('.topnav .nav-right');
+  const title = document.querySelector('.topnav .site-title');
+  if (!nav || !title) return; // 只有首页有站名
+  const local = /\/local\/(index\.html)?$/.test(location.pathname);
+  const link = document.createElement('a');
+  link.href = local ? '../' : 'local/#article'; // 本地课程都归在「其它文章」
+  link.textContent = local ? '在线课程' : '本地课程';
+  link.style.marginRight = '8px';
+  nav.prepend(link);
+  if (local) title.textContent += ' · 本地';
+}
+
 window.addEventListener('DOMContentLoaded', () => {
+  addLibrarySwitch();
   audio = document.getElementById('audio');
   const app = document.getElementById('app');
   if (!audio || !app) return; // 首页、生词本：没有播放器

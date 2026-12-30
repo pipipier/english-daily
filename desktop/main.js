@@ -1,9 +1,11 @@
 // English Daily 桌面版：主窗口直接打开线上站点，另开一个置顶的透明悬浮窗显示当前朗读的句子
-const { app, BrowserWindow, Menu, Tray, globalShortcut, ipcMain, nativeImage, screen, shell, systemPreferences } = require('electron');
+const { app, BrowserWindow, Menu, Tray, globalShortcut, ipcMain, nativeImage, net, protocol, screen, shell, systemPreferences } = require('electron');
+const { Readable } = require('node:stream');
 const fs = require('node:fs');
 const path = require('node:path');
 
 const SITE = 'https://pipipier.github.io/english-daily/';
+const LOCAL = `${SITE}local/`; // 本地课程：同一套网页，课程数据换成本机课程库里的
 const LANGS = ['both', 'en', 'zh'];
 
 let mainWin = null;
@@ -83,6 +85,60 @@ function saveSettings() {
     fs.promises.writeFile(settingsFile(), JSON.stringify(settings, null, 2)).catch((err) => console.error(err));
   }, 300);
 }
+
+// ---------- 本地课程库 ----------
+// 自己加的课程（比如用 tools/bbc_eaw.py 做的）放在 userData/library，只在这台电脑上，不随网站发布。
+// 做法：地址 SITE/local/ 下的网页和脚本照旧取线上那一份，只有 output/ 里的课程数据改读本机文件。
+// 这样和线上课程是同一个站点：生词本、学习记录、偏好设置都是共用的。
+const libraryDir = () => path.join(app.getPath('userData'), 'library');
+const MIME = { '.json': 'application/json; charset=utf-8', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4', '.wav': 'audio/wav' };
+const online = (url) => net.fetch(url, { bypassCustomProtocolHandlers: true });
+
+async function serveLibraryFile(rel, request) {
+  const root = libraryDir();
+  const file = path.resolve(root, rel);
+  const stat = file.startsWith(root + path.sep) ? await fs.promises.stat(file).catch(() => null) : null;
+  if (!stat?.isFile()) {
+    // 课程库还是空的：给一个空列表；其它找不到的（比如从生词本点进一篇线上课程）去线上取
+    if (rel === 'index.json') return Response.json({ lessons: [] });
+    return online(`${SITE}output/${rel}`);
+  }
+  const headers = {
+    'Content-Type': MIME[path.extname(file).toLowerCase()] ?? 'application/octet-stream',
+    'Accept-Ranges': 'bytes',
+    'Cache-Control': 'no-cache',
+  };
+  // 音频拖动进度靠 Range 请求
+  const range = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get('range') ?? '');
+  let start = 0;
+  let end = stat.size - 1;
+  if (range && (range[1] || range[2])) {
+    if (range[1]) {
+      start = Number(range[1]);
+      if (range[2]) end = Math.min(end, Number(range[2]));
+    } else {
+      start = Math.max(0, stat.size - Number(range[2]));
+    }
+    if (start > end) return new Response(null, { status: 416, headers: { 'Content-Range': `bytes */${stat.size}` } });
+    headers['Content-Range'] = `bytes ${start}-${end}/${stat.size}`;
+  }
+  headers['Content-Length'] = String(end - start + 1);
+  const body = request.method === 'HEAD' || stat.size === 0 ? null : Readable.toWeb(fs.createReadStream(file, { start, end }));
+  return new Response(body, { status: range ? 206 : 200, headers });
+}
+
+function installLocalLibrary() {
+  fs.mkdirSync(libraryDir(), { recursive: true });
+  protocol.handle('https', (request) => {
+    if (!request.url.startsWith(LOCAL)) return net.fetch(request, { bypassCustomProtocolHandlers: true });
+    const { pathname, search } = new URL(request.url);
+    const rel = decodeURIComponent(pathname.slice(new URL(LOCAL).pathname.length));
+    if (rel.startsWith('output/')) return serveLibraryFile(rel.slice('output/'.length), request);
+    return online(SITE + rel + search);
+  });
+}
+
+const openCourses = (url) => { showMain(); mainWin?.loadURL(url); };
 
 // ---------- 主窗口 ----------
 const inSite = (url) => url.startsWith(SITE);
@@ -338,6 +394,10 @@ function buildMenus() {
       label: '显示',
       submenu: [
         { label: '打开主窗口', accelerator: 'CommandOrControl+1', click: showMain },
+        { label: '在线课程', accelerator: 'CommandOrControl+2', click: () => openCourses(SITE) },
+        { label: '本地课程', accelerator: 'CommandOrControl+3', click: () => openCourses(`${LOCAL}#article`) },
+        { label: '打开本地课程文件夹', click: () => shell.openPath(libraryDir()) },
+        { type: 'separator' },
         { role: 'reload' },
         { role: 'toggleDevTools' },
         { type: 'separator' },
@@ -353,6 +413,8 @@ function buildMenus() {
   const quickMenu = [
     header(lastState?.title || 'English Daily'),
     { label: '打开主窗口', click: showMain },
+    { label: '在线课程', click: () => openCourses(SITE) },
+    { label: '本地课程', click: () => openCourses(`${LOCAL}#article`) },
     { type: 'separator' },
     ...playItems,
     { type: 'separator' },
@@ -427,6 +489,7 @@ if (!app.requestSingleInstanceLock()) {
     // 开发时（npm start）Dock 里也用自己的图标；打包后图标在 .app 里
     if (!app.isPackaged) app.dock?.setIcon(path.join(__dirname, 'build', 'icon.png'));
     loadSettings();
+    installLocalLibrary();
     registerShortcuts();
     createTray();
     buildMenus();
