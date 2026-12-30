@@ -1,0 +1,926 @@
+{
+  "id": "2026-12-30-release",
+  "date": "2026-12-30",
+  "level": "B2",
+  "topic": "Workplace dialogue",
+  "category": "article",
+  "title": {
+    "en": "Should This Bug Block the Release?",
+    "zh": "这个 bug 要不要拦住发版？"
+  },
+  "summary_en": "Two days before a release, tester Ryan finds that the app freezes when a laptop wakes up. He and developer Grace weigh the risks and agree on a fix, a test plan and a backup date.",
+  "word_count": 363,
+  "reading_minutes": 2,
+  "ai_generated": true,
+  "ai_notice": "本文及音频由人工智能生成，仅供英语学习参考。",
+  "audio": {
+    "file": "audio.mp3",
+    "voice": "af_heart",
+    "accent": "US",
+    "speed": 1.0,
+    "duration": 130.445,
+    "title": {
+      "start": 0.0,
+      "end": 1.664
+    }
+  },
+  "paragraphs": [
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "Hey Grace, do you have a minute?",
+          "zh": "嗨，Grace，有空聊一下吗？",
+          "phrases": [
+            {
+              "text": "have a minute",
+              "pos": "phr.",
+              "meaning": "有一点空",
+              "note": "开口找同事说事时常用"
+            }
+          ],
+          "id": "p1s1",
+          "audio": {
+            "start": 2.864,
+            "end": 4.677
+          }
+        },
+        {
+          "en": "I've just finished testing the release candidate, and I ran into something odd.",
+          "zh": "我刚测完候选版本，碰到了一个奇怪的问题。",
+          "phrases": [
+            {
+              "text": "release candidate",
+              "pos": "phr.",
+              "meaning": "候选发布版本",
+              "note": "缩写 RC，没问题就会正式发布的版本"
+            },
+            {
+              "text": "ran into",
+              "pos": "phr.",
+              "meaning": "遇到，碰上",
+              "note": "run into a problem"
+            }
+          ],
+          "id": "p1s2",
+          "audio": {
+            "start": 5.127,
+            "end": 9.885
+          }
+        }
+      ],
+      "id": "p1"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "Sure, go ahead. What did you find?",
+          "zh": "当然，说吧。你发现了什么？",
+          "phrases": [
+            {
+              "text": "go ahead",
+              "pos": "phr.",
+              "meaning": "请说，请开始"
+            }
+          ],
+          "id": "p2s1",
+          "audio": {
+            "start": 10.585,
+            "end": 12.633
+          }
+        }
+      ],
+      "id": "p2"
+    },
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "When I wake my laptop from sleep, the app freezes for about ten seconds.",
+          "zh": "我把笔记本从睡眠中唤醒时，应用会卡住大约十秒。",
+          "phrases": [
+            {
+              "text": "wake my laptop from sleep",
+              "pos": "phr.",
+              "meaning": "把笔记本从睡眠中唤醒"
+            },
+            {
+              "text": "freezes",
+              "pos": "v.",
+              "meaning": "卡住，无响应"
+            }
+          ],
+          "id": "p3s1",
+          "audio": {
+            "start": 13.333,
+            "end": 17.983
+          }
+        },
+        {
+          "en": "Then it recovers on its own, as if nothing had happened.",
+          "zh": "然后它又自己恢复了，好像什么都没发生过。",
+          "phrases": [
+            {
+              "text": "on its own",
+              "pos": "phr.",
+              "meaning": "自行，自动地"
+            },
+            {
+              "text": "as if nothing had happened",
+              "pos": "phr.",
+              "meaning": "好像什么都没发生过"
+            }
+          ],
+          "id": "p3s2",
+          "audio": {
+            "start": 18.433,
+            "end": 21.953
+          }
+        }
+      ],
+      "id": "p3"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "Can you reproduce it every time, or does it only happen now and then?",
+          "zh": "你每次都能复现吗，还是只是偶尔出现？",
+          "phrases": [
+            {
+              "text": "reproduce",
+              "pos": "v.",
+              "meaning": "复现（问题）",
+              "note": "reproduce a bug"
+            },
+            {
+              "text": "now and then",
+              "pos": "phr.",
+              "meaning": "偶尔，时不时"
+            }
+          ],
+          "id": "p4s1",
+          "audio": {
+            "start": 22.653,
+            "end": 26.408
+          }
+        }
+      ],
+      "id": "p4"
+    },
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "Every time, as long as the laptop has been asleep for more than an hour.",
+          "zh": "每次都能，只要笔记本睡眠超过一小时。",
+          "phrases": [
+            {
+              "text": "as long as",
+              "pos": "phr.",
+              "meaning": "只要"
+            }
+          ],
+          "id": "p5s1",
+          "audio": {
+            "start": 27.108,
+            "end": 31.695
+          }
+        },
+        {
+          "en": "I've attached the logs and a short screen recording to the ticket.",
+          "zh": "我已经把日志和一小段录屏附在工单里了。",
+          "phrases": [
+            {
+              "text": "attached",
+              "pos": "v.",
+              "meaning": "附上",
+              "note": "attach sth to sth"
+            },
+            {
+              "text": "screen recording",
+              "pos": "phr.",
+              "meaning": "录屏"
+            }
+          ],
+          "id": "p5s2",
+          "audio": {
+            "start": 32.145,
+            "end": 36.07
+          }
+        }
+      ],
+      "id": "p5"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "That's really helpful. Let me pull up the logs.",
+          "zh": "这很有帮助。我把日志调出来看看。",
+          "phrases": [
+            {
+              "text": "pull up",
+              "pos": "phr.",
+              "meaning": "（在屏幕上）调出，打开"
+            }
+          ],
+          "id": "p6s1",
+          "audio": {
+            "start": 36.77,
+            "end": 39.266
+          }
+        },
+        {
+          "en": "Okay, it looks like the app is trying to reload everything at once when it reconnects.",
+          "zh": "好，看起来应用重新连上网时，想一次性把所有东西都重新加载。",
+          "phrases": [
+            {
+              "text": "at once",
+              "pos": "phr.",
+              "meaning": "同时，一次性"
+            },
+            {
+              "text": "reconnects",
+              "pos": "v.",
+              "meaning": "重新连接"
+            }
+          ],
+          "id": "p6s2",
+          "audio": {
+            "start": 39.716,
+            "end": 44.196
+          }
+        },
+        {
+          "en": "I rewrote that part last month, so this one's probably on me.",
+          "zh": "那部分是我上个月重写的，所以这个问题多半是我的。",
+          "phrases": [
+            {
+              "text": "on me",
+              "pos": "phr.",
+              "meaning": "是我的责任",
+              "note": "口语；that's on me 也可指“我请客”"
+            }
+          ],
+          "id": "p6s3",
+          "audio": {
+            "start": 44.646,
+            "end": 48.081
+          }
+        }
+      ],
+      "id": "p6"
+    },
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "No worries, that's what testing is for.",
+          "zh": "没关系，测试就是干这个的。",
+          "phrases": [
+            {
+              "text": "No worries",
+              "pos": "phr.",
+              "meaning": "没关系，别放在心上"
+            }
+          ],
+          "id": "p7s1",
+          "audio": {
+            "start": 48.781,
+            "end": 51.149
+          }
+        },
+        {
+          "en": "The question is whether it should block Thursday's release.",
+          "zh": "问题是，它该不该拦住周四的发布。",
+          "phrases": [
+            {
+              "text": "block",
+              "pos": "v.",
+              "meaning": "阻止，拦住",
+              "note": "blocker 指必须先解决才能发布的问题"
+            }
+          ],
+          "id": "p7s2",
+          "audio": {
+            "start": 51.599,
+            "end": 54.841
+          }
+        }
+      ],
+      "id": "p7"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "I'm in two minds about it.",
+          "zh": "我有点拿不定主意。",
+          "phrases": [
+            {
+              "text": "in two minds",
+              "pos": "phr.",
+              "meaning": "拿不定主意",
+              "note": "英式常用；美式也说 of two minds"
+            }
+          ],
+          "id": "p8s1",
+          "audio": {
+            "start": 55.541,
+            "end": 57.035
+          }
+        },
+        {
+          "en": "On the one hand, nobody loses any data.",
+          "zh": "一方面，不会有人丢数据。",
+          "phrases": [
+            {
+              "text": "On the one hand",
+              "pos": "phr.",
+              "meaning": "一方面",
+              "note": "常和 on the other hand 搭配"
+            }
+          ],
+          "id": "p8s2",
+          "audio": {
+            "start": 57.485,
+            "end": 59.981
+          }
+        },
+        {
+          "en": "On the other hand, people open their laptops every morning, so almost everyone would notice.",
+          "zh": "另一方面，大家每天早上都会打开笔记本，所以几乎人人都会注意到。",
+          "phrases": [
+            {
+              "text": "On the other hand",
+              "pos": "phr.",
+              "meaning": "另一方面"
+            }
+          ],
+          "id": "p8s3",
+          "audio": {
+            "start": 60.431,
+            "end": 65.721
+          }
+        }
+      ],
+      "id": "p8"
+    },
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "That's my concern as well.",
+          "zh": "我担心的也是这一点。",
+          "phrases": [
+            {
+              "text": "as well",
+              "pos": "phr.",
+              "meaning": "也"
+            }
+          ],
+          "id": "p9s1",
+          "audio": {
+            "start": 66.421,
+            "end": 68.256
+          }
+        },
+        {
+          "en": "If it were a rare case, I'd be happy to let it go.",
+          "zh": "如果只是少见的情况，我很乐意放它过去。",
+          "phrases": [
+            {
+              "text": "a rare case",
+              "pos": "phr.",
+              "meaning": "罕见的情况"
+            },
+            {
+              "text": "let it go",
+              "pos": "phr.",
+              "meaning": "放过，不追究"
+            }
+          ],
+          "id": "p9s2",
+          "audio": {
+            "start": 68.706,
+            "end": 71.991
+          }
+        }
+      ],
+      "id": "p9"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "There's a quick fix, which is to load the recent items first and leave the rest for later.",
+          "zh": "有个快速的修法，就是先加载最近的内容，剩下的以后再说。",
+          "phrases": [
+            {
+              "text": "quick fix",
+              "pos": "phr.",
+              "meaning": "快速的修复办法",
+              "note": "有时带有“治标不治本”的意思"
+            },
+            {
+              "text": "leave the rest for later",
+              "pos": "phr.",
+              "meaning": "把剩下的留到以后"
+            }
+          ],
+          "id": "p10s1",
+          "audio": {
+            "start": 72.691,
+            "end": 77.662
+          }
+        }
+      ],
+      "id": "p10"
+    },
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "How risky would that be at this stage?",
+          "zh": "到这个阶段才改，风险有多大？",
+          "phrases": [
+            {
+              "text": "at this stage",
+              "pos": "phr.",
+              "meaning": "在现阶段"
+            }
+          ],
+          "id": "p11s1",
+          "audio": {
+            "start": 78.362,
+            "end": 80.495
+          }
+        }
+      ],
+      "id": "p11"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "Fairly low. It's only a few lines of code, and I can put it behind a switch.",
+          "zh": "相当低。只有几行代码，而且我可以给它加个开关。",
+          "phrases": [
+            {
+              "text": "behind a switch",
+              "pos": "phr.",
+              "meaning": "用开关控制",
+              "note": "也说 behind a feature flag"
+            }
+          ],
+          "id": "p12s1",
+          "audio": {
+            "start": 81.195,
+            "end": 85.59
+          }
+        },
+        {
+          "en": "If anything goes wrong, we can turn it off without shipping a new version.",
+          "zh": "万一出了问题，我们不用发新版本就能把它关掉。",
+          "phrases": [
+            {
+              "text": "goes wrong",
+              "pos": "phr.",
+              "meaning": "出问题"
+            },
+            {
+              "text": "turn it off",
+              "pos": "phr.",
+              "meaning": "把它关掉"
+            },
+            {
+              "text": "shipping",
+              "pos": "v.",
+              "meaning": "发布（软件）",
+              "note": "ship a version"
+            }
+          ],
+          "id": "p12s2",
+          "audio": {
+            "start": 86.04,
+            "end": 89.709
+          }
+        }
+      ],
+      "id": "p12"
+    },
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "I like the sound of that. When could I have a new build?",
+          "zh": "听起来不错。我什么时候能拿到新的构建版本？",
+          "phrases": [
+            {
+              "text": "like the sound of",
+              "pos": "phr.",
+              "meaning": "觉得……听起来不错"
+            },
+            {
+              "text": "build",
+              "pos": "n.",
+              "meaning": "构建版本",
+              "note": "这里是名词，指打包出来可以安装的版本"
+            }
+          ],
+          "id": "p13s1",
+          "audio": {
+            "start": 90.409,
+            "end": 93.823
+          }
+        }
+      ],
+      "id": "p13"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "By the end of today, assuming the code review goes smoothly.",
+          "zh": "今天下班前，前提是代码评审顺利。",
+          "phrases": [
+            {
+              "text": "By the end of today",
+              "pos": "phr.",
+              "meaning": "今天结束之前"
+            },
+            {
+              "text": "assuming",
+              "pos": "conj.",
+              "meaning": "假设，前提是"
+            },
+            {
+              "text": "code review",
+              "pos": "phr.",
+              "meaning": "代码评审"
+            },
+            {
+              "text": "goes smoothly",
+              "pos": "phr.",
+              "meaning": "进展顺利"
+            }
+          ],
+          "id": "p14s1",
+          "audio": {
+            "start": 94.523,
+            "end": 97.744
+          }
+        }
+      ],
+      "id": "p14"
+    },
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "Then I'll set aside tomorrow morning to test it.",
+          "zh": "那我明天上午空出来测它。",
+          "phrases": [
+            {
+              "text": "set aside",
+              "pos": "phr.",
+              "meaning": "留出，腾出（时间）"
+            }
+          ],
+          "id": "p15s1",
+          "audio": {
+            "start": 98.444,
+            "end": 101.367
+          }
+        },
+        {
+          "en": "I'll also go over the login and update flows again, just to be on the safe side.",
+          "zh": "登录和更新的流程我也会再过一遍，以防万一。",
+          "phrases": [
+            {
+              "text": "go over",
+              "pos": "phr.",
+              "meaning": "检查，过一遍"
+            },
+            {
+              "text": "just to be on the safe side",
+              "pos": "phr.",
+              "meaning": "以防万一，保险起见"
+            }
+          ],
+          "id": "p15s2",
+          "audio": {
+            "start": 101.817,
+            "end": 107.065
+          }
+        }
+      ],
+      "id": "p15"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "Good call. If it passes, we stick to Thursday.",
+          "zh": "好主意。如果测试通过，我们就还是周四发。",
+          "phrases": [
+            {
+              "text": "Good call",
+              "pos": "phr.",
+              "meaning": "好主意，决定得对"
+            },
+            {
+              "text": "stick to",
+              "pos": "phr.",
+              "meaning": "坚持，按……执行",
+              "note": "stick to the plan"
+            }
+          ],
+          "id": "p16s1",
+          "audio": {
+            "start": 107.765,
+            "end": 110.495
+          }
+        },
+        {
+          "en": "If not, I'd rather push the release to Monday than rush it out.",
+          "zh": "如果没通过，我宁愿把发布推迟到周一，也不想赶着发出去。",
+          "phrases": [
+            {
+              "text": "push the release to",
+              "pos": "phr.",
+              "meaning": "把发布推迟到"
+            },
+            {
+              "text": "rush it out",
+              "pos": "phr.",
+              "meaning": "仓促发布"
+            }
+          ],
+          "id": "p16s2",
+          "audio": {
+            "start": 110.945,
+            "end": 114.465
+          }
+        }
+      ],
+      "id": "p16"
+    },
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "Agreed. Nobody wants to be fixing bugs over the weekend.",
+          "zh": "同意。谁也不想周末还在修 bug。",
+          "phrases": [
+            {
+              "text": "over the weekend",
+              "pos": "phr.",
+              "meaning": "周末期间"
+            }
+          ],
+          "id": "p17s1",
+          "audio": {
+            "start": 115.165,
+            "end": 118.835
+          }
+        }
+      ],
+      "id": "p17"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "Exactly. I'll let the product manager know where we stand.",
+          "zh": "没错。我去跟产品经理说一下现在的情况。",
+          "phrases": [
+            {
+              "text": "let the product manager know",
+              "pos": "phr.",
+              "meaning": "告知产品经理",
+              "note": "let sb know"
+            },
+            {
+              "text": "where we stand",
+              "pos": "phr.",
+              "meaning": "我们目前的情况"
+            }
+          ],
+          "id": "p18s1",
+          "audio": {
+            "start": 119.535,
+            "end": 122.799
+          }
+        }
+      ],
+      "id": "p18"
+    },
+    {
+      "speaker": "Ryan",
+      "sentences": [
+        {
+          "en": "Thanks. Ping me as soon as the build is ready.",
+          "zh": "谢谢。构建版本一好就叫我。",
+          "phrases": [
+            {
+              "text": "Ping me",
+              "pos": "phr.",
+              "meaning": "发消息叫我",
+              "note": "职场口语"
+            },
+            {
+              "text": "as soon as",
+              "pos": "phr.",
+              "meaning": "一……就……"
+            }
+          ],
+          "id": "p19s1",
+          "audio": {
+            "start": 123.499,
+            "end": 126.016
+          }
+        }
+      ],
+      "id": "p19"
+    },
+    {
+      "speaker": "Grace",
+      "sentences": [
+        {
+          "en": "Will do. And thanks for catching this before our users did.",
+          "zh": "好的。也谢谢你赶在用户之前发现了这个问题。",
+          "phrases": [
+            {
+              "text": "Will do",
+              "pos": "phr.",
+              "meaning": "好的，我会的",
+              "note": "I will do it 的省略"
+            },
+            {
+              "text": "catching",
+              "pos": "v.",
+              "meaning": "发现（错误）",
+              "note": "catch a bug"
+            }
+          ],
+          "id": "p20s1",
+          "audio": {
+            "start": 126.716,
+            "end": 129.745
+          }
+        }
+      ],
+      "id": "p20"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "reproduce",
+      "ipa": "/ˌriːprəˈduːs/",
+      "pos": "v.",
+      "meaning": "复现，再现",
+      "collocation": "reproduce a problem",
+      "example": "The engineer couldn't reproduce the error on her own computer."
+    },
+    {
+      "word": "freeze",
+      "ipa": "/friːz/",
+      "pos": "v.",
+      "meaning": "（程序）卡住，无响应",
+      "collocation": "the screen freezes",
+      "example": "My phone froze while I was taking a photo."
+    },
+    {
+      "word": "recover",
+      "ipa": "/rɪˈkʌvər/",
+      "pos": "v.",
+      "meaning": "恢复",
+      "collocation": "recover from an error",
+      "example": "The system recovered quickly after the power cut."
+    },
+    {
+      "word": "attach",
+      "ipa": "/əˈtætʃ/",
+      "pos": "v.",
+      "meaning": "附上，附加",
+      "collocation": "attach a file",
+      "example": "I forgot to attach the report to my email."
+    },
+    {
+      "word": "ticket",
+      "ipa": "/ˈtɪkɪt/",
+      "pos": "n.",
+      "meaning": "工单",
+      "collocation": "open a ticket",
+      "example": "Please open a ticket if the printer stops working."
+    },
+    {
+      "word": "release",
+      "ipa": "/rɪˈliːs/",
+      "pos": "n.",
+      "meaning": "发布，发布的版本",
+      "collocation": "a software release",
+      "example": "The next release will include a dark mode."
+    },
+    {
+      "word": "concern",
+      "ipa": "/kənˈsɜːrn/",
+      "pos": "n.",
+      "meaning": "担忧，顾虑",
+      "collocation": "raise a concern",
+      "example": "Several parents raised concerns about safety."
+    },
+    {
+      "word": "risky",
+      "ipa": "/ˈrɪski/",
+      "pos": "adj.",
+      "meaning": "有风险的",
+      "collocation": "a risky decision",
+      "example": "It's risky to change the plan at the last minute."
+    },
+    {
+      "word": "assuming",
+      "ipa": "/əˈsuːmɪŋ/",
+      "pos": "conj.",
+      "meaning": "假设，前提是",
+      "collocation": "assuming that",
+      "example": "Assuming the train is on time, we'll arrive at six."
+    },
+    {
+      "word": "block",
+      "ipa": "/blɑːk/",
+      "pos": "v.",
+      "meaning": "阻止，拦住",
+      "collocation": "block a release",
+      "example": "One missing signature blocked the whole project."
+    },
+    {
+      "word": "build",
+      "ipa": "/bɪld/",
+      "pos": "n.",
+      "meaning": "（软件）构建版本",
+      "collocation": "a new build",
+      "example": "The team tests a new build every morning."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What happens when Ryan wakes his laptop?",
+      "options": [
+        "The app closes and loses his data.",
+        "The app asks him to log in again.",
+        "The app stops responding for a while, then works again.",
+        "The laptop restarts."
+      ],
+      "answer": 2,
+      "explanation": "应用卡住约十秒，然后自己恢复（recovers on its own）。"
+    },
+    {
+      "question": "What does Grace mean by 'this one's probably on me'?",
+      "options": [
+        "She will pay for lunch.",
+        "The problem likely comes from her code.",
+        "She has the same problem.",
+        "She doesn't want to fix it."
+      ],
+      "answer": 1,
+      "explanation": "那部分代码是她上个月重写的，所以问题多半出在她那里。"
+    },
+    {
+      "question": "Why do they think the bug is serious enough to fix now?",
+      "options": [
+        "Almost every user would notice it.",
+        "It deletes messages.",
+        "The product manager complained.",
+        "It is very rare."
+      ],
+      "answer": 0,
+      "explanation": "大家每天早上都会打开笔记本，几乎人人都会碰到。"
+    },
+    {
+      "question": "Why does Grace think the fix is low risk?",
+      "options": [
+        "Ryan has already tested it.",
+        "It was written by another team.",
+        "It won't be released until next year.",
+        "It is small and can be turned off."
+      ],
+      "answer": 3,
+      "explanation": "只有几行代码，而且有开关，出问题可以直接关掉。"
+    },
+    {
+      "question": "What will they do if the new build fails the test?",
+      "options": [
+        "Release it on Thursday anyway.",
+        "Move the release to Monday.",
+        "Work over the weekend.",
+        "Cancel the release."
+      ],
+      "answer": 1,
+      "explanation": "Grace 宁愿推迟到周一，也不想仓促发布（rush it out）。"
+    }
+  ]
+}

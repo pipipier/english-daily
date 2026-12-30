@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:13:44",
+  "updated": "2026-12-30T13:23:51",
   "lessons": [
     {
       "id": "2026-12-30-news",
@@ -30,6 +30,21 @@
       "word_count": 415,
       "reading_minutes": 3,
       "duration": 150.575
+    },
+    {
+      "id": "2026-12-30-release",
+      "date": "2026-12-30",
+      "level": "B2",
+      "topic": "Workplace dialogue",
+      "category": "article",
+      "title": {
+        "en": "Should This Bug Block the Release?",
+        "zh": "这个 bug 要不要拦住发版？"
+      },
+      "summary_en": "Two days before a release, tester Ryan finds that the app freezes when a laptop wakes up. He and developer Grace weigh the risks and agree on a fix, a test plan and a backup date.",
+      "word_count": 363,
+      "reading_minutes": 2,
+      "duration": 130.445
     },
     {
       "id": "2026-12-29-news",
