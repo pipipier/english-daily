@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T09:19:01",
+  "updated": "2026-12-30T13:13:44",
   "lessons": [
     {
       "id": "2026-12-30-news",
@@ -15,6 +15,21 @@
       "word_count": 328,
       "reading_minutes": 2,
       "duration": 151.19
+    },
+    {
+      "id": "2026-12-30-dialogue",
+      "date": "2026-12-30",
+      "level": "B2",
+      "topic": "Business dialogue",
+      "category": "article",
+      "title": {
+        "en": "Negotiating a Better Price with a Supplier",
+        "zh": "和供应商谈一个更好的价格"
+      },
+      "summary_en": "Emma's supplier wants to raise prices by twelve percent. In a friendly but firm call with Mark, she offers a longer contract and faster payment in return for a much smaller increase.",
+      "word_count": 415,
+      "reading_minutes": 3,
+      "duration": 150.575
     },
     {
       "id": "2026-12-29-news",

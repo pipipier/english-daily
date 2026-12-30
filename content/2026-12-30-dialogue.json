@@ -1,0 +1,753 @@
+{
+  "title": {
+    "en": "Negotiating a Better Price with a Supplier",
+    "zh": "和供应商谈一个更好的价格"
+  },
+  "topic": "Business dialogue",
+  "category": "article",
+  "level": "B2",
+  "summary_en": "Emma's supplier wants to raise prices by twelve percent. In a friendly but firm call with Mark, she offers a longer contract and faster payment in return for a much smaller increase.",
+  "voices": {
+    "Emma": "us",
+    "Mark": "us-male"
+  },
+  "paragraphs": [
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "Thanks for joining the call, Mark.",
+          "zh": "谢谢你来参加这次通话，Mark。",
+          "phrases": []
+        },
+        {
+          "en": "I wanted to talk through the new price list you sent over on Monday.",
+          "zh": "我想和你细谈一下你周一发来的新价目表。",
+          "phrases": [
+            {
+              "text": "talk through",
+              "pos": "phr.",
+              "meaning": "详细讨论",
+              "note": "talk through sth 从头到尾把一件事谈清楚"
+            },
+            {
+              "text": "sent over",
+              "pos": "phr.",
+              "meaning": "发送过来"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "Of course. I had a feeling that might come up.",
+          "zh": "当然。我就猜到会谈到这个。",
+          "phrases": [
+            {
+              "text": "had a feeling",
+              "pos": "phr.",
+              "meaning": "预感到，隐约觉得"
+            },
+            {
+              "text": "come up",
+              "pos": "phr.",
+              "meaning": "（话题）被提到",
+              "note": "也可指“突然出现”，如 something came up"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "I'll get straight to the point.",
+          "zh": "我就开门见山了。",
+          "phrases": [
+            {
+              "text": "get straight to the point",
+              "pos": "phr.",
+              "meaning": "直奔主题，开门见山"
+            }
+          ]
+        },
+        {
+          "en": "A twelve percent increase is a lot to take in, especially with only a month's notice.",
+          "zh": "涨价百分之十二，一下子很难接受，何况只提前一个月通知。",
+          "phrases": [
+            {
+              "text": "a lot to take in",
+              "pos": "phr.",
+              "meaning": "一下子难以消化、接受"
+            },
+            {
+              "text": "a month's notice",
+              "pos": "phr.",
+              "meaning": "提前一个月通知",
+              "note": "数量 + notice 表示提前多久通知"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "I hear you, and it wasn't an easy decision.",
+          "zh": "我理解你的意思，这个决定我们做得也不容易。",
+          "phrases": [
+            {
+              "text": "I hear you",
+              "pos": "phr.",
+              "meaning": "我明白你的感受",
+              "note": "口语，表示理解，但不一定同意"
+            }
+          ]
+        },
+        {
+          "en": "The cost of raw materials has gone through the roof this year, and we've held off raising prices for as long as we could.",
+          "zh": "今年原材料成本暴涨，我们已经尽可能拖着不涨价了。",
+          "phrases": [
+            {
+              "text": "raw materials",
+              "pos": "phr.",
+              "meaning": "原材料"
+            },
+            {
+              "text": "gone through the roof",
+              "pos": "phr.",
+              "meaning": "（价格）暴涨",
+              "note": "go through the roof"
+            },
+            {
+              "text": "held off",
+              "pos": "phr.",
+              "meaning": "推迟，拖着不做",
+              "note": "hold off (on) doing sth"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "I don't doubt that.",
+          "zh": "这一点我不怀疑。",
+          "phrases": []
+        },
+        {
+          "en": "But if we passed the full increase on to our customers, we'd lose some of them to cheaper brands.",
+          "zh": "但如果我们把涨价全部转嫁给客户，就会有一部分客户流失到更便宜的品牌那边。",
+          "phrases": [
+            {
+              "text": "passed the full increase on to",
+              "pos": "phr.",
+              "meaning": "把涨幅全部转嫁给",
+              "note": "pass sth on to sb"
+            },
+            {
+              "text": "lose some of them to",
+              "pos": "phr.",
+              "meaning": "（客户）流失给……",
+              "note": "lose sb to 后接竞争对手"
+            }
+          ]
+        },
+        {
+          "en": "To be frank, we've also been approached by another supplier.",
+          "zh": "坦白说，也有另一家供应商来找过我们。",
+          "phrases": [
+            {
+              "text": "To be frank",
+              "pos": "phr.",
+              "meaning": "坦白说"
+            },
+            {
+              "text": "been approached by",
+              "pos": "phr.",
+              "meaning": "被……主动接洽",
+              "note": "approach sb 为了合作、提议而主动联系"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "I see. May I ask how their offer compares?",
+          "zh": "明白了。方便问一下，他们的报价和我们比怎么样？",
+          "phrases": [
+            {
+              "text": "how their offer compares",
+              "pos": "phr.",
+              "meaning": "他们的报价相比之下如何"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "They're slightly cheaper, but price isn't everything.",
+          "zh": "他们稍微便宜一点，但价格不是一切。",
+          "phrases": [
+            {
+              "text": "price isn't everything",
+              "pos": "phr.",
+              "meaning": "价格不是唯一的考虑"
+            }
+          ]
+        },
+        {
+          "en": "We've worked with you for six years, and your quality has always been second to none.",
+          "zh": "我们和你们合作了六年，你们的质量一直是最好的。",
+          "phrases": [
+            {
+              "text": "second to none",
+              "pos": "phr.",
+              "meaning": "首屈一指，不输任何人"
+            }
+          ]
+        },
+        {
+          "en": "I'd much rather find a way to make this work.",
+          "zh": "我更希望能找到办法，把这件事谈成。",
+          "phrases": [
+            {
+              "text": "I'd much rather",
+              "pos": "phr.",
+              "meaning": "我更愿意",
+              "note": "后接动词原形"
+            },
+            {
+              "text": "make this work",
+              "pos": "phr.",
+              "meaning": "让这件事行得通"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "So would we. What did you have in mind?",
+          "zh": "我们也一样。你有什么想法？",
+          "phrases": [
+            {
+              "text": "have in mind",
+              "pos": "phr.",
+              "meaning": "心里有打算，有想法"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "If we signed a two-year contract instead of renewing every year, would you be willing to bring the increase down to four percent?",
+          "zh": "如果我们签两年合同，而不是每年续签，你们愿意把涨幅降到百分之四吗？",
+          "phrases": [
+            {
+              "text": "renewing",
+              "pos": "v.",
+              "meaning": "续签，续约"
+            },
+            {
+              "text": "be willing to",
+              "pos": "phr.",
+              "meaning": "愿意"
+            },
+            {
+              "text": "bring the increase down to",
+              "pos": "phr.",
+              "meaning": "把涨幅降到"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "A longer commitment would certainly help us plan ahead.",
+          "zh": "更长期的承诺当然有助于我们提前规划。",
+          "phrases": [
+            {
+              "text": "commitment",
+              "pos": "n.",
+              "meaning": "承诺，投入"
+            },
+            {
+              "text": "plan ahead",
+              "pos": "phr.",
+              "meaning": "提前规划"
+            }
+          ]
+        },
+        {
+          "en": "Four percent wouldn't cover our costs, though.",
+          "zh": "不过百分之四不够覆盖我们的成本。",
+          "phrases": [
+            {
+              "text": "cover our costs",
+              "pos": "phr.",
+              "meaning": "覆盖成本，保本"
+            }
+          ]
+        },
+        {
+          "en": "I could go as low as seven.",
+          "zh": "我最低可以降到百分之七。",
+          "phrases": [
+            {
+              "text": "go as low as",
+              "pos": "phr.",
+              "meaning": "最低降到",
+              "note": "讨价还价时常用"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "Could we meet in the middle?",
+          "zh": "我们能不能各让一步？",
+          "phrases": [
+            {
+              "text": "meet in the middle",
+              "pos": "phr.",
+              "meaning": "各让一步，取中间值",
+              "note": "也说 meet halfway"
+            }
+          ]
+        },
+        {
+          "en": "Suppose we also paid your invoices within thirty days rather than sixty.",
+          "zh": "假设我们再把付款期限从六十天缩短到三十天呢？",
+          "phrases": [
+            {
+              "text": "Suppose",
+              "pos": "v.",
+              "meaning": "假设",
+              "note": "提出条件时用，后接从句，过去式表示语气委婉"
+            },
+            {
+              "text": "invoices",
+              "pos": "n.",
+              "meaning": "发票，账单"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "Now that would make a real difference to our cash flow.",
+          "zh": "这对我们的现金流倒是真有帮助。",
+          "phrases": [
+            {
+              "text": "make a real difference to",
+              "pos": "phr.",
+              "meaning": "对……有实实在在的影响"
+            },
+            {
+              "text": "cash flow",
+              "pos": "phr.",
+              "meaning": "现金流"
+            }
+          ]
+        },
+        {
+          "en": "On that basis, I think I could get five percent approved.",
+          "zh": "在这个基础上，我想我可以争取让百分之五获批。",
+          "phrases": [
+            {
+              "text": "On that basis",
+              "pos": "phr.",
+              "meaning": "在这个基础上"
+            },
+            {
+              "text": "get five percent approved",
+              "pos": "phr.",
+              "meaning": "让百分之五获得批准",
+              "note": "get sth done 使某事被完成"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "Five percent sounds reasonable, provided that the price is fixed for both years.",
+          "zh": "百分之五听起来合理，前提是两年内价格固定不变。",
+          "phrases": [
+            {
+              "text": "provided that",
+              "pos": "phr.",
+              "meaning": "前提是，只要"
+            },
+            {
+              "text": "fixed",
+              "pos": "adj.",
+              "meaning": "固定的，不变的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "I can live with that.",
+          "zh": "这个我可以接受。",
+          "phrases": [
+            {
+              "text": "live with",
+              "pos": "phr.",
+              "meaning": "（勉强）接受"
+            }
+          ]
+        },
+        {
+          "en": "Is there anything else on your list?",
+          "zh": "你那边还有别的要谈吗？",
+          "phrases": []
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "Just one thing.",
+          "zh": "就一件事。",
+          "phrases": []
+        },
+        {
+          "en": "Two of the last three deliveries arrived late, and we nearly ran out of stock.",
+          "zh": "最近三批货里有两批晚到，我们差点断货。",
+          "phrases": [
+            {
+              "text": "ran out of stock",
+              "pos": "phr.",
+              "meaning": "断货，库存用完",
+              "note": "run out of 用完"
+            }
+          ]
+        },
+        {
+          "en": "I'd like the contract to spell out what happens if that occurs again.",
+          "zh": "我希望合同里写清楚，如果再发生这种情况该怎么办。",
+          "phrases": [
+            {
+              "text": "spell out",
+              "pos": "phr.",
+              "meaning": "清楚说明，写明"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "That's fair, and I apologize for the trouble it caused.",
+          "zh": "这很合理，给你们造成的麻烦，我很抱歉。",
+          "phrases": [
+            {
+              "text": "apologize for",
+              "pos": "phr.",
+              "meaning": "为……道歉"
+            }
+          ]
+        },
+        {
+          "en": "We've since switched to a new shipping company, so it shouldn't happen again.",
+          "zh": "那之后我们换了一家新的物流公司，应该不会再发生了。",
+          "phrases": [
+            {
+              "text": "since",
+              "pos": "adv.",
+              "meaning": "从那以后",
+              "note": "这里是副词，放在 have 和过去分词之间"
+            },
+            {
+              "text": "switched to",
+              "pos": "phr.",
+              "meaning": "换成，改用"
+            }
+          ]
+        },
+        {
+          "en": "Even so, how about a two percent discount on any order that arrives more than three days late?",
+          "zh": "即便如此，凡是晚到超过三天的订单，我们给百分之二的折扣，怎么样？",
+          "phrases": [
+            {
+              "text": "Even so",
+              "pos": "phr.",
+              "meaning": "即便如此"
+            },
+            {
+              "text": "discount on",
+              "pos": "phr.",
+              "meaning": "……的折扣"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "That works for us.",
+          "zh": "我们觉得可以。",
+          "phrases": [
+            {
+              "text": "works for us",
+              "pos": "phr.",
+              "meaning": "对我们来说可行"
+            }
+          ]
+        },
+        {
+          "en": "Could you put all of this in writing so that I can show it to our finance team?",
+          "zh": "你能把这些都写成书面的吗？这样我好拿给财务团队看。",
+          "phrases": [
+            {
+              "text": "put all of this in writing",
+              "pos": "phr.",
+              "meaning": "把这些落实成书面文字",
+              "note": "put sth in writing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "I'll have a draft contract in your inbox by Friday.",
+          "zh": "周五之前，我会把合同草稿发到你邮箱。",
+          "phrases": [
+            {
+              "text": "draft contract",
+              "pos": "phr.",
+              "meaning": "合同草稿"
+            }
+          ]
+        },
+        {
+          "en": "Of course, it's subject to my manager's approval, but I don't expect any problems.",
+          "zh": "当然，这还需要我经理批准，但我想不会有什么问题。",
+          "phrases": [
+            {
+              "text": "subject to",
+              "pos": "phr.",
+              "meaning": "取决于，须经……",
+              "note": "subject to approval 须经批准，合同常用"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Emma",
+      "sentences": [
+        {
+          "en": "Perfect. I'm glad we could sort this out, Mark.",
+          "zh": "太好了。很高兴我们能把这件事解决，Mark。",
+          "phrases": [
+            {
+              "text": "sort this out",
+              "pos": "phr.",
+              "meaning": "解决这件事"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "speaker": "Mark",
+      "sentences": [
+        {
+          "en": "So am I. Here's to another two years.",
+          "zh": "我也是。祝我们再合作两年愉快。",
+          "phrases": [
+            {
+              "text": "Here's to",
+              "pos": "phr.",
+              "meaning": "为……干杯，祝愿",
+              "note": "祝酒或表达祝愿时用"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "supplier",
+      "ipa": "/səˈplaɪər/",
+      "pos": "n.",
+      "meaning": "供应商",
+      "collocation": "a reliable supplier",
+      "example": "We changed suppliers because the old one was too slow."
+    },
+    {
+      "word": "negotiate",
+      "ipa": "/nɪˈɡoʊʃieɪt/",
+      "pos": "v.",
+      "meaning": "谈判，协商",
+      "collocation": "negotiate a contract",
+      "example": "They negotiated a lower rent with the landlord."
+    },
+    {
+      "word": "reasonable",
+      "ipa": "/ˈriːznəbl/",
+      "pos": "adj.",
+      "meaning": "合理的",
+      "collocation": "a reasonable price",
+      "example": "The restaurant serves good food at reasonable prices."
+    },
+    {
+      "word": "commitment",
+      "ipa": "/kəˈmɪtmənt/",
+      "pos": "n.",
+      "meaning": "承诺，投入",
+      "collocation": "make a commitment",
+      "example": "Buying a house is a serious financial commitment."
+    },
+    {
+      "word": "renew",
+      "ipa": "/rɪˈnuː/",
+      "pos": "v.",
+      "meaning": "续签，续期",
+      "collocation": "renew a contract",
+      "example": "I need to renew my passport before the trip."
+    },
+    {
+      "word": "invoice",
+      "ipa": "/ˈɪnvɔɪs/",
+      "pos": "n.",
+      "meaning": "发票，账单",
+      "collocation": "pay an invoice",
+      "example": "Please send the invoice to our finance department."
+    },
+    {
+      "word": "occur",
+      "ipa": "/əˈkɜːr/",
+      "pos": "v.",
+      "meaning": "发生",
+      "collocation": "a problem occurs",
+      "example": "The accident occurred early in the morning."
+    },
+    {
+      "word": "discount",
+      "ipa": "/ˈdɪskaʊnt/",
+      "pos": "n.",
+      "meaning": "折扣",
+      "collocation": "offer a discount",
+      "example": "Students get a ten percent discount on tickets."
+    },
+    {
+      "word": "draft",
+      "ipa": "/dræft/",
+      "pos": "n.",
+      "meaning": "草稿",
+      "collocation": "a first draft",
+      "example": "She showed me the first draft of her report."
+    },
+    {
+      "word": "approval",
+      "ipa": "/əˈpruːvl/",
+      "pos": "n.",
+      "meaning": "批准，同意",
+      "collocation": "get approval",
+      "example": "You need your manager's approval to work from home."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why is Emma unhappy with the new price list?",
+      "options": [
+        "The products have become worse.",
+        "The increase is large and came with little warning.",
+        "It was sent to the wrong person.",
+        "Mark refused to explain it."
+      ],
+      "answer": 1,
+      "explanation": "她说涨 12% 很难一下子接受，而且只提前一个月通知（only a month's notice）。"
+    },
+    {
+      "question": "Why does Emma mention another supplier?",
+      "options": [
+        "She has already signed with them.",
+        "Their quality is better.",
+        "It shows Mark that she has other options.",
+        "Mark used to work there."
+      ],
+      "answer": 2,
+      "explanation": "提到有别的供应商来接洽，是在谈判中表明自己有别的选择；同时她说更愿意继续合作。"
+    },
+    {
+      "question": "What persuades Mark to go down to five percent?",
+      "options": [
+        "Faster payment on top of a longer contract.",
+        "A larger order every month.",
+        "A visit to the factory.",
+        "A new shipping company."
+      ],
+      "answer": 0,
+      "explanation": "除了签两年合同，Emma 还提出 30 天内付款，这对现金流帮助很大。"
+    },
+    {
+      "question": "What will happen if an order arrives four days late?",
+      "options": [
+        "The order will be free.",
+        "The contract will end.",
+        "Nothing will change.",
+        "Emma's company will get two percent off that order."
+      ],
+      "answer": 3,
+      "explanation": "晚到超过三天的订单，给 2% 的折扣。"
+    },
+    {
+      "question": "What still has to happen before the deal is final?",
+      "options": [
+        "Emma has to visit Mark's office.",
+        "Mark's manager has to approve it.",
+        "The price of raw materials has to fall.",
+        "The other supplier has to agree."
+      ],
+      "answer": 1,
+      "explanation": "Mark 说 it's subject to my manager's approval，还需要经理批准。"
+    }
+  ]
+}
