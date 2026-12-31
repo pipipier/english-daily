@@ -24,4 +24,9 @@ export const lessonUrl = (id) => `lesson.html?id=${encodeURIComponent(id)}`;
 export const CATEGORIES = { news: '每日新闻', article: '其它文章' };
 export const categoryOf = (l) => (l?.category in CATEGORIES ? l.category : 'article');
 export const inCategory = (lessons, cat) => lessons.filter((l) => categoryOf(l) === cat);
+// 列表里紧挨着的上一篇、下一篇；到头了或不在列表里就是 null
+export function neighborsOf(lessons, id) {
+  const i = lessons.findIndex((l) => l.id === id);
+  return { prev: lessons[i - 1] ?? null, next: i < 0 ? null : lessons[i + 1] ?? null };
+}
 export const homeUrl = (cat) => (cat === 'article' ? './#article' : './');

@@ -14,5 +14,7 @@
   <symbol id="close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18"/><path d="M6 6l12 12"/></symbol>
   <symbol id="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></symbol>
   <symbol id="play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></symbol>
+  <symbol id="prev-lesson" viewBox="0 0 24 24" fill="currentColor"><path d="M19 5v14L8 12z M5 5h2v14H5z"/></symbol>
+  <symbol id="next-lesson" viewBox="0 0 24 24" fill="currentColor"><path d="M5 5v14l11-7z M17 5h2v14h-2z"/></symbol>
   <symbol id="pause" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h3v14H7z M14 5h3v14h-3z"/></symbol>
 </svg>

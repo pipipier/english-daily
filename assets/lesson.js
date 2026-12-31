@@ -1,4 +1,4 @@
-import { loadLesson, loadIndex, isValidId, lessonUrl, HttpError, categoryOf, homeUrl } from './data.js';
+import { loadLesson, loadIndex, isValidId, lessonUrl, HttpError, categoryOf, inCategory, neighborsOf, homeUrl } from './data.js';
 import { el, setContent, showError, showLoading, icon } from './dom.js';
 import { createStore, defaultStorage } from './progress.js';
 import { segmentSentence } from './text.js';
@@ -11,6 +11,7 @@ const app = document.getElementById('app');
 let id = new URLSearchParams(location.search).get('id');
 let hasAudio = false;
 let currentArticle = null;
+let neighbors = { prev: null, next: null }; // 同一分类里的上一篇、下一篇
 const wordPanel = createWordPanel({ store });
 const playback = createPlayback({ store, onEnded: playNextInList });
 
@@ -21,28 +22,32 @@ function notFound() {
     el('p', { class: 'center' }, el('a', { href: './' }, '返回首页')));
 }
 
-// 显示某一课；autoplay 用于列表循环接着放下一课
+// 显示某一课；autoplay：换课后接着放（列表循环，或换课时正在播放）
 async function show(nextId, { autoplay = false } = {}) {
   id = nextId;
+  setNeighbors({ prev: null, next: null });
   if (!isValidId(id)) return notFound();
   showLoading(app);
   let article;
   try {
-    article = await loadLesson(id);
+    article = await loadLesson(nextId);
+    if (id !== nextId) return; // 加载期间又换了一课
   } catch (err) {
     console.error(err);
+    if (id !== nextId) return;
     if (err instanceof HttpError && err.status === 404) return notFound();
     return showError(app, '加载失败，点击重试', () => show(id, { autoplay }));
   }
   try {
     document.title = `${article.title.en} · English Daily`;
     const articleEl = renderArticle(article);
-    setContent(app, renderHeader(article), renderPracticeBar(), articleEl, renderSources(article));
+    setContent(app, renderHeader(article), renderPracticeBar(), articleEl, renderSources(article), el('nav', { class: 'siblings', id: 'siblings', 'aria-label': '上一篇和下一篇' }));
     currentArticle = article;
     document.getElementById('back-link').href = homeUrl(categoryOf(article));
     hasAudio = playback.load(article, id, articleEl);
     applyPractice();
     wordPanel.show(article);
+    findNeighbors(article, nextId);
     if (autoplay && hasAudio) playback.player.playAll();
   } catch (err) {
     console.error(err);
@@ -60,11 +65,63 @@ async function playNextInList() {
     if (!lessons.length) return;
     const i = lessons.findIndex((l) => l.id === id);
     const next = lessons[(i + 1) % lessons.length].id;
-    history.replaceState(null, '', lessonUrl(next));
-    window.scrollTo(0, 0);
-    await show(next, { autoplay: true });
+    await goTo(next, { autoplay: true });
   } catch (err) {
     console.error(err);
+  }
+}
+
+// 在本页换成另一课；不留历史记录，返回时直接回列表
+function goTo(nextId, options) {
+  closeSheet();
+  history.replaceState(null, '', lessonUrl(nextId));
+  window.scrollTo(0, 0);
+  return show(nextId, options);
+}
+
+// 上一篇 / 下一篇：顺序和首页列表一致，只在同一分类里换；正在播放的话，换过去接着放
+function goToNeighbor(which) {
+  const target = neighbors[which];
+  if (target) goTo(target.id, { autoplay: !playback.player.paused });
+}
+
+async function findNeighbors(article, forId) {
+  try {
+    const lessons = inCategory((await loadIndex()).lessons ?? [], categoryOf(article));
+    if (id === forId) setNeighbors(neighborsOf(lessons, forId));
+  } catch (err) {
+    console.error(err); // 读不到列表：按钮保持不可用，不影响读这一课
+  }
+}
+
+const NEIGHBOR_LABEL = { prev: '上一篇', next: '下一篇' };
+
+function setNeighbors(found) {
+  neighbors = found;
+  const links = [];
+  for (const [which, label] of Object.entries(NEIGHBOR_LABEL)) {
+    const lesson = found[which];
+    const btn = document.getElementById(`btn-${which}-lesson`);
+    btn.disabled = !lesson;
+    btn.title = lesson ? `${label}：${lesson.title.en}` : label;
+    if (lesson) {
+      links.push(el('a', {
+        class: which,
+        href: lessonUrl(lesson.id),
+        onclick: (e) => {
+          if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // 照常在新标签页打开
+          e.preventDefault();
+          goToNeighbor(which);
+        },
+      }, el('span', { class: 'muted small' }, label), el('span', { class: 'title' }, lesson.title.en)));
+    }
+  }
+  document.getElementById('siblings')?.replaceChildren(...links);
+}
+
+function setupNeighbors() {
+  for (const which of Object.keys(NEIGHBOR_LABEL)) {
+    document.getElementById(`btn-${which}-lesson`).addEventListener('click', () => goToNeighbor(which));
   }
 }
 
@@ -310,7 +367,7 @@ function setupSheet() {
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
 }
 
-// 快捷键：← 上一句，→ 下一句，空格重放当前句
+// 快捷键：← 上一句，→ 下一句，空格重放当前句；Shift+← 上一篇，Shift+→ 下一篇
 const KEY_OFFSET = { ArrowLeft: -1, ArrowRight: 1, ' ': 0 };
 
 function setupKeys() {
@@ -321,9 +378,16 @@ function setupKeys() {
   });
   document.addEventListener('keydown', (e) => {
     const offset = KEY_OFFSET[e.key];
-    if (offset === undefined || !hasAudio || e.defaultPrevented) return;
-    if (e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+    if (offset === undefined || e.defaultPrevented) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (!sheet.hidden || document.body.classList.contains('words-open')) return; // 开着卡片或生词栏
+    if (e.shiftKey) {
+      if (offset === 0) return;
+      e.preventDefault();
+      if (!e.repeat) goToNeighbor(offset < 0 ? 'prev' : 'next');
+      return;
+    }
+    if (!hasAudio) return;
     if (e.key === ' ' && e.target.closest?.('button')) return; // 用 Tab 选中的按钮，空格照常是按下它
     e.preventDefault(); // 空格不滚动页面，方向键不拖进度条
     if (!e.repeat) playback.player.playNear(offset);
@@ -335,5 +399,6 @@ setupLang();
 setupSheet();
 setupExport();
 setupKeys();
+setupNeighbors();
 document.getElementById('playbar').hidden = false;
 show(id);

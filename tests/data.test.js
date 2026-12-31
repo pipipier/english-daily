@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isValidId, audioUrl, lessonUrl } from '../assets/data.js';
+import { isValidId, audioUrl, lessonUrl, neighborsOf } from '../assets/data.js';
 
 test('isValidId 接受 YYYY-MM-DD 和可选后缀', () => {
   assert.equal(isValidId('2026-12-16'), true);
@@ -31,4 +31,12 @@ test('分类：新闻和其它文章；没写 category 的算其它文章，返�
   assert.deepEqual(inCategory(ls, 'article').map((l) => l.id), ['b', 'c']);
   assert.equal(homeUrl('news'), './');
   assert.equal(homeUrl('article'), './#article');
+});
+
+test('neighborsOf 给出列表里的上一篇和下一篇，到头或找不到时是 null', () => {
+  const [a, b, c] = ['a', 'b', 'c'].map((id) => ({ id }));
+  assert.deepEqual(neighborsOf([a, b, c], 'b'), { prev: a, next: c });
+  assert.deepEqual(neighborsOf([a, b, c], 'a'), { prev: null, next: b });
+  assert.deepEqual(neighborsOf([a, b, c], 'c'), { prev: b, next: null });
+  assert.deepEqual(neighborsOf([a, b, c], 'x'), { prev: null, next: null });
 });

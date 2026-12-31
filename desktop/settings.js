@@ -58,7 +58,7 @@ for (const { name, ...colors } of PRESETS) {
 document.getElementById('reset').addEventListener('click', () => window.settings.reset());
 document.getElementById('reset-position').addEventListener('click', () => window.settings.resetPosition());
 
-const KEY_SYMBOL = { Alt: '⌥', CommandOrControl: '⌘', Left: '←', Right: '→', Space: '空格' };
+const KEY_SYMBOL = { Shift: '⇧', Alt: '⌥', CommandOrControl: '⌘', Left: '←', Right: '→', Space: '空格' };
 
 window.settings.onChange(show);
 window.settings.get().then(({ config, shortcuts }) => {

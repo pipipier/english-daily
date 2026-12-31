@@ -78,7 +78,7 @@ python pipeline.py validate content/2026-12-15.json
 
 ## 网站
 
-仓库根目录就是一个静态网站（`index.html` / `lesson.html` / `wordbook.html` + `assets/`），直接读取 `output/` 里的课程，用 GitHub Pages 免费托管，手机打开即可学习：点句播放、键盘快捷键（← 上一句，→ 下一句，空格重听）、跟读高亮、中文显隐、短语释义、词汇收藏、测验。学习记录只保存在当前浏览器里。
+仓库根目录就是一个静态网站（`index.html` / `lesson.html` / `wordbook.html` + `assets/`），直接读取 `output/` 里的课程，用 GitHub Pages 免费托管，手机打开即可学习：点句播放、键盘快捷键（← 上一句，→ 下一句，空格重听；Shift+←/→ 换上一篇、下一篇）、跟读高亮、中文显隐、短语释义、词汇收藏、测验。学习记录只保存在当前浏览器里。
 
 ### 第一次部署
 

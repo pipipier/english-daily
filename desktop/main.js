@@ -281,7 +281,7 @@ function applySettings() {
 }
 
 function pushState(state) {
-  const modesChanged = state?.repeat !== lastState?.repeat || state?.pageLang !== lastState?.pageLang || state?.title !== lastState?.title;
+  const modesChanged = ['repeat', 'pageLang', 'title', 'hasPrev', 'hasNext'].some((k) => state?.[k] !== lastState?.[k]);
   lastState = state;
   send(overlayWin, 'state', state);
   if (modesChanged) buildMenus(); // 菜单里的循环方式、正文语言跟着页面走
@@ -319,6 +319,8 @@ const COMMANDS = {
   prev: playerCommand('prev'),
   next: playerCommand('next'),
   replay: playerCommand('replay'),
+  prevLesson: playerCommand('prevLesson'),
+  nextLesson: playerCommand('nextLesson'),
   overlay() { settings.visible = !settings.visible; applySettings(); },
   lock() {
     settings.locked = !settings.locked;
@@ -336,6 +338,8 @@ const SHORTCUTS = [
   ['Alt+CommandOrControl+Left', 'prev', '上一句'],
   ['Alt+CommandOrControl+Right', 'next', '下一句'],
   ['Alt+CommandOrControl+R', 'replay', '重听当前句'],
+  ['Shift+Alt+CommandOrControl+Left', 'prevLesson', '上一篇'],
+  ['Shift+Alt+CommandOrControl+Right', 'nextLesson', '下一篇'],
   ['Alt+CommandOrControl+L', 'overlay', '显示悬浮字幕'],
   ['Alt+CommandOrControl+K', 'lock', '锁定悬浮字幕（鼠标穿透）'],
   ['Alt+CommandOrControl+J', 'lang', '悬浮字幕：中英 / 英文+短语 / 英文 / 中文'],
@@ -358,7 +362,7 @@ function buildMenus() {
     click: () => run(name),
     ...extra,
   });
-  const [toggle, prev, next, replay, overlay, lock, lang] = SHORTCUTS;
+  const [toggle, prev, next, replay, prevLesson, nextLesson, overlay, lock, lang] = SHORTCUTS;
   const header = (label) => ({ label, enabled: false });
   const radios = (options, current, pick, enabled = true) => options.map(([value, label]) => (
     { label, type: 'radio', checked: current === value, enabled, click: () => pick(value) }));
@@ -366,7 +370,8 @@ function buildMenus() {
   // 没开着课程页时（首页、生词本）没有播放器：相关菜单灰掉
   const repeat = lastState?.repeat ?? null;
   const pageLang = lastState?.pageLang ?? null;
-  const playItems = [item(toggle), item(prev), item(next), item(replay)];
+  const playItems = [item(toggle), item(prev), item(next), item(replay),
+    item(prevLesson, { enabled: Boolean(lastState?.hasPrev) }), item(nextLesson, { enabled: Boolean(lastState?.hasNext) })];
   const repeatItems = radios(
     [['off', '不循环'], ['sentence', '单句循环'], ['one', '单篇循环'], ['list', '列表循环']],
     repeat, setRepeat, repeat !== null);

@@ -90,15 +90,22 @@ function report() {
     playing: !audio.paused && !audio.ended,
     repeat: modeOf('btn-repeat', REPEAT_LABEL),
     pageLang: modeOf('btn-lang', LANG_LABEL),
+    hasPrev: canClick(LESSON_BUTTONS.prevLesson),
+    hasNext: canClick(LESSON_BUTTONS.nextLesson),
   });
 }
 
 // 站点自己的快捷键：← 上一句，→ 下一句，空格重听；这里直接借用
 const KEYS = { prev: 'ArrowLeft', next: 'ArrowRight', replay: ' ' };
 
+// 播放条上的上一篇 / 下一篇按钮；到头了按钮是 disabled，点了没反应
+const LESSON_BUTTONS = { prevLesson: 'btn-prev-lesson', nextLesson: 'btn-next-lesson' };
+const canClick = (buttonId) => document.getElementById(buttonId)?.disabled === false;
+
 ipcRenderer.on('command', (_e, name, arg) => {
   if (!audio) return;
-  if (name === 'toggle') document.getElementById('btn-play')?.click();
+  if (name in LESSON_BUTTONS) document.getElementById(LESSON_BUTTONS[name])?.click();
+  else if (name === 'toggle') document.getElementById('btn-play')?.click();
   else if (name === 'repeat') { setMode('btn-repeat', REPEAT_LABEL, arg); report(); }
   else if (name === 'pageLang') { setMode('btn-lang', LANG_LABEL, arg); report(); }
   else if (KEYS[name]) document.dispatchEvent(new KeyboardEvent('keydown', { key: KEYS[name], bubbles: true, cancelable: true }));
