@@ -6,7 +6,7 @@ const path = require('node:path');
 
 const SITE = 'https://pipipier.github.io/english-daily/';
 const LOCAL = `${SITE}local/`; // 本地课程：同一套网页，课程数据换成本机课程库里的
-const LANGS = ['both', 'en', 'zh'];
+const LANGS = ['both', 'enph', 'en', 'zh'];
 
 let mainWin = null;
 let overlayWin = null;
@@ -19,7 +19,7 @@ let lastState = null;
 const DEFAULTS = {
   visible: true,
   locked: false,
-  lang: 'both',        // 悬浮窗显示：中英 / 英文 / 中文
+  lang: 'both',        // 悬浮窗显示：中英 / 英文+短语 / 英文 / 中文
   fontSize: 28,
   font: 'system',
   bold: true,
@@ -330,7 +330,7 @@ const SHORTCUTS = [
   ['Alt+CommandOrControl+R', 'replay', '重听当前句'],
   ['Alt+CommandOrControl+L', 'overlay', '显示悬浮字幕'],
   ['Alt+CommandOrControl+K', 'lock', '锁定悬浮字幕（鼠标穿透）'],
-  ['Alt+CommandOrControl+J', 'lang', '悬浮字幕：中英 / 英文 / 中文'],
+  ['Alt+CommandOrControl+J', 'lang', '悬浮字幕：中英 / 英文+短语 / 英文 / 中文'],
 ];
 
 const failedShortcuts = [];
@@ -363,7 +363,7 @@ function buildMenus() {
     [['off', '不循环'], ['sentence', '单句循环'], ['one', '单篇循环'], ['list', '列表循环']],
     repeat, setRepeat, repeat !== null);
   const pageLangItems = radios([['en', '英文'], ['both', '中英文'], ['zh', '中文']], pageLang, setPageLang, pageLang !== null);
-  const overlayLangItems = radios([['both', '中英文'], ['en', '英文'], ['zh', '中文']], settings.lang, setOverlayLang);
+  const overlayLangItems = radios([['both', '中英文'], ['enph', '英文 + 短语'], ['en', '英文'], ['zh', '中文']], settings.lang, setOverlayLang);
   const overlayItems = [
     item(overlay, { type: 'checkbox', checked: settings.visible }),
     item(lock, { type: 'checkbox', checked: settings.locked }),

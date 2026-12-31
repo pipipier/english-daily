@@ -37,6 +37,8 @@ body { font-family: var(--font); color: var(--text); }
 .phrases b { color: var(--read); font-weight: 600; margin-right: .4em; }
 
 body.lang-en .zh, body.lang-en .phrases { display: none; }
+/* 英文 + 短语：不显示整句翻译，只留短语释义 */
+body.lang-enph .zh { display: none; }
 body.lang-zh .en:not(.idle) { display: none; }
 body.lang-zh .zh { margin-top: 0; font-size: calc(var(--size) * .9); font-weight: var(--weight); }
 

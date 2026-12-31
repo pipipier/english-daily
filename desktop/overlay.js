@@ -5,7 +5,7 @@ const phrasesEl = document.getElementById('phrases');
 const panel = document.getElementById('panel');
 
 const IDLE_TEXT = 'English Daily · 打开一课，点句子开始';
-const LANGS = ['both', 'en', 'zh'];
+const LANGS = ['both', 'enph', 'en', 'zh'];
 const FONTS = {
   system: '-apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif',
   serif: '"Charter", "Iowan Old Style", "Georgia", "Songti SC", serif',
