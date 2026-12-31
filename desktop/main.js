@@ -88,10 +88,12 @@ function saveSettings() {
 
 // ---------- 本地课程库 ----------
 // 自己加的课程（比如用 tools/bbc_eaw.py 做的）放在 userData/library，只在这台电脑上，不随网站发布。
-// 做法：地址 SITE/local/ 下的网页和脚本照旧取线上那一份，只有 output/ 里的课程数据改读本机文件。
+// 做法：地址 SITE/local/ 下的网页和脚本照旧取线上那一份，只有 output/ 里的课程数据改读本机文件，
+// 首页和分类换成应用自带的（desktop/local/）：本地课程按课程类型分栏。
 // 这样和线上课程是同一个站点：生词本、学习记录、偏好设置都是共用的。
 const libraryDir = () => path.join(app.getPath('userData'), 'library');
 const MIME = { '.json': 'application/json; charset=utf-8', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4', '.wav': 'audio/wav' };
+const LOCAL_SCRIPTS = { 'assets/data.js': 'data.js', 'assets/home.js': 'home.js' };
 const online = (url) => net.fetch(url, { bypassCustomProtocolHandlers: true });
 
 async function serveLibraryFile(rel, request) {
@@ -127,6 +129,11 @@ async function serveLibraryFile(rel, request) {
   return new Response(body, { status: range ? 206 : 200, headers });
 }
 
+async function serveLocalScript(name) {
+  const code = await fs.promises.readFile(path.join(__dirname, 'local', name), 'utf8');
+  return new Response(code, { headers: { 'Content-Type': 'text/javascript; charset=utf-8', 'Cache-Control': 'no-cache' } });
+}
+
 function installLocalLibrary() {
   fs.mkdirSync(libraryDir(), { recursive: true });
   protocol.handle('https', (request) => {
@@ -134,6 +141,7 @@ function installLocalLibrary() {
     const { pathname, search } = new URL(request.url);
     const rel = decodeURIComponent(pathname.slice(new URL(LOCAL).pathname.length));
     if (rel.startsWith('output/')) return serveLibraryFile(rel.slice('output/'.length), request);
+    if (Object.hasOwn(LOCAL_SCRIPTS, rel)) return serveLocalScript(LOCAL_SCRIPTS[rel]);
     return online(SITE + rel + search);
   });
 }
@@ -395,7 +403,7 @@ function buildMenus() {
       submenu: [
         { label: '打开主窗口', accelerator: 'CommandOrControl+1', click: showMain },
         { label: '在线课程', accelerator: 'CommandOrControl+2', click: () => openCourses(SITE) },
-        { label: '本地课程', accelerator: 'CommandOrControl+3', click: () => openCourses(`${LOCAL}#article`) },
+        { label: '本地课程', accelerator: 'CommandOrControl+3', click: () => openCourses(LOCAL) },
         { label: '打开本地课程文件夹', click: () => shell.openPath(libraryDir()) },
         { type: 'separator' },
         { role: 'reload' },
@@ -414,7 +422,7 @@ function buildMenus() {
     header(lastState?.title || 'English Daily'),
     { label: '打开主窗口', click: showMain },
     { label: '在线课程', click: () => openCourses(SITE) },
-    { label: '本地课程', click: () => openCourses(`${LOCAL}#article`) },
+    { label: '本地课程', click: () => openCourses(LOCAL) },
     { type: 'separator' },
     ...playItems,
     { type: 'separator' },

@@ -346,7 +346,7 @@ def build(number: int, ep: dict, slug: str, library: Path, model_name: str) -> d
         "date": ep["date"].isoformat(),
         "level": "B1",
         "topic": "English at Work",
-        "category": "article",
+        "category": "work",
         "title": {"en": f"English at Work {number}: {ep['title']}", "zh": old.get("title", {}).get("zh", "")},
         "summary_en": ep["summary"],
         "word_count": words,
@@ -366,14 +366,16 @@ def build(number: int, ep: dict, slug: str, library: Path, model_name: str) -> d
 
 
 def update_index(library: Path) -> None:
-    """按集数排好写 index.json（库里其它来源的课程排在后面）。"""
+    """写 index.json：单篇课程在前，连续剧按集数在后。"""
     lessons = []
     for path in sorted(library.glob("*/article.json")):
         a = json.loads(path.read_text())
         lessons.append({k: a.get(k) for k in ("id", "date", "level", "topic", "category", "title", "summary_en",
                                                "word_count", "reading_minutes", "episode")}
                        | {"duration": a.get("audio", {}).get("duration")})
-    lessons.sort(key=lambda l: (l["episode"] is None, l["episode"] or 0, l["id"]))
+    # 没有集数的（其它来源的单篇）按日期新的在前，排在最上面；连续剧按集数排在后面
+    singles = sorted((l for l in lessons if l["episode"] is None), key=lambda l: l["id"], reverse=True)
+    lessons = singles + sorted((l for l in lessons if l["episode"] is not None), key=lambda l: (l["episode"], l["id"]))
     (library / "index.json").write_text(json.dumps(
         {"updated": dt.datetime.now().isoformat(timespec="seconds"), "lessons": lessons}, ensure_ascii=False, indent=1))
 

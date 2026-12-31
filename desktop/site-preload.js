@@ -111,7 +111,7 @@ function addLibrarySwitch() {
   if (!nav || !title) return; // 只有首页有站名
   const local = /\/local\/(index\.html)?$/.test(location.pathname);
   const link = document.createElement('a');
-  link.href = local ? '../' : 'local/#article'; // 本地课程都归在「其它文章」
+  link.href = local ? '../' : 'local/';
   link.textContent = local ? '在线课程' : '本地课程';
   link.style.marginRight = '8px';
   nav.prepend(link);

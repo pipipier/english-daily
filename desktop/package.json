@@ -12,7 +12,7 @@
   "build": {
     "appId": "io.github.pipipier.english-daily",
     "productName": "English Daily",
-    "files": ["main.js", "site-preload.js", "overlay-preload.js", "overlay.html", "overlay.css", "overlay.js", "offline.html", "settings-preload.js", "settings.html", "settings.css", "settings.js", "trayTemplate.png", "trayTemplate@2x.png"],
+    "files": ["main.js", "local/*.js", "site-preload.js", "overlay-preload.js", "overlay.html", "overlay.css", "overlay.js", "offline.html", "settings-preload.js", "settings.html", "settings.css", "settings.js", "trayTemplate.png", "trayTemplate@2x.png"],
     "mac": { "target": ["dmg"], "category": "public.app-category.education" }
   },
   "devDependencies": {

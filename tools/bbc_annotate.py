@@ -23,14 +23,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from bbc_eaw import LIBRARY, update_index  # noqa: E402
 
 
-def article_path(episode: int) -> Path:
-    found = sorted(LIBRARY.glob(f"*-eaw{episode:02d}/article.json"))
-    if not found:
-        raise SystemExit(f"课程库里没有第 {episode} 集")
+def article_path(key: str) -> Path:
+    """key 是集数（English at Work）或课程 id 里的一段（如 voa7998765）。"""
+    pattern = f"*-eaw{int(key):02d}" if key.isdigit() else f"*{key}*"
+    found = sorted(LIBRARY.glob(f"{pattern}/article.json"))
+    if len(found) != 1:
+        raise SystemExit(f"课程库里找到 {len(found)} 个匹配 {key} 的课程")
     return found[0]
 
 
-def export(episode: int) -> None:
+def export(episode: str) -> None:
     a = json.loads(article_path(episode).read_text())
     out = {"episode": episode, "title": a["title"]["en"], "sentences": [
         {"id": s["id"], "speaker": p.get("speaker", ""), "en": s["en"]}
@@ -42,7 +44,7 @@ def has_chinese(text: str) -> bool:
     return bool(re.search(r"[\u4e00-\u9fff]", text or ""))
 
 
-def apply(episode: int, source: Path) -> None:
+def apply(episode: str, source: Path) -> None:
     path = article_path(episode)
     a = json.loads(path.read_text())
     data = json.loads(source.read_text())
@@ -60,7 +62,7 @@ def apply(episode: int, source: Path) -> None:
     if not has_chinese(data.get("title_zh", "")):
         problems.append("缺 title_zh")
     if problems:
-        raise SystemExit(f"第 {episode} 集没有写回：\n  " + "\n  ".join(problems))
+        raise SystemExit(f"{episode} 没有写回：\n  " + "\n  ".join(problems))
 
     dropped = 0
     for s in sents:
@@ -83,15 +85,15 @@ def apply(episode: int, source: Path) -> None:
     path.write_text(json.dumps(a, ensure_ascii=False, indent=1))
     update_index(LIBRARY)
     marked = sum(len(s["phrases"]) for s in sents)
-    print(f"第 {episode} 集已写回：{len(sents)} 句，{marked} 个短语，{len(a['vocabulary'])} 个生词"
+    print(f"{episode} 已写回：{len(sents)} 句，{marked} 个短语，{len(a['vocabulary'])} 个生词"
           + (f"；丢掉 {dropped} 个在句中找不到的短语" if dropped else ""))
 
 
 def main() -> None:
     if len(sys.argv) >= 3 and sys.argv[1] == "export":
-        export(int(sys.argv[2]))
+        export(sys.argv[2])
     elif len(sys.argv) == 4 and sys.argv[1] == "apply":
-        apply(int(sys.argv[2]), Path(sys.argv[3]))
+        apply(sys.argv[2], Path(sys.argv[3]))
     else:
         raise SystemExit(__doc__)
 
